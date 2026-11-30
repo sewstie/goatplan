@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-11-26T18:55:24Z",
+  "generatedAt": "2026-11-30T22:17:26Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -2979,9 +2979,9 @@
       "level": "Undergraduate",
       "description": "Cat. I Digital circuits are the foundation upon which the computers, cell phones, and calculators we use every day are built. This course explores these foundations by using modern digital design techniques to design, implement and test digital circuits ranging in complexity from basic logic gates to state machines that perform useful functions like calculations, counting, timing, and a host of other applications. Students will learn modern design techniques, using a hardware description language (HDL) such as Verilog to design, simulate and implement logic systems consisting of basic gates, adders, multiplexers, latches, and counters. The function and operation of programmable logic devices, such as field programmable gate arrays (FPGAs), will be described and discussed in terms of how an HDL logic design is mapped and implemented. Experiments involving the design of combinational and sequential circuits will provide students a hands-on introduction to basic digital electrical engineering concepts and the skills needed to gain more advanced skills. In the laboratory, students will construct, troubleshoot, and test the digital circuits that they have developed using a hardware description language. These custom logic designs will be implemented using FPGAs and validated using test equipment. Topics: Number representations, Boolean algebra, design and simplification of combinational circuits, arithmetic circuits, analysis and design of sequential circuits, and synchronous state machines. Lab exercises: Design, analysis and construction of combinational and sequential circuits; use of hardware description languages to implement, test, and verify digital circuits; function and operation of FPGAs. Recommended background: Introductory Electrical and Computer Engineering concepts covered in a course such as ECE 2010 or RBE 1001, and MA 1022. Note: Students who have received credit for ECE 2022 may not receive credit for ECE 2029.",
       "sections": [
-        {"id":"ECE 2029-BL01","code":"BL01","type":"lecture","status":"waitlist","enrolled":84,"capacity":82,"waitlist":{"taken":0,"capacity":20},"instructors":["Koksal Mus"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Unity Hall 400"}]},
+        {"id":"ECE 2029-BL01","code":"BL01","type":"lecture","status":"waitlist","enrolled":83,"capacity":82,"waitlist":{"taken":0,"capacity":20},"instructors":["Koksal Mus"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Unity Hall 400"}]},
         {"id":"ECE 2029-BX01","code":"BX01","type":"lab","status":"closed","enrolled":28,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Koksal Mus"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":650,"location":"Atwater Kent 317 ECE Lab"}]},
-        {"id":"ECE 2029-BX02","code":"BX02","type":"lab","status":"closed","enrolled":27,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Koksal Mus"],"delivery":"in-person","meetings":[{"days":["Thu"],"start":660,"end":830,"location":"Atwater Kent 317 ECE Lab"}]},
+        {"id":"ECE 2029-BX02","code":"BX02","type":"lab","status":"open","enrolled":26,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Koksal Mus"],"delivery":"in-person","meetings":[{"days":["Thu"],"start":660,"end":830,"location":"Atwater Kent 317 ECE Lab"}]},
         {"id":"ECE 2029-BX03","code":"BX03","type":"lab","status":"closed","enrolled":29,"capacity":28,"waitlist":{"taken":0,"capacity":0},"instructors":["Koksal Mus"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":1010,"location":"Atwater Kent 317 ECE Lab"}]}
       ],
       "options": [
@@ -3095,8 +3095,8 @@
       "level": "Undergraduate",
       "description": "Cat. I This course is designed to provide a cohesive presentation of the principles of electric energy conversion for industrial applications and design. The generation, transmission and conversion of electric energy, as well as basic instrumentation and equipment associated with electric energy flow and conversion are analyzed. Topics: Review of poly-phase circuits. Transducers and instrumentation for power and energy measurements. Rotating machines. Electromechanical transients and stability. Switchgear equipment. Selected laboratory experiments. Recommended background: ECE 2019.",
       "sections": [
-        {"id":"ECE 3501-BD01","code":"BD01","type":"discussion","title":"Electrical Energy Conversion","status":"closed","enrolled":60,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Gregory Noetscher"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Atwater Kent 233"}]},
-        {"id":"ECE 3501-BL01","code":"BL01","type":"lecture","title":"Electrical Energy Conversion","status":"waitlist","enrolled":60,"capacity":60,"waitlist":{"taken":0,"capacity":15},"instructors":["Gregory Noetscher"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":480,"end":530,"location":"Atwater Kent 233"}]}
+        {"id":"ECE 3501-BD01","code":"BD01","type":"discussion","title":"Electrical Energy Conversion","status":"open","enrolled":59,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Gregory Noetscher"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Atwater Kent 233"}]},
+        {"id":"ECE 3501-BL01","code":"BL01","type":"lecture","title":"Electrical Energy Conversion","status":"open","enrolled":59,"capacity":60,"waitlist":{"taken":0,"capacity":15},"instructors":["Gregory Noetscher"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":480,"end":530,"location":"Atwater Kent 233"}]}
       ],
       "options": [
         ["ECE 3501-BD01","ECE 3501-BL01"]
@@ -4389,7 +4389,7 @@
       "level": "Undergraduate",
       "description": "This course explores Spanish cinema, tracing its evolution from the early 20th century to contemporary works. Students will study a range of films that reflect Spain's rich cultural, political, and social landscapes, analyzing themes such as identity, history, gender, and memory. Through Spanish cinema and other media sources, this course studies images, topics, and cultural and historical issues that have impacted the creation of a modern Spanish nation. This course focuses on current political and ideological issues (after 1936), the importance of the Spanish Civil War, gender identity, and class, cultural, and power relationships. Through screenings, discussions, and critical analysis, students will learn to interpret film as a medium of artistic expression and cultural commentary, developing an understanding of the historical contexts that shaped Spanish cinema. They will also engage in group projects, presentations, and written assignments to deepen their appreciation and understanding of Spain’s cinematic heritage. This course satisfies the Inquiry Seminar to complete the HUA requirement in Spanish and would also count toward International and Global Studies. In addition, this course would benefit students interested in WPI’s Project Centers in Spain. This course is taught at an advanced level of Spanish. This course will be offered in 2025-2026, and in alternating years thereafter. Recommended Background: SP 3521 and SP 3522.",
       "sections": [
-        {"id":"ID 3530-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":29,"capacity":25,"waitlist":{"taken":3,"capacity":5},"instructors":["Lina Munoz-Marquez"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":890,"location":"Stratton Hall 313"},{"days":["Wed"],"start":900,"end":1010,"location":"Stratton Hall 207"}]}
+        {"id":"ID 3530-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":29,"capacity":25,"waitlist":{"taken":2,"capacity":5},"instructors":["Lina Munoz-Marquez"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":890,"location":"Stratton Hall 313"},{"days":["Wed"],"start":900,"end":1010,"location":"Stratton Hall 207"}]}
       ],
       "options": [
         ["ID 3530-B01"]
@@ -8456,7 +8456,7 @@
       "level": "Undergraduate",
       "description": "This course explores Spanish cinema, tracing its evolution from the early 20th century to contemporary works. Students will study a range of films that reflect Spain's rich cultural, political, and social landscapes, analyzing themes such as identity, history, gender, and memory. Through Spanish cinema and other media sources, this course studies images, topics, and cultural and historical issues that have impacted the creation of a modern Spanish nation. This course focuses on current political and ideological issues (after 1936), the importance of the Spanish Civil War, gender identity, and class, cultural, and power relationships. Through screenings, discussions, and critical analysis, students will learn to interpret film as a medium of artistic expression and cultural commentary, developing an understanding of the historical contexts that shaped Spanish cinema. They will also engage in group projects, presentations, and written assignments to deepen their appreciation and understanding of Spain’s cinematic heritage. This course satisfies the Inquiry Seminar to complete the HUA requirement in Spanish and would also count toward International and Global Studies. In addition, this course would benefit students interested in WPI’s Project Centers in Spain. This course is taught at an advanced level of Spanish. This course will be offered in 2025-2026, and in alternating years thereafter. Recommended Background: SP 3521 and SP 3522.",
       "sections": [
-        {"id":"SP 3530-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":29,"capacity":25,"waitlist":{"taken":3,"capacity":5},"instructors":["Lina Munoz-Marquez"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":890,"location":"Stratton Hall 313"},{"days":["Wed"],"start":900,"end":1010,"location":"Stratton Hall 207"}]}
+        {"id":"SP 3530-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":29,"capacity":25,"waitlist":{"taken":2,"capacity":5},"instructors":["Lina Munoz-Marquez"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":890,"location":"Stratton Hall 313"},{"days":["Wed"],"start":900,"end":1010,"location":"Stratton Hall 207"}]}
       ],
       "options": [
         ["SP 3530-B01"]
@@ -8605,7 +8605,7 @@
       "description": "Cat. I (1/12 unit) Introduction to basic rules and individual/team skill development with practical application through game competition.",
       "sections": [
         {"id":"WPE 1012-B01","code":"B01","type":"workshop","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Christopher Bartley"],"delivery":"in-person","meetings":[{"days":["Mon","Fri"],"start":600,"end":650,"location":"Recreation Center Courts 1-2"}]},
-        {"id":"WPE 1012-B02","code":"B02","type":"workshop","status":"waitlist","enrolled":31,"capacity":30,"waitlist":{"taken":1,"capacity":10},"instructors":["John Salivonchik"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":780,"end":830,"location":"Recreation Center Courts 1-2"}]}
+        {"id":"WPE 1012-B02","code":"B02","type":"workshop","status":"waitlist","enrolled":32,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["John Salivonchik"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":780,"end":830,"location":"Recreation Center Courts 1-2"}]}
       ],
       "options": [
         ["WPE 1012-B01"],
@@ -8896,7 +8896,7 @@
       "level": "Undergraduate",
       "description": "Cat. I Running is an activity that helps to develop good health, well-being and discipline through goal setting. This club and course will offer runners of all levels the opportunity to participate, develop and learn how running can benefit them now and into the future.",
       "sections": [
-        {"id":"WPE 1221-F01","code":"F01","type":"workshop","status":"open","enrolled":49,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[]}
+        {"id":"WPE 1221-F01","code":"F01","type":"workshop","status":"open","enrolled":48,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[]}
       ],
       "options": [
         ["WPE 1221-F01"]
@@ -9292,7 +9292,7 @@
       "sections": [
         {"id":"WPE 1612-B01","code":"B01","type":"workshop","status":"waitlist","enrolled":27,"capacity":25,"waitlist":{"taken":7,"capacity":10},"instructors":["Kathryn Moncrief"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":900,"end":950,"location":"Recreation Center Dance"}]},
         {"id":"WPE 1612-B02","code":"B02","type":"workshop","status":"waitlist","enrolled":29,"capacity":28,"waitlist":{"taken":0,"capacity":10},"instructors":["Catherine Flayhan"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":1020,"end":1070,"location":"Recreation Center Dance"}]},
-        {"id":"WPE 1612-B03","code":"B03","type":"workshop","status":"open","enrolled":24,"capacity":25,"waitlist":{"taken":5,"capacity":10},"instructors":["Meng Le"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":1080,"end":1130,"location":"Recreation Center Dance"}]}
+        {"id":"WPE 1612-B03","code":"B03","type":"workshop","status":"open","enrolled":24,"capacity":25,"waitlist":{"taken":4,"capacity":10},"instructors":["Meng Le"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":1080,"end":1130,"location":"Recreation Center Dance"}]}
       ],
       "options": [
         ["WPE 1612-B01"],
@@ -9406,7 +9406,7 @@
       "level": "Undergraduate",
       "description": "",
       "sections": [
-        {"id":"WPE 2006-B01","code":"B01","type":"workshop","status":"open","enrolled":29,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Christopher Bartley"],"delivery":"in-person","meetings":[]}
+        {"id":"WPE 2006-B01","code":"B01","type":"workshop","status":"open","enrolled":29,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Brian Chabot"],"delivery":"in-person","meetings":[]}
       ],
       "options": [
         ["WPE 2006-B01"]
@@ -9434,7 +9434,7 @@
       "level": "Undergraduate",
       "description": "",
       "sections": [
-        {"id":"WPE 2008-B01","code":"B01","type":"workshop","status":"open","enrolled":16,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Christopher Bartley"],"delivery":"in-person","meetings":[]}
+        {"id":"WPE 2008-B01","code":"B01","type":"workshop","status":"open","enrolled":17,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Christopher Bartley"],"delivery":"in-person","meetings":[]}
       ],
       "options": [
         ["WPE 2008-B01"]
