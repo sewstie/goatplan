@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-11-30T22:17:26Z",
+  "generatedAt": "2026-12-02T06:45:10Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -9364,7 +9364,7 @@
       "level": "Undergraduate",
       "description": "",
       "sections": [
-        {"id":"WPE 2003-B01","code":"B01","type":"workshop","status":"open","enrolled":28,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Stephanie Riley-Schafer"],"delivery":"in-person","meetings":[]}
+        {"id":"WPE 2003-B01","code":"B01","type":"workshop","status":"open","enrolled":28,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Melissa Hart"],"delivery":"in-person","meetings":[]}
       ],
       "options": [
         ["WPE 2003-B01"]
