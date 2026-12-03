@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-02T06:45:10Z",
+  "generatedAt": "2026-12-03T11:12:04Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -4307,7 +4307,7 @@
         {"id":"HU 3900-B06","code":"B06","type":"seminar","title":"INQ SEM: Urban History","status":"closed","enrolled":13,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Constance Clark"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":710,"location":"Salisbury Labs 124 Conference Room"}]},
         {"id":"HU 3900-B07","code":"B07","type":"seminar","title":"INQ SEM: Power of Manifestos","status":"open","enrolled":11,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Lindsay Davis"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":720,"end":830,"location":"Salisbury Labs 226 HUA Seminar Room"}]},
         {"id":"HU 3900-B08","code":"B08","type":"seminar","title":"INQ SEM: Communicating Across Cultures","status":"closed","enrolled":15,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Esther Boucher-Yip"],"delivery":"in-person","meetings":[{"days":["Fri"],"start":720,"end":830,"location":"Olin Hall 218"}]},
-        {"id":"HU 3900-B09","code":"B09","type":"seminar","title":"INQ SEM: The Beatles","status":"closed","enrolled":12,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Stephen Minichiello"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":950,"location":"Alden Hall B06 Janet Earle Room"}]},
+        {"id":"HU 3900-B09","code":"B09","type":"seminar","title":"INQ SEM: The Beatles","status":"closed","enrolled":13,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Stephen Minichiello"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":950,"location":"Alden Hall B06 Janet Earle Room"}]},
         {"id":"HU 3900-B10","code":"B10","type":"seminar","title":"INQ SEM: Philosophy of Film","status":"open","enrolled":11,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["John Sanbonmatsu"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":840,"end":950,"location":"Stratton Hall 313"}]},
         {"id":"HU 3900-B12","code":"B12","type":"seminar","title":"INQ SEM: Riots and Rebellions in American Cities","status":"open","enrolled":11,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Joseph Cullon"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":720,"end":830,"location":"Salisbury Labs 226 HUA Seminar Room"}]},
         {"id":"HU 3900-B14","code":"B14","type":"seminar","title":"INQ SEM HUA: Short Forms","status":"closed","enrolled":12,"capacity":12,"waitlist":{"taken":0,"capacity":0},"instructors":["Jim Cocola"],"delivery":"in-person","meetings":[{"days":["Thu"],"start":720,"end":830,"location":"Olin Hall 109"}]},
