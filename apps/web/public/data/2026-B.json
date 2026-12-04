@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-03T11:12:04Z",
+  "generatedAt": "2026-12-04T17:50:30Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -514,7 +514,7 @@
       "level": "Undergraduate",
       "description": "Life scientists are generating huge amounts of data on many different scales, from DNA and protein sequence, to information on biological systems such as protein interaction networks, brain circuitry, and ecosystems . Analyzing these kinds of data requires quantitative knowledge and approaches using computer science and mathematics . In this project-based course, students will use case studies to learn about both important biological problems and the computational tools and algorithms used to study them . Students will study a sampling of topics in the field; recent topics included complex disease genetics, HIV evolution, antibiotic resistance, and animal migration behavior . In addition, students will hear from several guest speakers about their interdisciplinary research . Computational tools explored will include both freely-available tools to analyze sequences and build phylogenetic trees (e .g . BLAST, MUSCLE, MEGA) as well as guided programming using languages such as Python, R, and Netlogo . Students may not receive credit for both BCB / BB 100X and BCB / BB 1003 . BBT majors may count this course as fulfilling part of their quantitative science and engineering requirement, but not as part of their BB 1000 level course requirement . Recommended background: High school biology . Programming experience is not required .",
       "sections": [
-        {"id":"BB 1003-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":36,"capacity":33,"waitlist":{"taken":5,"capacity":10},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 230 Geom Modeling Computer Lab"}]}
+        {"id":"BB 1003-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":35,"capacity":33,"waitlist":{"taken":5,"capacity":10},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 230 Geom Modeling Computer Lab"}]}
       ],
       "options": [
         ["BB 1003-B01"]
@@ -773,7 +773,7 @@
       "level": "Undergraduate",
       "description": "Life scientists are generating huge amounts of data on many different scales, from DNA and protein sequence, to information on biological systems such as protein interaction networks, brain circuitry, and ecosystems . Analyzing these kinds of data requires quantitative knowledge and approaches using computer science and mathematics . In this project-based course, students will use case studies to learn about both important biological problems and the computational tools and algorithms used to study them . Students will study a sampling of topics in the field; recent topics included complex disease genetics, HIV evolution, antibiotic resistance, and animal migration behavior . In addition, students will hear from several guest speakers about their interdisciplinary research . Computational tools explored will include both freely-available tools to analyze sequences and build phylogenetic trees (e .g . BLAST, MUSCLE, MEGA) as well as guided programming using languages such as Python, R, and Netlogo . Students may not receive credit for both BCB / BB 100X and BCB / BB 1003 . BBT majors may count this course as fulfilling part of their quantitative science and engineering requirement, but not as part of their BB 1000 level course requirement . Recommended background: High school biology . Programming experience is not required .",
       "sections": [
-        {"id":"BCB 1003-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":36,"capacity":33,"waitlist":{"taken":5,"capacity":10},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 230 Geom Modeling Computer Lab"}]}
+        {"id":"BCB 1003-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":35,"capacity":33,"waitlist":{"taken":5,"capacity":10},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 230 Geom Modeling Computer Lab"}]}
       ],
       "options": [
         ["BCB 1003-B01"]
@@ -1524,8 +1524,8 @@
       "level": "Undergraduate",
       "description": "Cat. I This laboratory course emphasizes principles, techniques, and instrumentation employed in modern physical chemistry with a view towards applications throughout the molecular sciences. Investigations include chemical thermodynamics and phase equilibria; gas-phase, solution-phase, and interfacial reaction kinetics and dynamics; and molecular modeling of small molecules. Emphasis includes data collection, interpretation, error analysis, and write-up. Recommended background: Fundamentals in chemistry (see CH 1010 – CH 1040), knowledge in thermodynamics (see CH 3510).",
       "sections": [
-        {"id":"CH 2650-BL01","code":"BL01","type":"lecture","status":"open","enrolled":14,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Ronald Grimm"],"delivery":"in-person","meetings":[{"days":["Fri"],"start":840,"end":890,"location":"Goddard Hall 306 CBC Lab"}]},
-        {"id":"CH 2650-BX01","code":"BX01","type":"lab","status":"open","enrolled":14,"capacity":20,"waitlist":{"taken":0,"capacity":0},"instructors":["Ronald Grimm"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu"],"start":840,"end":1010,"location":"Goddard Hall 306 CBC Lab"}]}
+        {"id":"CH 2650-BL01","code":"BL01","type":"lecture","status":"open","enrolled":13,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Ronald Grimm"],"delivery":"in-person","meetings":[{"days":["Fri"],"start":840,"end":890,"location":"Goddard Hall 306 CBC Lab"}]},
+        {"id":"CH 2650-BX01","code":"BX01","type":"lab","status":"open","enrolled":13,"capacity":20,"waitlist":{"taken":0,"capacity":0},"instructors":["Ronald Grimm"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu"],"start":840,"end":1010,"location":"Goddard Hall 306 CBC Lab"}]}
       ],
       "options": [
         ["CH 2650-BL01","CH 2650-BX01"]
@@ -1907,7 +1907,7 @@
       "description": "Cat. I This course introduces students to an object-oriented model of programming.Building from the design methodology covered in CS 1101/CS 1102, thiscourse shows how programs can be decomposed into classes and objects. Byemphasizing design, this course shows how to implement small defect-freeprograms and evaluate design decisions to select an optimal design under specificassumptions. Topics include inheritance, exceptions, interface, design bycontract, basic design patterns, and reuse. Students will be expected to design,implement, and debug object-oriented programs composed of multiple classesand over a variety of data structures.Recommended background: CS 1101 or CS 1102.",
       "sections": [
         {"id":"CS 2102-BL01","code":"BL01","type":"lecture","status":"open","enrolled":117,"capacity":150,"waitlist":{"taken":0,"capacity":0},"instructors":["Yu-Shan Sun"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Atwater Kent 116 Newell Hall"}]},
-        {"id":"CS 2102-BL02","code":"BL02","type":"lecture","status":"open","enrolled":104,"capacity":150,"waitlist":{"taken":0,"capacity":0},"instructors":["Matthew Ahrens"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Atwater Kent 116 Newell Hall"}]},
+        {"id":"CS 2102-BL02","code":"BL02","type":"lecture","status":"open","enrolled":103,"capacity":150,"waitlist":{"taken":0,"capacity":0},"instructors":["Matthew Ahrens"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Atwater Kent 116 Newell Hall"}]},
         {"id":"CS 2102-BX02","code":"BX02","type":"lab","status":"open","enrolled":22,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":720,"end":770,"location":"Fuller Labs A21 Zoo Lab Restricted"}]},
         {"id":"CS 2102-BX03","code":"BX03","type":"lab","status":"open","enrolled":21,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":780,"end":830,"location":"Fuller Labs A21 Zoo Lab Restricted"}]},
         {"id":"CS 2102-BX04","code":"BX04","type":"lab","status":"closed","enrolled":25,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Fuller Labs A21 Zoo Lab Restricted"}]},
@@ -1916,7 +1916,7 @@
         {"id":"CS 2102-BX09","code":"BX09","type":"lab","status":"open","enrolled":24,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Kaven Hall 203 CARS Computer Lab"}]},
         {"id":"CS 2102-BX10","code":"BX10","type":"lab","status":"open","enrolled":13,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":1020,"end":1070,"location":"Kaven Hall 203 CARS Computer Lab"}]},
         {"id":"CS 2102-BX11","code":"BX11","type":"lab","status":"open","enrolled":15,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Salisbury Labs 123 Computer Lab"}]},
-        {"id":"CS 2102-BX12","code":"BX12","type":"lab","status":"open","enrolled":18,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":960,"end":1010,"location":"Kaven Hall 203 CARS Computer Lab"}]},
+        {"id":"CS 2102-BX12","code":"BX12","type":"lab","status":"open","enrolled":17,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":960,"end":1010,"location":"Kaven Hall 203 CARS Computer Lab"}]},
         {"id":"CS 2102-BX13","code":"BX13","type":"lab","status":"closed","enrolled":25,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Fuller Labs A21 Zoo Lab Restricted"}]},
         {"id":"CS 2102-BX15","code":"BX15","type":"lab","status":"open","enrolled":24,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Fuller Labs A21 Zoo Lab Restricted"}]}
       ],
@@ -8493,20 +8493,6 @@
       ]
     },
     {
-      "code": "SYS 585",
-      "subject": "SYS",
-      "title": "Systems Engineering Capstone Experience",
-      "credits": 3,
-      "level": "Graduate",
-      "description": "One of the central priorities in WPI’s educational philosophy is the application of academic skills and knowledge to real-world problems .The capstone project represents a substantive evaluation and application of coursework covered in the program. Students are encouraged to select projects with practical significance for the advancement of their company’s competitive position as well as their own personal development. The project is administered, advised, and evaluated by WPI as part of the learning experience, but students are encouraged to seek mentorship from experienced colleagues in the Systems Engineering profession. The presence of or degree of participation from a mentor is made at the discretion of the student or the organization sponsoring the program. (Prerequisite: SYS 501 Concepts of Systems Engineering)",
-      "sections": [
-        {"id":"SYS 585-F01","code":"F01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Donald Gelosh"],"delivery":"online-sync","dates":{"start":"2026-08-20","end":"2026-11-20"},"meetings":[{"days":["Wed"],"start":1080,"end":1200,"location":"Online-synchronous"}]}
-      ],
-      "options": [
-        ["SYS 585-F01"]
-      ]
-    },
-    {
       "code": "SYS 596",
       "subject": "SYS",
       "title": "Graduate Seminar",
@@ -9166,7 +9152,7 @@
         {"id":"WPE 1601-F33","code":"F33","type":"workshop","status":"closed","enrolled":40,"capacity":40,"waitlist":{"taken":0,"capacity":0},"instructors":["Jillian DiBonaventura"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Higgins Labs 154"}]},
         {"id":"WPE 1601-F34","code":"F34","type":"workshop","title":"Insight Program - Business Connections","status":"open","enrolled":32,"capacity":40,"waitlist":{"taken":0,"capacity":0},"instructors":["Walter Towner"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Fuller Labs 311"}]},
         {"id":"WPE 1601-F35","code":"F35","type":"workshop","status":"open","enrolled":33,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":["Raul Orduna Picon"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Olin Hall 126"}]},
-        {"id":"WPE 1601-F36","code":"F36","type":"workshop","status":"closed","enrolled":32,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Taimoor Afzal"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Fuller Labs 320"}]},
+        {"id":"WPE 1601-F36","code":"F36","type":"workshop","status":"closed","enrolled":31,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Taimoor Afzal"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Fuller Labs 320"}]},
         {"id":"WPE 1601-F37","code":"F37","type":"workshop","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Marianna Colantuono"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Fuller Labs 320"}]},
         {"id":"WPE 1601-F38","code":"F38","type":"workshop","title":"Insight Program - First Generation Connections","status":"open","enrolled":28,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Daymond Zweizig"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Stratton Hall 202"}]},
         {"id":"WPE 1601-F41","code":"F41","type":"workshop","status":"closed","enrolled":25,"capacity":25,"waitlist":{"taken":0,"capacity":0},"instructors":["Lindsey Orlando"],"delivery":"in-person","dates":{"start":"2026-08-20","end":"2026-12-11"},"meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Salisbury Labs 011"}]},
@@ -9292,7 +9278,7 @@
       "sections": [
         {"id":"WPE 1612-B01","code":"B01","type":"workshop","status":"waitlist","enrolled":27,"capacity":25,"waitlist":{"taken":7,"capacity":10},"instructors":["Kathryn Moncrief"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":900,"end":950,"location":"Recreation Center Dance"}]},
         {"id":"WPE 1612-B02","code":"B02","type":"workshop","status":"waitlist","enrolled":29,"capacity":28,"waitlist":{"taken":0,"capacity":10},"instructors":["Catherine Flayhan"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":1020,"end":1070,"location":"Recreation Center Dance"}]},
-        {"id":"WPE 1612-B03","code":"B03","type":"workshop","status":"open","enrolled":24,"capacity":25,"waitlist":{"taken":4,"capacity":10},"instructors":["Meng Le"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":1080,"end":1130,"location":"Recreation Center Dance"}]}
+        {"id":"WPE 1612-B03","code":"B03","type":"workshop","status":"open","enrolled":23,"capacity":25,"waitlist":{"taken":4,"capacity":10},"instructors":["Meng Le"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":1080,"end":1130,"location":"Recreation Center Dance"}]}
       ],
       "options": [
         ["WPE 1612-B01"],
@@ -9562,7 +9548,7 @@
       "level": "Undergraduate",
       "description": "Cat. II Writing in the Life Sciences will provide students with an introduction to academic writing within the disciplines that comprise the Life Sciences. Topics will include: • Ethics and research integrity as it pertains to research design, documentation, reporting, and communicating results to specialist and non-specialist audiences • Fundamentals of writing in the Life Sciences including definitions and technical vocabulary, technical style, documentation, revising and editing • Human factors that influence health including social determinants of health and health disparities • Important documents in the Life Sciences including literature reviews and synopses, laboratory reports, proposals, and research presentations. The course will also include writing for non-specialist audiences and newer methods of science communication including social media. Students may not receive credit for both WR 2500 and WR 250X. Recommended background: One introductory course (1000 level) in professional writing in which students have translated scientific writing for diverse audiences (e.g.: WR 1011, Writing about Science & Technology). Foundational life sciences courses with emphasis in anatomy and physiology are also recommended.",
       "sections": [
-        {"id":"WR 2500-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":20,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Brenton Faber"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":480,"end":590,"location":"Kaven Hall 204"}]}
+        {"id":"WR 2500-B01","code":"B01","type":"lecture","status":"open","enrolled":19,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Brenton Faber"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":480,"end":590,"location":"Kaven Hall 204"}]}
       ],
       "options": [
         ["WR 2500-B01"]

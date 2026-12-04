@@ -11503,6 +11503,17 @@
       ]
     },
     {
+      "code": "NSE 560",
+      "title": "Nuclear Instrumentation",
+      "credits": 3,
+      "level": "Graduate",
+      "lastOffered": "2027-D",
+      "termLetters": [
+        "C",
+        "D"
+      ]
+    },
+    {
       "code": "NSE 570",
       "title": "Diagnostic Medical Physics",
       "credits": 3,
