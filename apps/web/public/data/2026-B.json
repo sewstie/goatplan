@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-04T17:50:30Z",
+  "generatedAt": "2026-12-05T17:51:51Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -412,7 +412,7 @@
       "level": "Undergraduate",
       "description": "Cat. I Analysis of heating and cooling load requirements, considering building construction type, geometry, infiltration, occupancy effects, and daily load variations. Heating design addresses water heating systems, electrical heating, central heating, heating of low and high-rise buildings, selection of heaters, boilers, pumps, piping design. Cooling design addresses refrigerants, refrigeration cycle, evaporator, compressor, condenser, thermostatic expansion valves, refrigeration system control equipment, motor and motor control equipment, refrigeration accessories, calculation of refrigeration piping and absorption systems. Computer applications for heating and cooling load analysis will be introduced to develop energy saving solutions. Analytical techniques and building codes are discussed through case studies and design projects. Recommended background: AREN 3003, ES 3004.",
       "sections": [
-        {"id":"AREN 3006-B01","code":"B01","type":"lecture","status":"open","enrolled":35,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Fuller Labs 320"}]}
+        {"id":"AREN 3006-B01","code":"B01","type":"lecture","status":"open","enrolled":35,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Nan Ma"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Fuller Labs 320"}]}
       ],
       "options": [
         ["AREN 3006-B01"]
@@ -9350,7 +9350,7 @@
       "level": "Undergraduate",
       "description": "",
       "sections": [
-        {"id":"WPE 2003-B01","code":"B01","type":"workshop","status":"open","enrolled":28,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Melissa Hart"],"delivery":"in-person","meetings":[]}
+        {"id":"WPE 2003-B01","code":"B01","type":"workshop","status":"open","enrolled":29,"capacity":999,"waitlist":{"taken":0,"capacity":0},"instructors":["Melissa Hart"],"delivery":"in-person","meetings":[]}
       ],
       "options": [
         ["WPE 2003-B01"]
