@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-05T17:51:51Z",
+  "generatedAt": "2026-12-07T22:41:48Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -485,7 +485,7 @@
       "level": "Undergraduate",
       "description": "Cat. I (1/6 unit) Continuation of AS4001. Topics include, Air Force Domains, The Total Force, Defense Support of Civil Authority, Law of War, How the Air Force Deploys, Global Hot Spots, and continued emphasis is given to the refinement of communication and leadership skills. A mandatory Leadership Laboratory complements this course by providing advanced leadership experience in officer-type activities, giving students the opportunity to apply the leadership and management principles of this course.",
       "sections": [
-        {"id":"AS 4002-BL01","code":"BL01","type":"lecture","status":"open","enrolled":9,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"37 Institute Air Force"},{"days":["Wed"],"start":780,"end":890,"location":"Unity Hall 420"}]},
+        {"id":"AS 4002-BL01","code":"BL01","type":"lecture","status":"open","enrolled":10,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"37 Institute Air Force"},{"days":["Wed"],"start":780,"end":890,"location":"Unity Hall 420"}]},
         {"id":"AS 4002-BX01","code":"BX01","type":"lab","status":"open","enrolled":9,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":1010,"location":"Fuller Labs PHU Perreault Hall - Upper Section"}]}
       ],
       "options": [
