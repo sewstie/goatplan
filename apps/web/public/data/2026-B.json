@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-07T22:41:48Z",
+  "generatedAt": "2026-12-08T21:16:09Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -1261,7 +1261,7 @@
       "level": "Undergraduate",
       "description": "Cat. I In this course students are provided with a systematic framework for evaluating the economic sustainability and financial aspects of a building investment through its life cycle: project definition, design, construction and operation. The course develops according to several interrelated topics: budgeting (square foot cost and parametric estimating) and economic feasibility analysis, financing mechanisms, cash flow analysis, (time-value -of -money factors, present worth and rate of return), life-cycle assessment (environmental impact analysis), taxes, depreciation and regulations as well as consideration of risks and uncertainties.Recommended background: AREN 2023. This course will be offered in 2020-21, and in alternating years thereafter.",
       "sections": [
-        {"id":"CE 3025-B01","code":"B01","type":"lecture","status":"open","enrolled":46,"capacity":50,"waitlist":{"taken":0,"capacity":15},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":960,"end":1070,"location":"Salisbury Labs 411"}]}
+        {"id":"CE 3025-B01","code":"B01","type":"lecture","status":"open","enrolled":46,"capacity":50,"waitlist":{"taken":0,"capacity":15},"instructors":["Katherine Marois"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":960,"end":1070,"location":"Salisbury Labs 411"}]}
       ],
       "options": [
         ["CE 3025-B01"]
@@ -9278,7 +9278,7 @@
       "sections": [
         {"id":"WPE 1612-B01","code":"B01","type":"workshop","status":"waitlist","enrolled":27,"capacity":25,"waitlist":{"taken":7,"capacity":10},"instructors":["Kathryn Moncrief"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":900,"end":950,"location":"Recreation Center Dance"}]},
         {"id":"WPE 1612-B02","code":"B02","type":"workshop","status":"waitlist","enrolled":29,"capacity":28,"waitlist":{"taken":0,"capacity":10},"instructors":["Catherine Flayhan"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":1020,"end":1070,"location":"Recreation Center Dance"}]},
-        {"id":"WPE 1612-B03","code":"B03","type":"workshop","status":"open","enrolled":23,"capacity":25,"waitlist":{"taken":4,"capacity":10},"instructors":["Meng Le"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":1080,"end":1130,"location":"Recreation Center Dance"}]}
+        {"id":"WPE 1612-B03","code":"B03","type":"workshop","status":"open","enrolled":23,"capacity":25,"waitlist":{"taken":3,"capacity":10},"instructors":["Meng Le"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":1080,"end":1130,"location":"Recreation Center Dance"}]}
       ],
       "options": [
         ["WPE 1612-B01"],
@@ -9294,7 +9294,7 @@
       "level": "Undergraduate",
       "description": "WPE 1613: Succeeding as an Introvert (Pass/NR; 1/12units; Cat I) Does spending time in crowds or at a party wear you out? Do you enjoy time alone? Does the thought of working on a team make you nervous? Are you quiet around your classmates? Do you tend to avoid small talk or get tongue-tied in large groups? Would you rather think about a problem than discuss it with others? If you answered “yes” to several of these questions, this course is for you. Society puts a strong emphasis on extroversion, and those who frequently speak up get more attention and often advance professionally more quickly than their more reserved peers. Yet some of our greatest thinkers and leaders have been introverts. While the teamwork culture of WPI and most professions can present challenges to introverts, career success depends on the ability to work with others. This course will help introverted students learn to thrive at college and throughout their careers. Students will learn about the nature of introversion, including the strengths and challenges of being an introvert. Students will also learn personal and professional skills, such as how to successfully work on a team, present to an audience, manage their energy levels, and have difficult conversations with others. Grades will be Pass/NR.",
       "sections": [
-        {"id":"WPE 1613-B01","code":"B01","type":"workshop","status":"open","enrolled":45,"capacity":46,"waitlist":{"taken":4,"capacity":10},"instructors":["N. Aaron Deskins","Kristin Boudreau"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":720,"end":770,"location":"Innovation Studio 203 Active Learning Classroom South"}]}
+        {"id":"WPE 1613-B01","code":"B01","type":"workshop","status":"open","enrolled":45,"capacity":46,"waitlist":{"taken":3,"capacity":10},"instructors":["N. Aaron Deskins","Kristin Boudreau"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":720,"end":770,"location":"Innovation Studio 203 Active Learning Classroom South"}]}
       ],
       "options": [
         ["WPE 1613-B01"]

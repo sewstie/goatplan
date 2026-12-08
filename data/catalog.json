@@ -8529,8 +8529,10 @@
       "title": "East Asia: Traditions and Modernity",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2027-C",
+      "termLetters": [
+        "C"
+      ]
     },
     {
       "code": "INTL 2310",
@@ -10856,6 +10858,17 @@
       "lastOffered": "2026-B",
       "termLetters": [
         "B"
+      ]
+    },
+    {
+      "code": "MME 527",
+      "title": "Linear Models II",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2027-D",
+      "termLetters": [
+        "C",
+        "D"
       ]
     },
     {
