@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-08T21:16:09Z",
+  "generatedAt": "2026-12-09T23:58:43Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -94,7 +94,7 @@
       "level": "Undergraduate",
       "description": "This course introduces students to the aerodynamics of airfoils, wings, and aircraft in the subsonic and supersonic regimes. Topics covered include: prediction of aerodynamic forces (lift, drag) and moments, dynamic similarity, experimental techniques in aerodynamics, Kutta-Joukowski theorem, circulation, thin airfoil theory, panel methods, finite wing theory, subsonic compressible flow over airfoils, linearized supersonic flow, and viscous flow over airfoils. Recommended background: incompressible and compressible fluid dynamics (AE 2110, AE 3110 or equivalent). Students may not receive credit for both AE 3120 and AE 3711.",
       "sections": [
-        {"id":"AE 3120-B01","code":"B01","type":"lecture","status":"open","enrolled":74,"capacity":90,"waitlist":{"taken":0,"capacity":10},"instructors":["David Olinger"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":480,"end":530,"location":"Higgins Labs 218 Discovery Classroom"}]}
+        {"id":"AE 3120-B01","code":"B01","type":"lecture","status":"open","enrolled":73,"capacity":90,"waitlist":{"taken":0,"capacity":10},"instructors":["David Olinger"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":480,"end":530,"location":"Higgins Labs 218 Discovery Classroom"}]}
       ],
       "options": [
         ["AE 3120-B01"]
@@ -122,7 +122,7 @@
       "level": "Undergraduate",
       "description": "This course introduces students to design of aircraft systems. Students complete a conceptual design of an aircraft in a term-long project. Students are exposed to the aircraft design process, and must establish design specifications, develop and analyze alternative designs, and optimize their designs to meet mission requirements. Students work together in teams to apply material learned in the areas of aerodynamics, aerospace materials, structures, propulsion, flight mechanics, and stability and control, to the preliminary design of an aircraft. The project requirements are selected to reflect real-life aircraft mission requirements, and teams are required to design systems which incorporate appropriate engineering standards and multiple realistic constraints. The teams present their design in a final report and oral presentation. Recommended background: aerodynamics (AE 3120 or equivalent), aerospace structures (AE 3420 or equivalent), air breathing propulsion (AE 4210 or equivalent), aircraft dynamics and control (AE 4310 or equivalent). Students may not receive credit for both AE 4510 and AE 4770.",
       "sections": [
-        {"id":"AE 4510-B01","code":"B01","type":"lecture","status":"open","enrolled":46,"capacity":85,"waitlist":{"taken":0,"capacity":10},"instructors":["Jielong Cai"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":660,"end":710,"location":"Higgins Labs 218 Discovery Classroom"}]}
+        {"id":"AE 4510-B01","code":"B01","type":"lecture","status":"open","enrolled":45,"capacity":85,"waitlist":{"taken":0,"capacity":10},"instructors":["Jielong Cai"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":660,"end":710,"location":"Higgins Labs 218 Discovery Classroom"}]}
       ],
       "options": [
         ["AE 4510-B01"]
@@ -485,8 +485,8 @@
       "level": "Undergraduate",
       "description": "Cat. I (1/6 unit) Continuation of AS4001. Topics include, Air Force Domains, The Total Force, Defense Support of Civil Authority, Law of War, How the Air Force Deploys, Global Hot Spots, and continued emphasis is given to the refinement of communication and leadership skills. A mandatory Leadership Laboratory complements this course by providing advanced leadership experience in officer-type activities, giving students the opportunity to apply the leadership and management principles of this course.",
       "sections": [
-        {"id":"AS 4002-BL01","code":"BL01","type":"lecture","status":"open","enrolled":10,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"37 Institute Air Force"},{"days":["Wed"],"start":780,"end":890,"location":"Unity Hall 420"}]},
-        {"id":"AS 4002-BX01","code":"BX01","type":"lab","status":"open","enrolled":9,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":1010,"location":"Fuller Labs PHU Perreault Hall - Upper Section"}]}
+        {"id":"AS 4002-BL01","code":"BL01","type":"lecture","status":"open","enrolled":13,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"37 Institute Air Force"},{"days":["Wed"],"start":780,"end":890,"location":"Unity Hall 420"}]},
+        {"id":"AS 4002-BX01","code":"BX01","type":"lab","status":"open","enrolled":12,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Jacob Fillinger"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":1010,"location":"Fuller Labs PHU Perreault Hall - Upper Section"}]}
       ],
       "options": [
         ["AS 4002-BL01","AS 4002-BX01"]
@@ -1817,7 +1817,7 @@
       "level": "Undergraduate",
       "description": "Cat. I Continuation of CN 2542. This course continues to build on students’ Chinese conversational skills with a focus on dialogue and mastery of grammatical constructions, as well as character recognition and reading ability. Conversational drills, audio recordings, video, and group interaction will enhance classroom learning. Recommended background: CN 2542 or the equivalent. This course is closed to native speakers of Chinese and heritage speakers except with written permission from the instructor.",
       "sections": [
-        {"id":"CN 2543-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":20,"capacity":18,"waitlist":{"taken":3,"capacity":10},"instructors":["Wen-Hua Du"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Olin Hall 126"}]},
+        {"id":"CN 2543-B01","code":"B01","type":"lecture","status":"waitlist","enrolled":19,"capacity":18,"waitlist":{"taken":3,"capacity":10},"instructors":["Wen-Hua Du"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Olin Hall 126"}]},
         {"id":"CN 2543-B02","code":"B02","type":"lecture","status":"waitlist","enrolled":20,"capacity":18,"waitlist":{"taken":0,"capacity":10},"instructors":["Wen-Hua Du"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Olin Hall 126"}],"description":"Cat. I A continuation of Intermediate Chinese II. This course is designed to expand students' skills in listening comprehension, speaking, reading, and writing. The course continues to enhance students’ vocabulary and introduces more complex grammatical patterns, with more emphasis placed on improving communication skills both orally and in writing. Recommended background: CN 2542. This course satisfies the Inquiry Practicum requirement. This course is closed to native speakers of Chinese and heritage speakers, except with written permission from the coordinator of the Chinese track."}
       ],
       "options": [
