@@ -1,6 +1,6 @@
 {
   "term": {"id":"2026-B","name":"B Term","season":"Fall","year":2026,"start":"2026-10-19","end":"2026-12-11"},
-  "generatedAt": "2026-12-09T23:58:43Z",
+  "generatedAt": "2026-12-11T02:29:09Z",
   "courses": [
     {
       "code": "AB 1532",
@@ -6186,7 +6186,7 @@
       "description": "This course is designed to introduce students to the field of fiber optics, with an emphasis on design and working principles of fiber optical sensors for mechanical, biological, and chemical measurements. Students will be able to learn the basic knowledge and working principles of optical fibers and fiber optical components, as well as practical design guidelines and applications of fiber optical sensing systems. The first half of the course will introduce the fundamentals of fiber optics, including working principles of optical fibers, single-mode and multimode fibers, properties of optical fibers, passive fiber optical devices, light sources, and optical detectors. The second half will focus on practical fiber optical sensors and sensing systems, including working principles of fiber optical sensors, intensitybased and interferometer-based fiber optical sensors, fiber Bragg gratings, and low-coherence fiber optical interferometers. Specifically, design and implementation of fiber optical sensors and sensing systems for strain and pressure measurements will be discussed in detail. Measurement characteristics and signal processing of fiber optical sensing systems for different applications will be introduced. Recommended Background: Undergraduate level stress analysis and wave fundamentals, such as ES 2502, PH 1140. Knowledge of vibrations such as ME 4506 is preferred but not required.",
       "sections": [
         {"id":"ME 5225-B01","code":"B01","type":"lecture","status":"open","enrolled":15,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Olin Hall 223"}]},
-        {"id":"ME 5225-B02","code":"B02","type":"lecture","status":"open","enrolled":15,"capacity":30,"waitlist":{"taken":3,"capacity":20},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"online-async","meetings":[]}
+        {"id":"ME 5225-B02","code":"B02","type":"lecture","status":"open","enrolled":15,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"online-async","meetings":[]}
       ],
       "options": [
         ["ME 5225-B01"],
