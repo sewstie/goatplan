@@ -1,6 +1,6 @@
 {
   "term": {"id":"2027-D","name":"D Term","season":"Spring","year":2027,"start":"2027-03-15","end":"2027-05-05"},
-  "generatedAt": "2026-12-12T02:20:12Z",
+  "generatedAt": "2026-12-13T01:02:24Z",
   "courses": [
     {
       "code": "ACC 2060",
@@ -197,7 +197,7 @@
       "level": "Graduate",
       "description": "This course is an introductory graduate level course. Fundamental topics will be chosen from the following: three-dimensional states of stress; measures of strain; plane stress and plane strain; thermoelasticity; Airy stress function; and energy methods. Applied topics will be chosen from the following: bending and shear stresses on unsymmetric cross-sections; bending of composite beams; bending of curved beams; torsion of thin-walled noncircular cross sections; and failure criteria. Students cannot receive credit for this course if they have taken AE/ME 5380 “Foundations of Elasticity” or AE/ME 5381 “Applied Elasticity”.",
       "sections": [
-        {"id":"AE 5431-D01","code":"D01","type":"lecture","status":"open","enrolled":34,"capacity":35,"waitlist":{"taken":0,"capacity":15},"instructors":["Mark Richman"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 154"}]},
+        {"id":"AE 5431-D01","code":"D01","type":"lecture","status":"open","enrolled":33,"capacity":35,"waitlist":{"taken":0,"capacity":15},"instructors":["Mark Richman"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 154"}]},
         {"id":"AE 5431-D02","code":"D02","type":"lecture","status":"open","enrolled":4,"capacity":35,"waitlist":{"taken":0,"capacity":10},"instructors":["Mark Richman"],"delivery":"online-sync","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Online-synchronous"}]}
       ],
       "options": [
@@ -1978,11 +1978,11 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces students to the structure and behavior of modern digital computers and the way they execute programs. Machine organization topics include the Von Neumann model of execution, functional organization of computer hardware, the memory hierarchy, caching performance, and pipelining. Assembly language topics include representations of numbers in computers, basic instruction sets, addressing modes, stacks and procedures, low-level I/O, and the functions of compilers, assemblers, linkers, and loaders. The course also presents how code and data structures of higher-level languages are mapped into the assembly language and machine representations of a modern processor. Programming projects will be carried out in the C language and the assembly language of a modern processor.Recommended background: CS 2301 or CS 2303, or a significant knowledge of C/C++.",
       "sections": [
-        {"id":"CS 2011-DL01","code":"DL01","type":"lecture","status":"open","enrolled":63,"capacity":135,"waitlist":{"taken":0,"capacity":20},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Salisbury Labs 115 Kinnicutt Hall"}]},
+        {"id":"CS 2011-DL01","code":"DL01","type":"lecture","status":"open","enrolled":64,"capacity":135,"waitlist":{"taken":0,"capacity":20},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Salisbury Labs 115 Kinnicutt Hall"}]},
         {"id":"CS 2011-DX01","code":"DX01","type":"lab","status":"open","enrolled":7,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Taylor Andrews"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":530,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2011-DX02","code":"DX02","type":"lab","status":"open","enrolled":7,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Taylor Andrews"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":540,"end":590,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2011-DX03","code":"DX03","type":"lab","status":"open","enrolled":8,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Taylor Andrews"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Salisbury Labs 123 Computer Lab"}]},
-        {"id":"CS 2011-DX04","code":"DX04","type":"lab","status":"open","enrolled":14,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Taylor Andrews"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Salisbury Labs 123 Computer Lab"}]},
+        {"id":"CS 2011-DX04","code":"DX04","type":"lab","status":"open","enrolled":15,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Taylor Andrews"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2011-DX05","code":"DX05","type":"lab","status":"closed","enrolled":27,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":["Taylor Andrews"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":720,"end":770,"location":"Salisbury Labs 123 Computer Lab"}]}
       ],
       "options": [
@@ -2316,7 +2316,7 @@
       "level": "Graduate",
       "description": "This course introduces students to a methodology and specific design techniques for team-based development of a software system. Against the back-drop of the software engineering life-cycle, this course focuses on the object-oriented paradigm and its supporting processes and tools. Students will be exposed to industrial-accepted standards and tools, such as requirements elicitation, specification, modeling notations, design patterns, software architecture, integrated development environments and testing frameworks. Students will be expected to work together in teams in the complete specification, implementation and testing of a software application. Prerequisites: knowledge of a recursive high-level language and data structures. An undergraduate course in software engineering is desirable.",
       "sections": [
-        {"id":"CS 509-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":6,"capacity":20},"instructors":["Larz White"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"CS 509-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":6,"capacity":20},"instructors":["Larz White"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["CS 509-S01"]
@@ -2554,7 +2554,7 @@
       "level": "Graduate",
       "description": "This course covers core security threats and mitigations at the network level. Topics include: denial-of-service, network capabilities, intrusion detection and prevention systems, worms, botnets, Web attacks, anonymity, honeypots, cybercrime (such as phishing), and legality and ethics. The course prepares students to think broadly and concretely about network security; it is not designed to teach students low-level tools for monitoring or maintaining system security. Assignments and projects will assess each student’s ability to think both conceptually and practically about network security. (Prerequisites: a strong background in computer networking and systems, either at the undergraduate or graduate level, and moderate programming experience.)",
       "sections": [
-        {"id":"CS 558-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":5,"capacity":10},"instructors":["Jun Dai"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":1080,"end":1250,"location":"Higgins Labs 114"}]}
+        {"id":"CS 558-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":4,"capacity":10},"instructors":["Jun Dai"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":1080,"end":1250,"location":"Higgins Labs 114"}]}
       ],
       "options": [
         ["CS 558-S01"]
@@ -2596,7 +2596,7 @@
       "level": "Graduate",
       "description": "This course gives a comprehensive introduction to the field of cryptography and data security. The course begins with the introduction of the concepts of data security, where classical algorithms serve as an example. Different attacks on cryptographic systems are classified. Some pseudo-random generators are introduced. The concepts of public and private key cryptography are developed. As important representatives for secret key schemes, DES and IDEA are described. The public key schemes RSA and ElGamal, and systems based on elliptic curves are then developed. Signature algorithms, hash functions, key distribution and identification schemes are treated as advanced topics. Some advanced mathematical algorithms for attacking cryptographic schemes are discussed. Application examples will include a protocol for security in a LAN and a secure smart card system for electronic banking. Special consideration will be given to schemes which are relevant for network environments. For all schemes, implementation aspects and up-to-date security estimations will be discussed. (Prerequisites: Working knowledge of C; an interest in discrete mathematics and algorithms is highly desirable. Students interested in a further study of the underlying mathematics may register for MA 4891 [B term], where topics in modern algebra relevant to cryptography will be treated.)",
       "sections": [
-        {"id":"CS 578-S01","code":"S01","type":"lecture","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Koksal Mus"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"CS 578-S01","code":"S01","type":"lecture","status":"open","enrolled":10,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Koksal Mus"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["CS 578-S01"]
@@ -2820,7 +2820,7 @@
       "level": "Graduate",
       "description": "Statistical Methods for Machine Learning surveys the statistical methods most useful in machine learning applications. Topics covered include predictive modeling methods, including multiple linear regression, and time series, data dimension reduction, discrimination and classification methods, clustering methods, and committee methods. Students will implement these methods using statistical software. Prerequisites: DS 5002/MA 517, Statistics at the level of MA 2611 and MA 2612 and linear algebra at the level of MA 2071.",
       "sections": [
-        {"id":"DS 502-S02","code":"S02","type":"lecture","status":"open","enrolled":13,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
+        {"id":"DS 502-S02","code":"S02","type":"lecture","status":"open","enrolled":12,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
       ],
       "options": [
         ["DS 502-S02"]
@@ -3208,7 +3208,7 @@
       "level": "Graduate",
       "description": "This course is intended for graduate and seniorlevel undergraduate students. Modern numerical methods and major software packages are reviewed in application to modeling electrical and biomedical sensors, bioelectromagnetics, wireless communications (including wireless body area networks), and power electronics. The course begins with an introduction to computational mesh generation. Triangular surface meshes, volumetric tetrahedral meshes, voxel meshes, and computational human phantoms are studied. The boundary element method or the methodof-moments is introduced and detailed, followed by a review of the finite element method for electromagnetic problems. The finite-difference time-domain method is another major topic of the course. The course also covers ray tracing algorithms in application to wireless networks. Prerequisites: college MATLAB, differential and integral calculus.",
       "sections": [
-        {"id":"ECE 5106-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":15,"capacity":15,"waitlist":{"taken":2,"capacity":5},"instructors":["Sergey Makaroff"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":1080,"end":1250,"location":"Kaven Hall 115"}]}
+        {"id":"ECE 5106-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":15,"capacity":15,"waitlist":{"taken":1,"capacity":5},"instructors":["Sergey Makaroff"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":1080,"end":1250,"location":"Kaven Hall 115"}]}
       ],
       "options": [
         ["ECE 5106-S01"]
@@ -3422,7 +3422,7 @@
       "level": "Graduate",
       "description": "This course gives a comprehensive introduction to the field of cryptography and data security. The course begins with the introduction of the concepts of data security, where classical algorithms serve as an example. Different attacks on cryptographic systems are classified. Some pseudo-random generators are introduced. The concepts of public and private key cryptography are developed. As important representatives for secret key schemes, DES and IDEA are described. The public key schemes RSA and ElGamal, and systems based on elliptic curves are then developed. Signature algorithms, hash functions, key distribution and identification schemes are treated as advanced topics. Some advanced mathematical algorithms for attacking cryptographic schemes are discussed. Application examples will include a protocol for security in a LAN and a secure smart card system for electronic banking. Special consideration will be given to schemes which are relevant for network environments. For all schemes, implementation aspects and up-to-date security estimations will be discussed. (Prerequisites: Working knowledge of C; an interest in discrete mathematics and algorithms is highly desirable. Students interested in a further study of the underlying mathematics may register for MA 4891 [B term], where topics in modern algebra relevant to cryptography will be treated.)",
       "sections": [
-        {"id":"ECE 578-S01","code":"S01","type":"lecture","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Koksal Mus"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"ECE 578-S01","code":"S01","type":"lecture","status":"open","enrolled":10,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Koksal Mus"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["ECE 578-S01"]
@@ -4568,7 +4568,7 @@
       "sections": [
         {"id":"IMGD 1002-D01","code":"D01","type":"lecture","status":"open","enrolled":20,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["John Domenico Calvelli"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Olin Hall 218"}]},
         {"id":"IMGD 1002-D02","code":"D02","type":"lecture","status":"waitlist","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Melissa Kagen"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Olin Hall 223"}]},
-        {"id":"IMGD 1002-D03","code":"D03","type":"lecture","status":"open","enrolled":17,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Karen Stewart"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Stratton Hall 202"}]}
+        {"id":"IMGD 1002-D03","code":"D03","type":"lecture","status":"open","enrolled":16,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Karen Stewart"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Stratton Hall 202"}]}
       ],
       "options": [
         ["IMGD 1002-D01"],
@@ -4753,7 +4753,7 @@
       "level": "Undergraduate",
       "description": "This interdisciplinary course takes a thematic approach to the Middle East, North Africa and Mediterranean region. Themes and topics will vary each time the course is taught, and may include religion and culture, national, ethnic and linguistic identities, the Mediterranean as a contact zone, U.S. political and economic involvement in the region, postcolonialism, war and conflict, migration, forced displacement and refugees, human rights, religious freedom, popular culture, the politics of Islam and secularism, the regional intersections of Judaism, Christianity, and Islam, representations of Islam and other religions in visual culture, gender and media, and the circulation of U.S. culture. Examples and case studies will include locations where WPI has programs in this diverse and dynamic region. No prior background required. Recommended background: None. This course will be offered in academic years ending in even numbers.",
       "sections": [
-        {"id":"INTL 2420-D01","code":"D01","type":"lecture","status":"open","enrolled":15,"capacity":25,"waitlist":{"taken":0,"capacity":5},"instructors":["Mohammed El Hamzaoui"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":720,"end":830,"location":"Stratton Hall 301"}]}
+        {"id":"INTL 2420-D01","code":"D01","type":"lecture","status":"open","enrolled":16,"capacity":25,"waitlist":{"taken":0,"capacity":5},"instructors":["Mohammed El Hamzaoui"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":720,"end":830,"location":"Stratton Hall 301"}]}
       ],
       "options": [
         ["INTL 2420-D01"]
@@ -5125,8 +5125,8 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces students to the principles of decision theory as applied tothe planning, design and management of complex projects. It will be useful tostudents in all areas of engineering, actuarial mathematics as well as those insuch interdisciplinary areas as environmental studies. It emphasizes quantitative,analytic approaches to decision making using the tools of applied mathematics,operations research, probability and computations. Topics covered include: thesystems approach, mathematical modeling, optimization and decision analyses.Case studies from various areas of engineering or actuarial mathematics are usedto illustrate applications of the materials covered in this course.Recommended background: MA 1024. Suggested background: Familiaritywith vectors and matrices. Although the course makes use of computers, noprogramming experience is assumed. Students who have received credit forCE 2010 may not receive credit for MA 2210.",
       "sections": [
-        {"id":"MA 2210-DD01","code":"DD01","type":"discussion","status":"open","enrolled":11,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcus Sarkis-Martins"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Stratton Hall 301"}]},
-        {"id":"MA 2210-DL01","code":"DL01","type":"lecture","status":"open","enrolled":11,"capacity":35,"waitlist":{"taken":0,"capacity":10},"instructors":["Marcus Sarkis-Martins"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Stratton Hall 301"}]}
+        {"id":"MA 2210-DD01","code":"DD01","type":"discussion","status":"open","enrolled":12,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcus Sarkis-Martins"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Stratton Hall 301"}]},
+        {"id":"MA 2210-DL01","code":"DL01","type":"lecture","status":"open","enrolled":12,"capacity":35,"waitlist":{"taken":0,"capacity":10},"instructors":["Marcus Sarkis-Martins"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Stratton Hall 301"}]}
       ],
       "options": [
         ["MA 2210-DD01","MA 2210-DL01"]
@@ -5174,12 +5174,12 @@
       "sections": [
         {"id":"MA 2611-DL01","code":"DL01","type":"lecture","status":"open","enrolled":23,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Balgobin Nandram"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]},
         {"id":"MA 2611-DL02","code":"DL02","type":"lecture","status":"open","enrolled":32,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Unity Hall 520"}]},
-        {"id":"MA 2611-DL03","code":"DL03","type":"lecture","status":"open","enrolled":60,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]},
+        {"id":"MA 2611-DL03","code":"DL03","type":"lecture","status":"open","enrolled":61,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]},
         {"id":"MA 2611-DL04","code":"DL04","type":"lecture","status":"open","enrolled":32,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Charlotte Fowler"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Atwater Kent 233"}]},
         {"id":"MA 2611-DX02","code":"DX02","type":"lab","status":"open","enrolled":23,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Balgobin Nandram"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":540,"end":590,"location":"Stratton Hall 116 Computer Lab"}]},
         {"id":"MA 2611-DX03","code":"DX03","type":"lab","status":"open","enrolled":17,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":600,"end":650,"location":"Stratton Hall 116 Computer Lab"}]},
         {"id":"MA 2611-DX04","code":"DX04","type":"lab","status":"open","enrolled":15,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":660,"end":710,"location":"Stratton Hall 116 Computer Lab"}]},
-        {"id":"MA 2611-DX09","code":"DX09","type":"lab","status":"open","enrolled":30,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":840,"end":890,"location":"Stratton Hall 116 Computer Lab"}]},
+        {"id":"MA 2611-DX09","code":"DX09","type":"lab","status":"open","enrolled":31,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":840,"end":890,"location":"Stratton Hall 116 Computer Lab"}]},
         {"id":"MA 2611-DX10","code":"DX10","type":"lab","status":"open","enrolled":30,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Zheyang Wu"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":780,"end":830,"location":"Stratton Hall 116 Computer Lab"}]},
         {"id":"MA 2611-DX11","code":"DX11","type":"lab","status":"open","enrolled":32,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Charlotte Fowler"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":960,"end":1010,"location":"Stratton Hall 116 Computer Lab"}]}
       ],
@@ -5305,7 +5305,7 @@
       "level": "Undergraduate",
       "description": "Cat. I (14 week course)This course is designed to complement MA 4631 and provide background in principles of statistics. Topics covered include: point and interval estimation; sufficiency, completeness, efficiency, consistency; the Rao-Blackwell theorem and the Cramer-Rao bound; minimum variance unbiased estimators, maximum likelihood estimators and Bayes estimators; tests of hypothesis including uniformly most powerful, likelihood ratio, minimax and bayesian tests.Recommended background: MA 3631 or MA 4631.",
       "sections": [
-        {"id":"MA 4632-S01","code":"S01","type":"lecture","status":"open","enrolled":5,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Buddika Peiris"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1040,"location":"Stratton Hall 301"}]}
+        {"id":"MA 4632-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Buddika Peiris"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1040,"location":"Stratton Hall 301"}]}
       ],
       "options": [
         ["MA 4632-S01"]
@@ -5347,7 +5347,7 @@
       "level": "Undergraduate",
       "description": "Cat. II The course gives an introduction to differential geometry with a focus onRiemannian geometry. Starting with the geometry of curves and surfaces in thethree-dimensional Euclidean space and Riemannian metrics in 2 and higherdimensions, the course introduces the first fundamental form, tangent bundles,vector fields, distance functions and geodesics, followed by covariant derivativesand second fundamental form. The proof of Gauss’s Theorema Egregium ishighlighted. Additional topics are by instructor’s discretion. Students may notreceive credit for both MA 489X and MA 4895.Recommended background: Advanced Linear Algebra and Real Analysis (e.g.,MA 2073 Theoretical Linear Algebra and MA 3831 Principles of Real Analysis,or equivalent)",
       "sections": [
-        {"id":"MA 4895-D01","code":"D01","type":"lecture","status":"open","enrolled":8,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Min Wu"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Stratton Hall 313"}]}
+        {"id":"MA 4895-D01","code":"D01","type":"lecture","status":"open","enrolled":9,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Min Wu"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Stratton Hall 313"}]}
       ],
       "options": [
         ["MA 4895-D01"]
@@ -5389,7 +5389,7 @@
       "level": "Graduate",
       "description": "This course gives students a background in the theory and methods of probability, stochastic processes and statistics for applications. The course begins with a brief review of basic probability, discrete and continuous random variables, expectations, conditional probability and basic statistical inference. Topics covered in greater depth include generating functions, limit theorems, basic stochastic processes, discrete and continuous time Markov chains, and basic queuing theory including M/M/1 and M/G/1 queues. (Prerequisite: knowledge of basic probability at the level of MA 2631 and statistics at the level of MA 2612 is assumed.) This course is offered by special arrangement only, based on expressed student interest.",
       "sections": [
-        {"id":"MA 509-S01","code":"S01","type":"lecture","status":"open","enrolled":7,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Andrea Arnold"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":840,"end":1010,"location":"Stratton Hall 202"}]}
+        {"id":"MA 509-S01","code":"S01","type":"lecture","status":"open","enrolled":8,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Andrea Arnold"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":840,"end":1010,"location":"Stratton Hall 202"}]}
       ],
       "options": [
         ["MA 509-S01"]
@@ -5447,7 +5447,7 @@
       "level": "Graduate",
       "description": "This course is designed to provide background in principles of statistics. Topics covered include estimation criteria: method of moments, maximum likelihood, least squares, Bayes, point and interval estimation, Fisher’s information, Cramer-Rao lower bound, sufficiency, unbiasedness, and completeness, Rao-Blackwell Theorem, efficiency, consistency, interval estimation pivotal quantities, Neyman-Person Lemma, uniformly most powerful tests, unbiased, invariant and similar tests, likelihoodratio tests, convex loss functions, risk functions, admissibility and minimaxity, Bayes decision rules. (Prerequisite: knowledge of the material in MA 540 is assumed.)",
       "sections": [
-        {"id":"MA 541-S01","code":"S01","type":"lecture","status":"open","enrolled":5,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Buddika Peiris"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1040,"location":"Stratton Hall 301"}]}
+        {"id":"MA 541-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Buddika Peiris"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1040,"location":"Stratton Hall 301"}]}
       ],
       "options": [
         ["MA 541-S01"]
@@ -5475,7 +5475,7 @@
       "level": "Graduate",
       "description": "Statistical Methods for Machine Learning surveys the statistical methods most useful in machine learning applications. Topics covered include predictive modeling methods, including multiple linear regression, and time series, data dimension reduction, discrimination and classification methods, clustering methods, and committee methods. Students will implement these methods using statistical software. Prerequisites: DS 5002/MA 517, Statistics at the level of MA 2611 and MA 2612 and linear algebra at the level of MA 2071.",
       "sections": [
-        {"id":"MA 543-S02","code":"S02","type":"lecture","status":"open","enrolled":13,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
+        {"id":"MA 543-S02","code":"S02","type":"lecture","status":"open","enrolled":12,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
       ],
       "options": [
         ["MA 543-S02"]
@@ -5517,7 +5517,7 @@
       "level": "Graduate",
       "description": "Balancing financial risks vs returns by the use ofasset diversification is one of the fundamentaltasks of quantitative financial management. Thiscourse is devoted to the use of mathematicaloptimization and statistics to allocate assets, toconstruct and manage portfolios and to measureand manage the resulting risks. The fist part ofthe course covers Markowitz’s mean-varianceoptimization and efficient frontiers, Sharpe’s singleindex and capital asset pricing models, arbitragepricing theory, structural and statistical multifactormodels, risk allocation and risk budgeting.The second part of the course is devoted to the intertwining of optimization and statisticalmethodologies in modern portfolio management,including resampled efficiency, robust andBayesian statistical methods, the Black-Littermanmodel and robust portfolio optimization.",
       "sections": [
-        {"id":"MA 574-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Marcel Blais"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Stratton Hall 207"}]}
+        {"id":"MA 574-S01","code":"S01","type":"lecture","status":"open","enrolled":3,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Marcel Blais"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Stratton Hall 207"}]}
       ],
       "options": [
         ["MA 574-S01"]
@@ -6419,7 +6419,7 @@
       "sections": [
         {"id":"MU 1100-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":25,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Mitchell Lutch"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Alden Hall B06 Janet Earle Room"}]},
         {"id":"MU 1100-D02","code":"D02","type":"lecture","status":"open","enrolled":20,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Monica Hatch Moysey"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":840,"end":890,"location":"Alden Hall B06 Janet Earle Room"}]},
-        {"id":"MU 1100-D03","code":"D03","type":"lecture","status":"open","enrolled":14,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Monica Hatch Moysey"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":900,"end":950,"location":"Alden Hall B06 Janet Earle Room"}]}
+        {"id":"MU 1100-D03","code":"D03","type":"lecture","status":"open","enrolled":16,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Monica Hatch Moysey"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":900,"end":950,"location":"Alden Hall B06 Janet Earle Room"}]}
       ],
       "options": [
         ["MU 1100-D01"],
@@ -6697,7 +6697,7 @@
       "level": "Undergraduate",
       "description": "What are the connections between music and science, and what can be achieved when they come together? This course will teach students to create science-inspired musical compositions, providing the opportunity to explore the humanistic side of their STEM experiences at WPI. Students will learn interdisciplinary techniques such as data sonification, analyze works of science-art in society, and explore the philosophical questions that arise when differing disciplines are brought together. These activities will culminate in the creation of multimedia compositions performed live in a concert of instrumental and electronic music. Those with a science focus at WPI will have the opportunity to explore their work in a musical context, and those with a humanities background will be empowered to compose works inspired by science. Recommended Background: some background in musical performance and/or composing. Cat II",
       "sections": [
-        {"id":"MU 2502-D01","code":"D01","type":"lecture","status":"open","enrolled":19,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["David Ibbett"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":720,"end":830,"location":"Alden Hall B30 Music Technology Lab"}]}
+        {"id":"MU 2502-D01","code":"D01","type":"lecture","status":"open","enrolled":18,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["David Ibbett"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":720,"end":830,"location":"Alden Hall B30 Music Technology Lab"}]}
       ],
       "options": [
         ["MU 2502-D01"]
@@ -7063,12 +7063,12 @@
       "level": "Undergraduate",
       "description": "Cat. I An introduction to the pivotal ideas and developments of twentieth-century physics. Topics include: special relativity, photoelectric effect, X-rays, Compton scattering, blackbody radiation, DeBroglie waves, uncertainty principle, Bohr theory of the atom, atomic nuclei, radioactivity, and elementary particles. Recommended background: familiarity with material covered in PH 1110 and PH 1120 (or PH 1111 and PH 1121) and completion of MA 1021 and MA 1022.",
       "sections": [
-        {"id":"PH 1130-DD01","code":"DD01","type":"discussion","status":"closed","enrolled":70,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Sathwik Bharadwaj"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Unity Hall 500"}]},
-        {"id":"PH 1130-DL01","code":"DL01","type":"lecture","status":"closed","enrolled":70,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Sathwik Bharadwaj"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Kaven Hall 116"}]},
+        {"id":"PH 1130-DD01","code":"DD01","type":"discussion","status":"open","enrolled":69,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Sathwik Bharadwaj"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Unity Hall 500"}]},
+        {"id":"PH 1130-DL01","code":"DL01","type":"lecture","status":"open","enrolled":69,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Sathwik Bharadwaj"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Kaven Hall 116"}]},
         {"id":"PH 1130-DX01","code":"DX01","type":"lab","status":"closed","enrolled":17,"capacity":17,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":540,"end":650,"location":"Olin Hall 117 Physics Lab"}]},
         {"id":"PH 1130-DX02","code":"DX02","type":"lab","status":"closed","enrolled":18,"capacity":18,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":770,"location":"Olin Hall 117 Physics Lab"}]},
         {"id":"PH 1130-DX03","code":"DX03","type":"lab","status":"closed","enrolled":18,"capacity":18,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":780,"end":890,"location":"Olin Hall 117 Physics Lab"}]},
-        {"id":"PH 1130-DX04","code":"DX04","type":"lab","status":"closed","enrolled":17,"capacity":17,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Thu"],"start":660,"end":770,"location":"Olin Hall 117 Physics Lab"}]}
+        {"id":"PH 1130-DX04","code":"DX04","type":"lab","status":"open","enrolled":16,"capacity":17,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Thu"],"start":660,"end":770,"location":"Olin Hall 117 Physics Lab"}]}
       ],
       "options": [
         ["PH 1130-DD01","PH 1130-DL01","PH 1130-DX01"],
@@ -7828,7 +7828,7 @@
       "description": "Systems Engineering is a multifaceted discipline, involving human, organizational, and various technical variables that work together to create complex systems. This course is an introduction and overview of the methods and disciplines that systems engineers use to define, develop, and deploy systems. It includes specific integrated examples, projects, and team building exercises to aid in understanding and appreciating fundamental principles. Topics covered include; Introduction to Systems Engineering; Requirements Development; Functional Analysis and Requirements Allocation; System Architecture and System Design; Integration, Verification and Validation; Trade Studies; Systems Analysis, Modeling and Simulation; Specialty Engineering; Risk Management; and Technical Planning and Management. (Prerequisite: an undergraduate degree in engineering or science, or permission of the instructor.)",
       "sections": [
         {"id":"SYS 501-LS01","code":"LS01","type":"lecture","status":"open","enrolled":1,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Beth Wilson"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]},
-        {"id":"SYS 501-S01","code":"S01","type":"lecture","status":"open","enrolled":21,"capacity":30,"waitlist":{"taken":11,"capacity":20},"instructors":["Christopher Piccirillo"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"SYS 501-S01","code":"S01","type":"lecture","status":"open","enrolled":22,"capacity":30,"waitlist":{"taken":11,"capacity":20},"instructors":["Christopher Piccirillo"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["SYS 501-LS01"],
@@ -7843,7 +7843,7 @@
       "level": "Graduate",
       "description": "This course introduces students to the business aspects of Systems Engineering (SE) and is designed to help SE professionals integrate Systems Engineering concepts into a professional business practice environment and to improve systems engineers’ understanding fundamental business practices and their relationship to systems engineering.This course will cover how to prepare and evaluate professional quality business plans, project budgets, financial proposals, timelines and technical outlines. This course will also cover topics such as working with stakeholders; understanding competitive advantage and perceived value of systems engineering; various roles of systems engineers from a business practices perspective; contracting for systems engineering services, how systems engineers impact and are impacted by the various corporate operating divisions, and how to ensure quality control. The course will consist of lectures, case studies, class projects and student presentations.",
       "sections": [
-        {"id":"SYS 502-LS01","code":"LS01","type":"lecture","status":"open","enrolled":4,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Jamie Monat"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]}
+        {"id":"SYS 502-LS01","code":"LS01","type":"lecture","status":"open","enrolled":5,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Jamie Monat"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]}
       ],
       "options": [
         ["SYS 502-LS01"]
@@ -7871,7 +7871,7 @@
       "level": "Graduate",
       "description": "This course will study and contrast various important architectural frameworks, representations, tools, and methodologies in order to provide scalable and flexible approaches for enterprises operating in dynamic and complex environments. Enterprise-level system architecting tools will be discussed and demonstrated. At a minimum, the DoDAF, FEAF, Zachman, and TOGAF architectural frameworks will be discussed in depth. Other topics will include analysis of architectural alternatives to meet physical and logical objectives and providing information and systems assurance in an environment that takes people, processes, and technology into account. Modeling tools such as UML/SysML and the use of model-driven architectures will be presented. Validation of the architecture with stakeholders will be discussed. Methods of identifying risks and opportunities associated with the architectural choice will be explored. Practical examples will be included for illustration. (Prerequisite: SYS 501 Concepts of Systems Engineering)",
       "sections": [
-        {"id":"SYS 510-S01","code":"S01","type":"lecture","status":"open","enrolled":16,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Robert Tranchina"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"SYS 510-S01","code":"S01","type":"lecture","status":"open","enrolled":17,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Robert Tranchina"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["SYS 510-S01"]
@@ -8323,7 +8323,7 @@
       "level": "Undergraduate",
       "description": "Club Sports are activities in various sports and wellness that are organized and recognized by SGA as Class II organizations and open to any undergraduate student. Students who are properly registered in advance for the club activity in their interest area (more information regarding Club Sports can be found at wpi.edu/+techsync) and meet the established criteria for participation by the club as well as by PERA department policy, may be eligible for WPE course credit. Practice and/or competition times vary but are generally in the evenings and weekends. Participating students may incur additional fees for equipment, travel, and/or uniforms",
       "sections": [
-        {"id":"WPE 1214-S01","code":"S01","type":"workshop","status":"open","enrolled":1,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"WPE 1214-S01","code":"S01","type":"workshop","status":"open","enrolled":2,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["WPE 1214-S01"]
