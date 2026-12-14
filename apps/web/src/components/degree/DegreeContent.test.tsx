@@ -277,6 +277,11 @@ describe("the first visit", () => {
 });
 
 describe("the sheet", () => {
+  beforeEach(() =>
+    vi.useFakeTimers({ toFake: ["Date"], now: new Date(2026, 10, 6) }),
+  );
+  afterEach(() => vi.useRealTimers());
+
   const someCourses = () => [
     saved("CS 1101", { term: "A Term 2026" }),
     saved("MA 1021"),
