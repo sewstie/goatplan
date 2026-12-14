@@ -41,6 +41,9 @@ Thumbs.db
 npm-debug.log*
 *.log
 
+# Playwright run state when it's started from the repo root
+/test-results/
+
 # Local AI agent files and working notes (never committed)
 /AGENTS.md
 CLAUDE.local.md
