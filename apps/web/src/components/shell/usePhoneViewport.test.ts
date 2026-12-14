@@ -38,6 +38,13 @@ describe("usePhoneViewport", () => {
     expect(result.current).toBe(true);
   });
 
+  it("is right on the first render, so a panel opened on a phone never starts as a popover", () => {
+    mockMatchMedia(true);
+    const renders: boolean[] = [];
+    renderHook(() => renders.push(usePhoneViewport()));
+    expect(renders[0]).toBe(true);
+  });
+
   it("reports false at tablet width and up", () => {
     mockMatchMedia(false);
     const { result } = renderHook(() => usePhoneViewport());
