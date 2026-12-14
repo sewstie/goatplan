@@ -74,7 +74,7 @@ Record real evidence before claiming any of the following:
 
 - Student-by-student Workday agreement, advisor-approved substitutions and sheet verification.
 - Successful Google Calendar and Apple Calendar imports, including date exceptions and daylight saving.
-- Production analytics delivery. The event helper requires configuration and a loaded Umami client; the root layout does not install it.
+- Production analytics delivery. The root layout loads Umami only when `NEXT_PUBLIC_UMAMI_WEBSITE_ID` is set for a production build on goatplan.vercel.app.
 - Usability feedback or owner screenshot approval. Automated fixtures are not a friend test.
 - A deployment or public release decision. Source changes and a Git push alone do not prove deployment.
 

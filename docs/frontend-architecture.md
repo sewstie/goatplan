@@ -249,8 +249,9 @@ screen theme. See [theme behavior](degree-dark-theme.md).
 Feedback links open the repository's GitHub issue form. `lib/analytics/track`
 sends a small named event only in production, with
 `NEXT_PUBLIC_UMAMI_WEBSITE_ID` set and `window.umami` already available. The
-current root layout does not install an Umami script. The event helper does not
-prove production delivery or create analytics infrastructure.
+root layout loads the Umami script under the same conditions. The planner store
+sends `schedules_generated` through an injected `track`, once per term per page
+visit. See [development](development.md) for the events and setup.
 
 ## Verification
 

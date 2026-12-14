@@ -1,4 +1,5 @@
 import { createStore, type StoreApi } from "zustand/vanilla";
+import { track } from "@/lib/analytics/track";
 import { isTermId } from "@/lib/data/load";
 import { openTerms, pickDefaultTerm } from "@/lib/data/terms";
 import type { TermFile, TermIndex } from "@/lib/data/types";
@@ -54,6 +55,7 @@ export interface PlannerDeps {
   storage: DraftStorage | null;
   solveDelayMs?: number;
   now?: () => Date;
+  track?: typeof track;
 }
 
 const initialState: PlannerState = {
@@ -138,9 +140,20 @@ function withChoices(
   return Object.keys(choices).length > 0 ? { ...rest, [key]: choices } : rest;
 }
 
+/** Rough size of an answer, so analytics never gets exact counts. */
+function foundBucket(total: number): string {
+  if (total === 1) return "1";
+  if (total <= 10) return "2-10";
+  if (total <= 100) return "11-100";
+  return "100+";
+}
+
 export function createPlannerStore(deps: PlannerDeps): StoreApi<PlannerStore> {
   const solveDelayMs = deps.solveDelayMs ?? SOLVE_DELAY_MS;
   const now = deps.now ?? (() => new Date());
+  const sendEvent = deps.track ?? track;
+  // Terms that already sent schedules_generated, so each counts once per page visit.
+  const countedTerms = new Set<string>();
   let solveTimer: ReturnType<typeof setTimeout> | null = null;
   // Each new term load or solve bumps its token, so answers to older ones are dropped.
   let termToken = 0;
@@ -246,6 +259,13 @@ export function createPlannerStore(deps: PlannerDeps): StoreApi<PlannerStore> {
         }
         const response = await askEngine(request, termId);
         if (token !== solveToken) return false;
+        if (response.ok && response.total > 0 && !countedTerms.has(termId)) {
+          countedTerms.add(termId);
+          sendEvent("schedules_generated", {
+            term: termId,
+            found: foundBucket(response.total),
+          });
+        }
         const wanted = showNext;
         showNext = null;
         const schedules = response.ok ? response.schedules : [];

@@ -182,9 +182,17 @@ contains CI and data-update workflows, not a tracked deployment workflow. A push
 to `main` does not by itself establish which hosted version is live.
 
 Plans and degree history remain in each browser's storage, independently of
-hosting. JSON history backups are explicit. Optional analytics requires both
-`NEXT_PUBLIC_UMAMI_WEBSITE_ID` and a loaded Umami client; setting the variable
-alone does not install its script.
+hosting. JSON history backups are explicit.
+
+Analytics uses Umami Cloud. The root layout loads the Umami script only in a
+production build with `NEXT_PUBLIC_UMAMI_WEBSITE_ID` set, and the script only
+counts visits on `goatplan.vercel.app`, so previews and localhost never count.
+To turn it on, set `NEXT_PUBLIC_UMAMI_WEBSITE_ID` to the Umami website ID for
+Production in Vercel and redeploy; the variable is read at build time. Events:
+`schedules_generated` (once per term per page visit, with the term and a rough
+count: `1`, `2-10`, `11-100` or `100+`), `plan_saved`, `share_link_created`,
+`ics_exported`, `degree_opened` and `degree_major_requested`. A blocked script
+does nothing to the app.
 
 ## Commits and integration
 

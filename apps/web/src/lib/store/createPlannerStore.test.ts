@@ -64,6 +64,7 @@ function setup(
     }),
     storage,
     now: () => NOW,
+    track: vi.fn(),
   };
   const store = createPlannerStore(deps);
   return { store, engine, deps, storage, state: () => store.getState() };
@@ -641,6 +642,61 @@ describe("actions", () => {
     expect(engine.solve.mock.calls[0][0]).toEqual(
       engine.solve.mock.calls[1][0],
     );
+  });
+});
+
+describe("schedules_generated event", () => {
+  it("sends once per term, for the first answer with schedules", async () => {
+    const { state, engine, deps } = setup();
+    await state().init();
+    state().addCourse("AE 2320");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    state().addCourse("AE 2410");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    expect(deps.track.mock.calls).toEqual([
+      ["schedules_generated", { term: "2027-C", found: "2-10" }],
+    ]);
+
+    engine.solve.mockImplementation(async (request) => ({
+      ...solved(request, "2027-D"),
+      total: 101,
+    }));
+    await state().setTerm("2027-D");
+    state().addCourse("AE 2320");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    await state().setTerm("2027-C");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    expect(deps.track.mock.calls).toEqual([
+      ["schedules_generated", { term: "2027-C", found: "2-10" }],
+      ["schedules_generated", { term: "2027-D", found: "100+" }],
+    ]);
+  });
+
+  it("never sends for an empty or failed answer", async () => {
+    const { state, engine, deps } = setup();
+    await state().init();
+    engine.solve
+      .mockImplementationOnce(async (request) => ({
+        ...solved(request),
+        total: 0,
+        schedules: [],
+      }))
+      .mockResolvedValueOnce({
+        ok: false,
+        version: 1,
+        error: { code: "internal", message: "Bug", detail: null },
+      })
+      .mockRejectedValueOnce(
+        new EngineFailureError("workerCrashed", "The engine worker crashed."),
+      );
+    state().addCourse("AE 2320");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    state().addCourse("AE 2410");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    state().removeCourse("AE 2410");
+    await vi.advanceTimersByTimeAsync(SOLVE_DELAY_MS);
+    expect(engine.solve).toHaveBeenCalledTimes(3);
+    expect(deps.track).not.toHaveBeenCalled();
   });
 });
 
