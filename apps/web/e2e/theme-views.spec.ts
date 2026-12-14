@@ -187,7 +187,9 @@ for (const width of [1440, 834, 375]) {
     }
     expect(links[1]).toBe(links[0]);
     expect(calendars[1]).toBe(calendars[0]);
-    expect(calendars[0]).toContain("SUMMARY:AE 2410 Lecture C01");
+    expect(calendars[0]).toContain(
+      "SUMMARY:AE 2410 Introduction to Aerospace Structures",
+    );
     expect(sectionLists).toEqual([
       "AE 2320 — CL01 (lecture), CX02 (lab)\nAE 2410 — C01 (lecture)\nAE 2210 — C01 (lecture)",
       "AE 2320 — CL01 (lecture), CX02 (lab)\nAE 2410 — C01 (lecture)\nAE 2210 — C01 (lecture)",
