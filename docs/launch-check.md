@@ -110,13 +110,42 @@ these platform-specific comparisons; its behavior-only command is
 
 A later stress run of the phone menu-close test (`--repeat-each=20 --workers=3`)
 still failed the More actions focus assertion in 3 runs, with 17 passing. The
-single successful full behavioral run does not resolve this intermittent failure.
-The direct dialog focus target and unmount regressions pass in Vitest, but the
-native browser timing issue needs further diagnosis. A follow-up instrumented
-browser attempt was blocked before tests by Turbopack's sandbox port-binding
-error. No debug instrumentation remains in source.
+December 14 check below found the cause and fixed it. No debug instrumentation
+remains in source.
 
 Git integration was also blocked when the workspace denied creating
 `.git/index.lock`. The checked edits were not committed, merged or pushed by that
 attempt. Re-run verification and integration when Git writes and browser startup
 are available.
+
+## End-to-end fix, December 14, 2026
+
+The CI end-to-end job had failed on `main` since November 21. Branch
+`fix/e2e-green-main` (pull request #8) fixed it. `theme-views.spec.ts` still
+expected the calendar event title from before the Outlook export change, and the
+phone menu focus test failed intermittently.
+
+The menu failure was an app bug. `usePhoneViewport` started as `false` on every
+mount, not only during hydration. Share and Export opened from the ⋯ menu
+therefore showed the desktop popover for one frame before the phone sheet
+replaced it. An Escape in that frame closed the menu first. The sheet then opened
+inside the hidden menu as an invisible modal, and focus fell to the page body.
+Browser logging showed no dialog close event in the failing runs, so the dialog's
+focus handlers were not racing. The hook now uses `useSyncExternalStore`.
+Hydration still starts as `false`, and anything mounted later reads the real
+viewport on its first render. A Vitest regression test covers the first render.
+
+| Check                                             | Result                                      |
+| ------------------------------------------------- | ------------------------------------------- |
+| `npm run lint`                                    | Passed                                      |
+| `npm run test:degree-sheets -w web`               | 45 passed                                   |
+| `npm run build`                                   | Passed                                      |
+| `npm run test -w web`                             | 2,009 passed, 10 skipped                    |
+| `npm run test:e2e -w web -- --ignore-snapshots`   | 560 passed, 9 skipped in each of three runs |
+| CI end-to-end job on pull request #8              | 557 passed, 12 skipped                      |
+| Menu stress run, `production` project, before fix | 2 failed in 150 runs                        |
+| Menu stress run, `production` project, after fix  | 320 of 320 passed                           |
+| Menu stress run, `phone` project, after fix       | 20 of 20 passed                             |
+
+CI skips three more tests than a local run because three `desktop-scale.spec.ts`
+checks run only on macOS. Screenshot baselines were not changed.
