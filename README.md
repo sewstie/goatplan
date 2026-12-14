@@ -6,6 +6,10 @@ compiled to WebAssembly. Plans and course history are saved in browser storage.
 
 GoatPlan is not affiliated with or endorsed by Worcester Polytechnic Institute.
 
+**Live:** [goatplan.vercel.app](https://goatplan.vercel.app)
+
+![The GoatPlan planner with a C Term 2027 week: CS 2303, MA 1023, PH 1120 and WR 1010 on a Monday to Friday calendar, the course list on the left and the selected course's sections on the right](docs/images/goatplan-planner.png)
+
 ## What it does
 
 - Search published courses, compare sections and professors, lock sections, and
