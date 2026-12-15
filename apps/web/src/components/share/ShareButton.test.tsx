@@ -54,6 +54,7 @@ async function setup() {
     loadTermIndex: async () => ({ terms: [termSummary("2027-C")] }),
     loadTerm: async (id) => termFile(id),
     takeTermBuffer: () => null,
+    track: () => {},
   });
   await store.getState().init();
   render(

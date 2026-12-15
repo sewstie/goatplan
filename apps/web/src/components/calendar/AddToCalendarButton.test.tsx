@@ -100,6 +100,7 @@ async function setup(
     loadTermIndex: async () => ({ terms: [{ ...termSummary(termId) }] }),
     loadTerm: async (id) => term(id),
     takeTermBuffer: () => null,
+    track: () => {},
   });
   await store.getState().init();
   render(
