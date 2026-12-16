@@ -213,9 +213,9 @@ it("says which sections stay out for having no set time", async () => {
 it("leaves days off out of the file", async () => {
   const { user } = await openExport(["AE 2320"]);
   await user.click(screen.getByRole("button", { name: "Download .ics" }));
-  expect(await readBlob(downloads[0].blob)).toContain(
-    "EXDATE;TZID=America/New_York:20270118T",
-  );
+  const text = await readBlob(downloads[0].blob);
+  expect(text).toContain("DTSTART;TZID=America/New_York:20270125T");
+  expect(text).not.toContain("20270118T");
 });
 
 it("still downloads when the term has no calendar entry, once the student accepts that", async () => {

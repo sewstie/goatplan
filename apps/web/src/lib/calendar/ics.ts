@@ -211,17 +211,20 @@ function meetingEvents(
       utcDay(entry.date),
     ),
   );
-  const removed = days.filter((day) => changed.has(day));
+  // Start on the first real class day, so a series never starts on a day it skips.
+  const first = days.find((day) => !changed.has(day));
   const weekly =
-    days.length > removed.length
-      ? eventLines(uid, courseFields, section, meeting, days[0], stamp, [
+    first === undefined
+      ? []
+      : eventLines(uid, courseFields, section, meeting, first, stamp, [
           `RRULE:FREQ=WEEKLY;BYDAY=${meeting.days.map((day) => day.slice(0, 2).toUpperCase()).join(",")};UNTIL=${until(dates.end)}`,
-          ...removed.map(
-            (day) =>
-              `EXDATE;TZID=${TIME_ZONE}:${localTime(day, meeting.start)}`,
-          ),
-        ])
-      : [];
+          ...days
+            .filter((day) => day > first && changed.has(day))
+            .map(
+              (day) =>
+                `EXDATE;TZID=${TIME_ZONE}:${localTime(day, meeting.start)}`,
+            ),
+        ]);
   const swapped = (calendar?.swaps ?? [])
     .filter(
       (swap) =>
