@@ -41,6 +41,24 @@ describe("credits per term", () => {
   });
 });
 
+describe("transfer record check", () => {
+  const status = (courses: HistoryCourse[]) =>
+    checkRows([], { manual: [], courses }).find((row) => row.id === "transfer")
+      ?.status;
+
+  it("only appears when there is transfer, exam or typed-in credit", () => {
+    expect(status([])).toBeUndefined();
+    expect(status([course("CS 1101")])).toBeUndefined();
+    expect(
+      status([course("MA 1021", { apIb: true, creditSource: "ap" })]),
+    ).toBe("met");
+    expect(status([course("CH 1010", { creditSource: "transfer" })])).toBe(
+      "met",
+    );
+    expect(status([course("XX 1000", { source: "typed" })])).toBe("check");
+  });
+});
+
 describe("humanities check texts", () => {
   const check = (
     id: string,
