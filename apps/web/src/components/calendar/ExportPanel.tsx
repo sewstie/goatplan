@@ -101,6 +101,10 @@ export function ExportPanel({
           <ul className="list-disc pt-6 pl-16 text-8-5 leading-16 text-ink-muted">
             <li>Open the file in Apple Calendar or Outlook.</li>
             <li>
+              Outlook: import into a new, separate calendar. Delete that
+              calendar before you import a newer file.
+            </li>
+            <li>
               If Outlook shows every class in one color, assign a color to each
               course code in Manage Categories.
             </li>

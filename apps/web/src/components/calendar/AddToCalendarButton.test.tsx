@@ -166,6 +166,9 @@ it("downloads the chosen sections as a calendar file and records the event", asy
   expect(dialog).toHaveTextContent(
     "Google Calendar: Settings, then Import & export.",
   );
+  expect(dialog).toHaveTextContent(
+    "Outlook: import into a new, separate calendar. Delete that calendar before you import a newer file.",
+  );
 });
 
 it("works from the keyboard and downloads again on request", async () => {
