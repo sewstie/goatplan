@@ -61,6 +61,9 @@ function calendarRoom(location: string): string {
     .join(" / ");
 }
 
+// Raise when the event format changes, so calendars replace events imported
+// from an older file. Files before this had no SEQUENCE, which means 0.
+const FORMAT_VERSION = 1;
 const TIME_ZONE = "America/New_York";
 const DAY_MS = 86_400_000;
 const HOUR_MS = 3_600_000;
@@ -184,6 +187,8 @@ function eventLines(
     "BEGIN:VEVENT",
     `UID:${uid}@goatplan`,
     `DTSTAMP:${stamp}`,
+    `LAST-MODIFIED:${stamp}`,
+    `SEQUENCE:${FORMAT_VERSION}`,
     ...courseFields,
     `DTSTART;TZID=${TIME_ZONE}:${localTime(day, meeting.start)}`,
     `DTEND;TZID=${TIME_ZONE}:${localTime(day, meeting.end)}`,

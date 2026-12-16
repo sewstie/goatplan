@@ -99,6 +99,8 @@ describe("buildIcs", () => {
     expect(only(buildIcs([lecture], term, now))).toEqual([
       "UID:2027-C-PH%201110-CL01-0@goatplan",
       "DTSTAMP:20261031T163005Z",
+      "LAST-MODIFIED:20261031T163005Z",
+      "SEQUENCE:1",
       "SUMMARY:PH 1110",
       "CATEGORIES:Blue Category,PH 1110",
       "COLOR:Blue",
@@ -413,6 +415,8 @@ describe("days off and swapped days", () => {
     expect(oneOff).toEqual([
       "UID:2027-C-B%201-C01-0-20270113@goatplan",
       "DTSTAMP:20261031T163005Z",
+      "LAST-MODIFIED:20261031T163005Z",
+      "SEQUENCE:1",
       "SUMMARY:B 1",
       "CATEGORIES:Green Category,B 1",
       "COLOR:Green",
@@ -650,6 +654,13 @@ describe("the D Term 2027 plan from the Outlook report", () => {
         ["SU", "MO", "TU", "WE", "TH", "FR", "SA"][day],
       );
       expect(field(event, "EXDATE")).not.toContain(start);
+    }
+  });
+
+  it("marks every event so importing it again replaces an older copy", () => {
+    for (const event of all) {
+      expect(field(event, "SEQUENCE")).toEqual(["1"]);
+      expect(field(event, "LAST-MODIFIED")).toEqual(["20261031T163005Z"]);
     }
   });
 
