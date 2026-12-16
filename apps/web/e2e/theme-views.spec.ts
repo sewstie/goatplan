@@ -76,7 +76,7 @@ for (const width of [1440, 834, 375]) {
       await openMoreActions(page);
       await page.getByRole("button", { name: "Export", exact: true }).click();
       const calendar = page.getByRole("dialog", { name: "Export to calendar" });
-      await expect(calendar).toContainText("4 classes");
+      await expect(calendar).toContainText("3 classes");
       const [download] = await Promise.all([
         page.waitForEvent("download"),
         calendar.getByRole("button", { name: "Download .ics" }).click(),

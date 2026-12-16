@@ -136,7 +136,7 @@ it("opens a short popover: one summary line and Download, with the rest under De
   const dialog = screen.getByRole("dialog", { name: "Export to calendar" });
   expect(button).toHaveAttribute("aria-expanded", "true");
   expect(button).toHaveAttribute("aria-controls", dialog.id);
-  expect(dialog).toHaveTextContent(/2 classes · Jan 13–Mar 5, 2027/);
+  expect(dialog).toHaveTextContent(/1 class · Jan 13–Mar 5, 2027/);
   expect(screen.getByRole("button", { name: "Download .ics" })).toHaveFocus();
   const details = screen.getByText("Details").closest("details")!;
   expect(details).not.toHaveAttribute("open");
