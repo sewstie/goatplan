@@ -82,6 +82,32 @@ The removed source watcher is not part of current maintenance. Daily course-data
 updates and cached live seats remain. No personal outreach or external account
 setup is performed by the project checks.
 
+### Doubled classes in Outlook, December 15, 2026
+
+After one import of a D Term 2027 file into Outlook on the web, the week of
+Mar 14–20 showed every class twice. The extra events were single, non-repeating
+events in the export format used before commit b506fd5, one on each series'
+first class day, with the same event IDs as the new file.
+
+- For that plan (PH 1120 DS01, DS01-Multipurpose and DX15; MA 2071 DL02 and
+  DD07), both the current export and the one before b506fd5 make 8 events: one
+  series per meeting plus one-offs on Mar 30 and May 5. Neither makes an extra
+  event on a first class day. The doubles were most likely left over from an
+  older GoatPlan file imported into the same Outlook account, which Outlook kept
+  when the new file reused the event IDs.
+- A series could start on a day it also skipped. Every C Term 2027 Wednesday
+  series started on Jan 13, which follows Monday's schedule. Series now start on
+  their first real class day.
+- Every event now has `SEQUENCE` and `LAST-MODIFIED`, so calendars that compare
+  them treat a new file as newer than one from before. Event IDs are unchanged.
+- The Export panel tells Outlook users to import into a separate calendar and
+  delete it before importing a newer file.
+
+Still to check by hand: import the new D Term file into a fresh Outlook calendar
+and confirm the week of Mar 15 has no doubles. Import a C Term file and confirm
+Wednesday, Jan 13 has no lab. Re-importing over an older file in Google Calendar
+and Apple Calendar is not checked.
+
 ## Local integration check, November 8, 2026
 
 The documentation refresh checked the current working tree, including the

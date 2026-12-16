@@ -12,6 +12,8 @@ export interface ExportSection {
 
 export interface ExportSummary {
   termDates: string;
+  /** Courses with at least one class time. */
+  classes: number;
   sections: ExportSection[];
   untimed: string[];
   /** "Feb 25 · Academic Advising Day", one per day. */
@@ -59,7 +61,7 @@ const inRange = (date: string, { start, end }: DateRange) =>
 
 /** "4 classes · Jan 13–Mar 5, 2027 · 1 left out", the line at the top of Export. */
 export function exportLine(summary: ExportSummary): string {
-  const count = summary.sections.length;
+  const count = summary.classes;
   const parts = [
     `${count} ${count === 1 ? "class" : "classes"}`,
     summary.termDates,
@@ -107,6 +109,9 @@ export function exportSummary(
   const notes = calendar?.notes.filter(included).map((note) => note.text) ?? [];
   return {
     termDates: `${span(term)}, ${term.end.slice(0, 4)}`,
+    classes: schedule.filter((course) =>
+      course.sections.some((section) => section.meetings.length > 0),
+    ).length,
     sections,
     untimed,
     holidays: noClass.map((day) => `${shortDate(day.date)} · ${day.name}`),

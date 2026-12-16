@@ -1,5 +1,10 @@
 import type { AuditCheck, AuditLine, AuditSuccess } from "@/lib/engine/types";
-import type { CreditSource, DegreeHistory, HistoryCourse } from "./history";
+import {
+  isPriorCredit,
+  type CreditSource,
+  type DegreeHistory,
+  type HistoryCourse,
+} from "./history";
 import { detectHuaPath, huaPathNote, parseHuaPath } from "./humanities";
 import { coursesInDoubt, lineState, manualItemForLine } from "./progress";
 import { loadedRequirements, SECTIONS, SPORTS_ITEM } from "./requirements";
@@ -421,6 +426,16 @@ export function checkPills(
       result.checks.find((check) => check.id === id)?.state ?? "not-met",
     );
   const typed = history.courses.some((course) => course.source === "typed");
+  const transfer: CheckPill[] =
+    typed || history.courses.some(isPriorCredit)
+      ? [
+          {
+            id: "transfer",
+            name: "Transfer record",
+            state: typed ? "review" : "met",
+          },
+        ]
+      : [];
   return [
     ...result.checks
       .filter((check) =>
@@ -438,11 +453,7 @@ export function checkPills(
     ...(result.checks.some((check) => check.id === "hua-depth")
       ? [{ id: "hua-depth", name: "HUA theme", state: state("hua-depth") }]
       : []),
-    {
-      id: "transfer",
-      name: "Transfer record",
-      state: typed ? "review" : history.courses.length > 0 ? "met" : "missing",
-    },
+    ...transfer,
   ];
 }
 

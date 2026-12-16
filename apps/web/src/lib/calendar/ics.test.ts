@@ -53,13 +53,13 @@ function only(text: string): string[] {
 }
 
 describe("buildIcs", () => {
-  it("exports catalog titles, WPI room codes and a consistent color per course", () => {
+  it("exports catalog titles with small words lowercased, WPI room codes and a consistent color per course", () => {
     const history = {
       ...course(
         "HI 2320",
         section("HI 2320", "CL01", { meetings: lecture.sections[0].meetings }),
       ),
-      title: "Modern European History",
+      title: "Modern European History In The West",
     };
     const calculus = {
       ...course(
@@ -80,7 +80,9 @@ describe("buildIcs", () => {
     const blocks = events(
       buildIcs([history, calculus], term, now, termCalendar(term.id)),
     );
-    expect(blocks[0]).toContain("SUMMARY:HI 2320 Modern European History");
+    expect(blocks[0]).toContain(
+      "SUMMARY:HI 2320 Modern European History in the West",
+    );
     expect(blocks[2]).toContain("SUMMARY:MA 1024 Calculus IV");
     expect(blocks[2]).toContain("LOCATION:SL115");
     expect(
@@ -99,6 +101,8 @@ describe("buildIcs", () => {
     expect(only(buildIcs([lecture], term, now))).toEqual([
       "UID:2027-C-PH%201110-CL01-0@goatplan",
       "DTSTAMP:20261031T163005Z",
+      "LAST-MODIFIED:20261031T163005Z",
+      "SEQUENCE:1",
       "SUMMARY:PH 1110",
       "CATEGORIES:Blue Category,PH 1110",
       "COLOR:Blue",
@@ -395,16 +399,17 @@ describe("days off and swapped days", () => {
     return event.filter((line) => line.startsWith("EXDATE"));
   }
 
-  it("removes Wednesday classes on Jan 13 and adds Monday classes as a one-off", () => {
+  it("starts Wednesday classes after Jan 13 and adds Monday classes as a one-off", () => {
     const [wednesday, monday, oneOff, ...rest] = build(
       meetsOn("A 1", ["Wed"]),
       meetsOn("B 1", ["Mon"]),
     );
     expect(rest).toEqual([]);
     expect(wednesday).toContain("SUMMARY:A 1");
-    expect(exdates(wednesday)).toContain(
-      "EXDATE;TZID=America/New_York:20270113T090000",
+    expect(wednesday).toContain(
+      "DTSTART;TZID=America/New_York:20270120T090000",
     );
+    expect(exdates(wednesday)).toEqual([]);
     expect(monday).toContain("SUMMARY:B 1");
     expect(exdates(monday)).not.toContain(
       "EXDATE;TZID=America/New_York:20270113T090000",
@@ -412,6 +417,8 @@ describe("days off and swapped days", () => {
     expect(oneOff).toEqual([
       "UID:2027-C-B%201-C01-0-20270113@goatplan",
       "DTSTAMP:20261031T163005Z",
+      "LAST-MODIFIED:20261031T163005Z",
+      "SEQUENCE:1",
       "SUMMARY:B 1",
       "CATEGORIES:Green Category,B 1",
       "COLOR:Green",
@@ -468,22 +475,19 @@ describe("days off and swapped days", () => {
 
   it("does both when a meeting runs on Monday and Wednesday", () => {
     const [weekly, oneOff] = build(meetsOn("A 1", ["Mon", "Wed"]));
-    expect(exdates(weekly)).toEqual([
-      "EXDATE;TZID=America/New_York:20270113T090000",
-      "EXDATE;TZID=America/New_York:20270118T090000",
-    ]);
+    expect(weekly).toContain("DTSTART;TZID=America/New_York:20270120T090000");
+    expect(exdates(weekly)).toEqual([]);
     expect(oneOff).toContain("DTSTART;TZID=America/New_York:20270113T090000");
   });
 
-  it("removes Jan 18 and Feb 12 only from the classes that meet on those days", () => {
+  it("skips Jan 18 and Feb 12 only for the classes that meet on those days", () => {
     const [monday, , friday, tuesday] = build(
       meetsOn("A 1", ["Mon"]),
       meetsOn("B 1", ["Fri"]),
       meetsOn("C 1", ["Tue"]),
     );
-    expect(exdates(monday)).toEqual([
-      "EXDATE;TZID=America/New_York:20270118T090000",
-    ]);
+    expect(monday).toContain("DTSTART;TZID=America/New_York:20270125T090000");
+    expect(exdates(monday)).toEqual([]);
     expect(exdates(friday)).toEqual([
       "EXDATE;TZID=America/New_York:20270212T090000",
     ]);
@@ -537,6 +541,36 @@ describe("days off and swapped days", () => {
     ).toEqual([]);
   });
 
+  it("starts after a first day with no classes and still skips later days off", () => {
+    const [weekly, ...rest] = build(
+      meetsOn("A 1", ["Mon", "Fri"], {
+        start: "2027-01-18",
+        end: "2027-03-05",
+      }),
+    );
+    expect(rest).toEqual([]);
+    expect(weekly).toContain("DTSTART;TZID=America/New_York:20270122T090000");
+    expect(exdates(weekly)).toEqual([
+      "EXDATE;TZID=America/New_York:20270212T090000",
+    ]);
+  });
+
+  it("starts a C Term Wednesday lab on Jan 20, since Jan 13 follows Monday's schedule", () => {
+    const lab = course(
+      "CS 2303",
+      section("CS 2303", "CX15", {
+        type: "lab",
+        meetings: [{ days: ["Wed"], start: 780, end: 830, location: "" }],
+      }),
+    );
+    const [weekly, ...rest] = events(
+      buildIcs([lab], term, now, termCalendar(term.id)),
+    );
+    expect(rest).toEqual([]);
+    expect(weekly).toContain("DTSTART;TZID=America/New_York:20270120T130000");
+    expect(exdates(weekly)).toEqual([]);
+  });
+
   it("removes nothing without a term calendar", () => {
     const text = buildIcs([meetsOn("A 1", ["Mon", "Wed"])], term, now, null);
     expect(text).not.toContain("EXDATE");
@@ -547,6 +581,102 @@ describe("days off and swapped days", () => {
     const uid = (at: Date) =>
       events(buildIcs([meetsOn("A 1", ["Mon"])], term, at, calendar))[1][0];
     expect(uid(new Date("2027-01-01T00:00:00Z"))).toBe(uid(now));
+  });
+});
+
+describe("the D Term 2027 plan from the Outlook report", () => {
+  const spring = { id: "2027-D", start: "2027-03-15", end: "2027-05-05" };
+  const meets = (days: Day[], start: number, end: number, location: string) => [
+    { days, start, end, location },
+  ];
+  const physics = course(
+    "PH 1120",
+    section("PH 1120", "DS01", {
+      meetings: meets(["Mon", "Thu"], 540, 650, "Unity Hall 400"),
+    }),
+    section("PH 1120", "DS01-Multipurpose", {
+      type: "discussion",
+      meetings: meets(
+        ["Wed"],
+        540,
+        590,
+        "Fuller Labs PHU Perreault Hall - Upper Section",
+      ),
+    }),
+    section("PH 1120", "DX15", {
+      type: "lab",
+      meetings: meets(["Wed"], 660, 770, "Olin Hall 211 Physics Lab"),
+    }),
+  );
+  const algebra = course(
+    "MA 2071",
+    section("MA 2071", "DL02", {
+      meetings: meets(
+        ["Mon", "Tue", "Thu", "Fri"],
+        840,
+        890,
+        "Salisbury Labs 115 Kinnicutt Hall",
+      ),
+    }),
+    section("MA 2071", "DD07", {
+      type: "discussion",
+      meetings: meets(["Wed"], 780, 830, "Stratton Hall 201"),
+    }),
+  );
+  const all = events(
+    buildIcs([physics, algebra], spring, now, termCalendar(spring.id)),
+  );
+  const field = (event: string[], name: string) =>
+    event
+      .filter((line) => line.startsWith(name))
+      .map((line) => line.split(":")[1]);
+
+  it("has one event per series and one per swapped day, with the same IDs as before", () => {
+    expect(all.map((event) => field(event, "UID")[0])).toEqual([
+      "2027-D-PH%201120-DS01-0@goatplan",
+      "2027-D-PH%201120-DS01-0-20270330@goatplan",
+      "2027-D-PH%201120-DS01-Multipurpose-0@goatplan",
+      "2027-D-PH%201120-DX15-0@goatplan",
+      "2027-D-MA%202071-DL02-0@goatplan",
+      "2027-D-MA%202071-DL02-0-20270330@goatplan",
+      "2027-D-MA%202071-DL02-0-20270505@goatplan",
+      "2027-D-MA%202071-DD07-0@goatplan",
+    ]);
+  });
+
+  it("starts each series on one of its weekdays and never on a skipped day", () => {
+    const weekly = all.filter((event) => field(event, "RRULE").length > 0);
+    expect(weekly).toHaveLength(5);
+    for (const event of weekly) {
+      const start = field(event, "DTSTART")[0];
+      const day = new Date(
+        `${start.slice(0, 4)}-${start.slice(4, 6)}-${start.slice(6, 8)}`,
+      ).getUTCDay();
+      expect(field(event, "RRULE")[0]).toContain(
+        ["SU", "MO", "TU", "WE", "TH", "FR", "SA"][day],
+      );
+      expect(field(event, "EXDATE")).not.toContain(start);
+    }
+  });
+
+  it("marks every event so importing it again replaces an older copy", () => {
+    for (const event of all) {
+      expect(field(event, "SEQUENCE")).toEqual(["1"]);
+      expect(field(event, "LAST-MODIFIED")).toEqual(["20261031T163005Z"]);
+    }
+  });
+
+  it("puts no class twice on its first day", () => {
+    const starts = all.map(
+      (event) => `${field(event, "SUMMARY")[0]} ${field(event, "DTSTART")[0]}`,
+    );
+    expect(new Set(starts).size).toBe(starts.length);
+    expect(
+      starts.filter((start) => start.endsWith("20270315T090000")),
+    ).toHaveLength(1);
+    expect(
+      starts.filter((start) => start.endsWith("20270317T090000")),
+    ).toHaveLength(1);
   });
 });
 

@@ -4,7 +4,7 @@ import { findCourse, loadCatalog, offeringNote } from "./catalog";
 const records = [
   {
     code: "CS 2102",
-    title: "Object-Oriented Design Concepts",
+    title: "Object-Oriented Design Concepts For Programs",
     credits: 3,
     level: "Undergraduate",
     lastOffered: "2027-C",
@@ -33,6 +33,9 @@ describe("degree catalog", () => {
       credits: 3,
       lastOffered: null,
     });
+    expect(findCourse(catalog.courses, "CS 2102")?.title).toBe(
+      "Object-Oriented Design Concepts for Programs",
+    );
     expect(findCourse(catalog.courses, "CS 21")).toBeUndefined();
   });
 

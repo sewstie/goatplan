@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
+import type { AuditSuccess } from "@/lib/engine/types";
+import type { HistoryCourse } from "./history";
 import {
+  checkPills,
   isTileStack,
   sectionFinished,
   sectionsWithMqp,
@@ -122,5 +125,28 @@ describe("sectionFinished", () => {
     expect(
       sectionFinished(section("a", [tile(8, { kind: "done" }), last])),
     ).toBe(false);
+  });
+});
+
+describe("checkPills", () => {
+  const transfer = (courses: Partial<HistoryCourse>[]) =>
+    checkPills({ checks: [] } as unknown as AuditSuccess, {
+      manual: [],
+      courses: courses.map((course) => ({
+        code: "CS 1101",
+        title: "",
+        credits: 3,
+        status: "taken",
+        apIb: false,
+        source: "found",
+        ...course,
+      })),
+    }).find((pill) => pill.id === "transfer")?.state;
+
+  it("shows Transfer record only for transfer, exam or typed-in credit", () => {
+    expect(transfer([])).toBeUndefined();
+    expect(transfer([{}])).toBeUndefined();
+    expect(transfer([{ apIb: true, creditSource: "ap" }])).toBe("met");
+    expect(transfer([{ source: "typed" }])).toBe("review");
   });
 });

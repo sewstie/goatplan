@@ -614,7 +614,7 @@ export function checkRows(
     {
       id: "transfer",
       name: "Transfer record",
-      status: typed ? "check" : history.courses.length > 0 ? "met" : "missing",
+      status: typed ? "check" : "met",
       text: typed
         ? "Review the department’s approval for the manual transfer record."
         : "No manual transfer records to review.",
@@ -651,7 +651,8 @@ export function checkRows(
   }
   const visible = rows.filter(
     (row) =>
-      row.id === "transfer" ||
+      (row.id === "transfer" &&
+        (typed || history.courses.some(isPriorCredit))) ||
       find(row.id === "ap-ib" ? "hua-ap-ib-limit" : row.id),
   );
   for (const check of checks) {

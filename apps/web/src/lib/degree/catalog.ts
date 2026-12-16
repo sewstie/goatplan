@@ -1,3 +1,4 @@
+import { courseTitle } from "@/lib/data/titles";
 import type { Course } from "@/lib/data/types";
 import { parseTerm, termLong } from "./terms";
 
@@ -26,6 +27,7 @@ export async function loadCatalog(
     return {
       courses: courses.map((course) => ({
         ...course,
+        title: courseTitle(course.title),
         subject: course.code.split(" ")[0],
         description: "",
         sections: [],

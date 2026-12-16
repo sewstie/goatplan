@@ -31,7 +31,7 @@ describe("loadTermIndex", () => {
 
 describe("loadTerm", () => {
   it("fetches the term file by id and caches each term separately", async () => {
-    fetchMock.mockImplementation(async (input) => jsonResponse({ term: { id: String(input) } }));
+    fetchMock.mockImplementation(async (input) => jsonResponse({ term: { id: String(input) }, courses: [] }));
     const c = await loadTerm("2027-C");
     const d = await loadTerm("2027-D");
     expect(await loadTerm("2027-C")).toBe(c);
@@ -46,7 +46,7 @@ describe("loadTerm", () => {
     expect(error).toBeInstanceOf(DataLoadError);
     expect(error).toMatchObject({ path: "/data/2026-A.json", status: 404 });
 
-    fetchMock.mockResolvedValueOnce(jsonResponse({ term: { id: "2026-A" } }));
+    fetchMock.mockResolvedValueOnce(jsonResponse({ term: { id: "2026-A" }, courses: [] }));
     await expect(loadTerm("2026-A")).resolves.toMatchObject({ term: { id: "2026-A" } });
     expect(fetchMock).toHaveBeenCalledTimes(2);
   });
@@ -60,7 +60,7 @@ describe("loadTerm", () => {
   });
 
   it("keeps the term file's bytes for the engine, handed over once", async () => {
-    const body = { term: { id: "2027-C" } };
+    const body = { term: { id: "2027-C" }, courses: [] };
     fetchMock.mockResolvedValue(jsonResponse(body));
     await loadTerm("2027-C");
 
@@ -70,6 +70,26 @@ describe("loadTerm", () => {
     expect(takeTermBuffer("2027-C")).toBeNull();
     expect(takeTermBuffer("2027-D")).toBeNull();
     expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
+  it("fixes the casing of course and section titles", async () => {
+    fetchMock.mockResolvedValue(
+      jsonResponse({
+        term: { id: "2027-C" },
+        courses: [
+          {
+            title: "Introduction To Program Design",
+            sections: [{}, { title: "Topics In Studio Art: Puppet Lab" }],
+          },
+        ],
+      }),
+    );
+    const { courses } = await loadTerm("2027-C");
+    expect(courses[0].title).toBe("Introduction to Program Design");
+    expect(courses[0].sections.map((section) => section.title)).toEqual([
+      undefined,
+      "Topics in Studio Art: Puppet Lab",
+    ]);
   });
 
   it("refuses anything that isn't a term id without fetching", async () => {

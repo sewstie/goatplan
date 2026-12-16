@@ -1,5 +1,6 @@
 import {
   WEEK,
+  courseTitle,
   roomName,
   sectionTypeName,
   showsInstructor,
@@ -61,6 +62,9 @@ function calendarRoom(location: string): string {
     .join(" / ");
 }
 
+// Raise when the event format changes, so calendars replace events imported
+// from an older file. Files before this had no SEQUENCE, which means 0.
+const FORMAT_VERSION = 1;
 const TIME_ZONE = "America/New_York";
 const DAY_MS = 86_400_000;
 const HOUR_MS = 3_600_000;
@@ -184,6 +188,8 @@ function eventLines(
     "BEGIN:VEVENT",
     `UID:${uid}@goatplan`,
     `DTSTAMP:${stamp}`,
+    `LAST-MODIFIED:${stamp}`,
+    `SEQUENCE:${FORMAT_VERSION}`,
     ...courseFields,
     `DTSTART;TZID=${TIME_ZONE}:${localTime(day, meeting.start)}`,
     `DTEND;TZID=${TIME_ZONE}:${localTime(day, meeting.end)}`,
@@ -211,17 +217,20 @@ function meetingEvents(
       utcDay(entry.date),
     ),
   );
-  const removed = days.filter((day) => changed.has(day));
+  // Start on the first real class day, so a series never starts on a day it skips.
+  const first = days.find((day) => !changed.has(day));
   const weekly =
-    days.length > removed.length
-      ? eventLines(uid, courseFields, section, meeting, days[0], stamp, [
+    first === undefined
+      ? []
+      : eventLines(uid, courseFields, section, meeting, first, stamp, [
           `RRULE:FREQ=WEEKLY;BYDAY=${meeting.days.map((day) => day.slice(0, 2).toUpperCase()).join(",")};UNTIL=${until(dates.end)}`,
-          ...removed.map(
-            (day) =>
-              `EXDATE;TZID=${TIME_ZONE}:${localTime(day, meeting.start)}`,
-          ),
-        ])
-      : [];
+          ...days
+            .filter((day) => day > first && changed.has(day))
+            .map(
+              (day) =>
+                `EXDATE;TZID=${TIME_ZONE}:${localTime(day, meeting.start)}`,
+            ),
+        ]);
   const swapped = (calendar?.swaps ?? [])
     .filter(
       (swap) =>
@@ -254,7 +263,7 @@ export function buildIcs(
     const color = CATEGORY_COLORS[index % CATEGORY_COLORS.length];
     const title =
       course.title && course.title !== course.code
-        ? `${course.code} ${course.title}`
+        ? `${course.code} ${courseTitle(course.title)}`
         : course.code;
     const fields = [
       `SUMMARY:${escapeText(title)}`,

@@ -1,4 +1,10 @@
-import { WEEK, type Day, type Meeting, type Section } from "@/lib/data";
+import {
+  courseTitle,
+  WEEK,
+  type Day,
+  type Meeting,
+  type Section,
+} from "@/lib/data";
 import {
   SORT_PRESET_IDS,
   type PlanBlockedTime,
@@ -174,7 +180,15 @@ export function parsePlan(value: unknown): SavedPlan | null {
     term: { name: term.name, season: term.season, year: term.year as number },
     savedAt,
     courses: [...courses],
-    schedule,
+    schedule: schedule.map((course) => ({
+      ...course,
+      title: courseTitle(course.title),
+      sections: course.sections.map((section) =>
+        typeof section.title === "string"
+          ? { ...section, title: courseTitle(section.title) }
+          : section,
+      ),
+    })),
     locks: { ...locks },
     professorByCourse,
     preferences: {

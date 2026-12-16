@@ -1,5 +1,6 @@
 import { normalizeCourseCode } from "@/components/courses/courseCode";
 import { huaPathId, parseHuaPath } from "./humanities";
+import { courseTitle } from "@/lib/data/titles";
 import type { Course } from "@/lib/data/types";
 import {
   ENGINE_API_VERSION,
@@ -179,7 +180,7 @@ export function parseCourse(value: unknown): HistoryCourse | null {
     return null;
   return {
     code,
-    title: value.title,
+    title: courseTitle(value.title),
     credits,
     ...(typeof term === "string" && validHistoryTerm(term) ? { term } : {}),
     status:

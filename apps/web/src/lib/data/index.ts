@@ -7,4 +7,5 @@ export * from "./seats";
 export * from "./sections";
 export * from "./instructors";
 export * from "./rooms";
+export * from "./titles";
 export * from "./fit";
