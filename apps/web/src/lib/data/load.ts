@@ -1,3 +1,4 @@
+import { courseTitle } from "./titles";
 import type { TermFile, TermIndex } from "./types";
 
 const TERM_ID = /^\d{4}-[A-Z]$/;
@@ -74,7 +75,14 @@ export function loadTermIndex(): Promise<TermIndex> {
 export function loadTerm(termId: string): Promise<TermFile> {
   const path = `/data/${termId}.json`;
   if (!isTermId(termId)) return Promise.reject(new DataLoadError(path, null));
-  return cached<TermFile>(path, () => fetchJson(path, (bytes) => termBuffers.set(termId, bytes)));
+  return cached<TermFile>(path, async () => {
+    const file = (await fetchJson(path, (bytes) => termBuffers.set(termId, bytes))) as TermFile;
+    for (const course of file.courses) {
+      course.title = courseTitle(course.title);
+      for (const section of course.sections) if (section.title) section.title = courseTitle(section.title);
+    }
+    return file;
+  });
 }
 
 /**

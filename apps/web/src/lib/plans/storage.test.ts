@@ -32,6 +32,31 @@ describe("plan storage", () => {
     });
   });
 
+  it("reads titles saved before the casing fix with the new casing", () => {
+    const plan = designPlan();
+    const [course, ...rest] = plan.schedule;
+    const [section, ...others] = course.sections;
+    const read = parsePlan({
+      version: 1,
+      ...plan,
+      schedule: [
+        {
+          ...course,
+          title: "Topics In Studio Art",
+          sections: [
+            { ...section, title: "Topics In Art: Puppet Lab" },
+            ...others,
+          ],
+        },
+        ...rest,
+      ],
+    });
+    expect(read?.schedule[0].title).toBe("Topics in Studio Art");
+    expect(read?.schedule[0].sections[0].title).toBe(
+      "Topics in Art: Puppet Lab",
+    );
+  });
+
   it("lists the most recently saved plan first", () => {
     const storage = new MemoryPlanStorage();
     writePlan(

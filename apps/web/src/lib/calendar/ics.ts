@@ -1,5 +1,6 @@
 import {
   WEEK,
+  courseTitle,
   roomName,
   sectionTypeName,
   showsInstructor,
@@ -262,7 +263,7 @@ export function buildIcs(
     const color = CATEGORY_COLORS[index % CATEGORY_COLORS.length];
     const title =
       course.title && course.title !== course.code
-        ? `${course.code} ${course.title}`
+        ? `${course.code} ${courseTitle(course.title)}`
         : course.code;
     const fields = [
       `SUMMARY:${escapeText(title)}`,

@@ -53,13 +53,13 @@ function only(text: string): string[] {
 }
 
 describe("buildIcs", () => {
-  it("exports catalog titles, WPI room codes and a consistent color per course", () => {
+  it("exports catalog titles with small words lowercased, WPI room codes and a consistent color per course", () => {
     const history = {
       ...course(
         "HI 2320",
         section("HI 2320", "CL01", { meetings: lecture.sections[0].meetings }),
       ),
-      title: "Modern European History",
+      title: "Modern European History In The West",
     };
     const calculus = {
       ...course(
@@ -80,7 +80,9 @@ describe("buildIcs", () => {
     const blocks = events(
       buildIcs([history, calculus], term, now, termCalendar(term.id)),
     );
-    expect(blocks[0]).toContain("SUMMARY:HI 2320 Modern European History");
+    expect(blocks[0]).toContain(
+      "SUMMARY:HI 2320 Modern European History in the West",
+    );
     expect(blocks[2]).toContain("SUMMARY:MA 1024 Calculus IV");
     expect(blocks[2]).toContain("LOCATION:SL115");
     expect(
