@@ -71,6 +71,7 @@ export function DegreeFooter() {
               {sheet.verification.date}
             </span>
           )}
+          <span>Not affiliated with WPI</span>
         </div>
         <FeedbackLink topic={topic} className={LINK}>
           <ChatCircleText aria-hidden />

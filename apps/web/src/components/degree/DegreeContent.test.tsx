@@ -218,9 +218,14 @@ beforeEach(() => {
 afterEach(() => vi.restoreAllMocks());
 
 describe("the first visit", () => {
-  it("names the Class of 2030 sheet, without a Beta or unofficial label", async () => {
+  it("names the Class of 2030 sheet and marks it Beta, without an unofficial label", async () => {
     await setup();
-    expect(screen.queryByText("Beta")).not.toBeInTheDocument();
+    expect(screen.getByText("Beta")).toBeVisible();
+    expect(
+      screen.getByText(
+        "Check your progress against Workday before you rely on it.",
+      ),
+    ).toBeVisible();
     expect(screen.queryByText(/Unofficial/)).not.toBeInTheDocument();
     expect(screen.getByText("Class of 2030")).toBeVisible();
   });

@@ -246,7 +246,8 @@ reads the saved theme before paint; `lib/theme.ts` subscribes to the document
 attribute. Light is the default. Printing uses Light without changing the saved
 screen theme. See [theme behavior](degree-dark-theme.md).
 
-Feedback links open the repository's GitHub issue form. `lib/analytics/track`
+Feedback links open `NEXT_PUBLIC_FEEDBACK_URL` when it is set, otherwise the
+repository's GitHub issue form. `lib/analytics/track`
 sends a small named event only in production, with
 `NEXT_PUBLIC_UMAMI_WEBSITE_ID` set. Events sent before the Umami script loads
 wait up to 10 seconds for it, then are dropped. The root layout loads the Umami

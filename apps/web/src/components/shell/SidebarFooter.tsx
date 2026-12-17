@@ -63,6 +63,9 @@ export function SidebarFooter({
           className="rounded-badge whitespace-nowrap underline hover:text-ink"
         />
       </nav>
+      <p className="flex min-h-20 items-center whitespace-nowrap">
+        Not affiliated with WPI
+      </p>
     </footer>
   );
 }

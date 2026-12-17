@@ -51,6 +51,7 @@ export function PageFooter({
           Send feedback
         </FeedbackLink>
       </nav>
+      <p>Not affiliated with WPI</p>
     </footer>
   );
 }

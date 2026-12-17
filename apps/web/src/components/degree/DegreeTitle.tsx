@@ -1,6 +1,7 @@
 "use client";
 
 import { ClockCounterClockwise, Plus } from "@phosphor-icons/react/ssr";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { useDegreeUi } from "./degreeUi";
 import { SHEETS } from "@/lib/degree/sheets";
@@ -16,6 +17,7 @@ export function DegreeTitle({
 }) {
   const open = useDegreeUi((state) => state.open);
   const sheet = SHEETS.find((item) => item.id === selectedSheetId);
+  const beta = sheet?.status === "beta";
 
   return (
     <header className="degree-title flex flex-col gap-14 tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-20">
@@ -28,12 +30,22 @@ export function DegreeTitle({
             <strong className="font-650">
               {sheet?.major ?? "Saved major unavailable"}
             </strong>{" "}
+            {beta && (
+              <Badge tone="accent" size="sm" className="ml-8 align-middle">
+                Beta
+              </Badge>
+            )}
             <span className="ml-8 text-9 text-ink-soft">
               Class of {sheet?.classYear ?? 2030}
             </span>
           </p>
           <MajorPicker selected={selectedSheetId} />
         </div>
+        {beta && (
+          <p className="mt-4 text-9 leading-12 text-ink-soft">
+            Check your progress against Workday before you rely on it.
+          </p>
+        )}
       </div>
       {showSheetControls && (
         <div className="flex items-center justify-between gap-10 tablet:justify-end">
