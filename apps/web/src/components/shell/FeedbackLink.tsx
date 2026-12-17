@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 
 const ISSUES = "https://github.com/sewstie/goatplan/issues/new";
+const FEEDBACK_URL = process.env.NEXT_PUBLIC_FEEDBACK_URL;
 
 export function FeedbackLink({
   topic,
@@ -13,7 +14,7 @@ export function FeedbackLink({
 }) {
   return (
     <a
-      href={`${ISSUES}?title=${encodeURIComponent(topic)}`}
+      href={FEEDBACK_URL || `${ISSUES}?title=${encodeURIComponent(topic)}`}
       target="_blank"
       rel="noreferrer"
       className={className}

@@ -53,6 +53,11 @@ npm run test:e2e
 Playwright builds production itself and starts production on port 4000 and dev
 pages on port 3000. Set `PORT` to change both; production uses `PORT + 1000`.
 
+The Feedback and Send feedback links open a new GitHub issue. To send students
+to a form that needs no GitHub account, set `NEXT_PUBLIC_FEEDBACK_URL` to its
+address (in Vercel, for Production) and redeploy; the variable is read at build
+time. When it is not set, the links stay on GitHub.
+
 ## Repository
 
 | Path                      | Purpose                                                          |
