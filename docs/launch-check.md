@@ -55,8 +55,10 @@ unit regressions are described in [architecture](frontend-architecture.md).
 ## Academic verification
 
 All five registry entries are beta and have no recorded student verification.
-They are selectable in the app. Marking a sheet checked requires an actual
-student comparison with Workday and metadata passing schema validation.
+They are selectable in the app, which shows a Beta badge and asks students to
+check their progress against Workday. Marking a sheet checked removes both, and
+requires an actual student comparison with Workday and metadata passing schema
+validation.
 
 The worked histories establish the app's interpretation of source documents.
 They do not establish that WPI accepts a student's substitutions, thematic HUA
@@ -175,3 +177,32 @@ viewport on its first render. A Vitest regression test covers the first render.
 
 CI skips three more tests than a local run because three `desktop-scale.spec.ts`
 checks run only on macOS. Screenshot baselines were not changed.
+
+## Launch fixes, December 16, 2026
+
+Branch `launch-polish` made four changes before sharing the app with students:
+
+- Shared links show a generated 1200x630 preview (`app/opengraph-image.tsx`,
+  re-exported as `twitter-image`): the logo, "Build your WPI schedule in
+  seconds" and a week of classes. The local production build served a 73 KB
+  PNG at `/opengraph-image`. `og:url` now names each page. The preview uses
+  next/og's default font, not DM Sans.
+- "Not affiliated with WPI" is in the planner sidebar footer, the phone footer
+  and the desktop My degree footer.
+- My degree shows a Beta badge and "Check your progress against Workday before
+  you rely on it." while the selected sheet is beta.
+- Feedback links open `NEXT_PUBLIC_FEEDBACK_URL` when it is set at build time,
+  otherwise a GitHub issue. The variable is not set in Vercel yet.
+
+| Check                                           | Result                                                     |
+| ----------------------------------------------- | ---------------------------------------------------------- |
+| `npm run lint`                                  | Passed                                                     |
+| `npm run test`                                  | 2,029 passed, 10 skipped                                   |
+| `npm run build`                                 | Passed                                                     |
+| `npm run test:e2e`                              | 543 passed, 9 skipped, 17 failed at screenshot comparisons |
+| `npm run test:e2e -w web -- --ignore-snapshots` | 560 passed, 9 skipped                                      |
+
+The 17 screenshot failures are the same specs as the November 8 list. The new
+sidebar line adds to their differences, but no other screenshot test broke.
+Baselines were not regenerated. Link previews in iMessage, Discord, LinkedIn
+and Reddit were not checked after deployment.
