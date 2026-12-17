@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "GoatPlan",
     title: "GoatPlan · WPI course planner and schedule builder",
     description,
-    images: "/brand/logo.png",
+    url: "./",
   },
   twitter: { card: "summary_large_image" },
 };
