@@ -1,6 +1,6 @@
 {
   "terms": [
-    {"id":"2027-C","name":"C Term","season":"Spring","year":2027,"start":"2027-01-13","end":"2027-03-05","status":"upcoming","courses":584,"sections":1021,"generatedAt":"2026-12-18T15:41:00Z"},
-    {"id":"2027-D","name":"D Term","season":"Spring","year":2027,"start":"2027-03-15","end":"2027-05-05","status":"upcoming","courses":562,"sections":969,"generatedAt":"2026-12-18T15:41:00Z"}
+    {"id":"2027-C","name":"C Term","season":"Spring","year":2027,"start":"2027-01-13","end":"2027-03-05","status":"upcoming","courses":583,"sections":1020,"generatedAt":"2026-12-19T14:55:42Z"},
+    {"id":"2027-D","name":"D Term","season":"Spring","year":2027,"start":"2027-03-15","end":"2027-05-05","status":"upcoming","courses":561,"sections":968,"generatedAt":"2026-12-19T14:55:42Z"}
   ]
 }
