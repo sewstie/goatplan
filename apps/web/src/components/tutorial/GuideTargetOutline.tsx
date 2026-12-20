@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
+import { createPortal } from "react-dom";
 
 export function guideTarget(id: string): HTMLElement | null {
   const target = document.getElementById(id);
@@ -33,12 +34,27 @@ export function GuideTargetOutline({ targetId }: { targetId: string }) {
       box.hidden = !target;
       if (!target) return;
       const rect = target.getBoundingClientRect();
+      // The term target is a plain wrapper, so its rounded corners come from the field inside.
+      const radius = Math.max(
+        ...[target, target.firstElementChild].map(
+          (element) =>
+            parseFloat(
+              element ? getComputedStyle(element).borderTopLeftRadius : "",
+            ) || 0,
+        ),
+      );
+      // Under the sticky top bar (z-10), so a target scrolled beneath it isn't drawn over it, unless
+      // the target is in that bar.
+      const bar = target.closest("header, [data-phone-topbar]");
+      const inBar = bar !== null && getComputedStyle(bar).position === "sticky";
+      // Drawn like the focus ring: over the target's 1px border and 1px past it, so the two coincide.
       Object.assign(box.style, {
-        left: `${rect.left - 6}px`,
-        top: `${rect.top - 6}px`,
-        width: `${rect.width + 12}px`,
-        height: `${rect.height + 12}px`,
-        borderRadius: `${parseFloat(getComputedStyle(target).borderTopLeftRadius || "0") + 4}px`,
+        zIndex: inBar ? "20" : "9",
+        left: `${rect.left - 1}px`,
+        top: `${rect.top - 1}px`,
+        width: `${rect.width + 2}px`,
+        height: `${rect.height + 2}px`,
+        borderRadius: `${radius + 1}px`,
       });
     }
     const resize = new ResizeObserver(update);
@@ -56,11 +72,14 @@ export function GuideTargetOutline({ targetId }: { targetId: string }) {
       window.removeEventListener("resize", update);
     };
   }, [targetId]);
-  return (
+  // In the body, because on a phone the tutorial sits in the schedule screen, which is hidden while
+  // the guide points at the search screen.
+  return createPortal(
     <div
       ref={outline}
       aria-hidden
-      className="pointer-events-none fixed z-20 border-2 border-accent"
-    />
+      className="pointer-events-none fixed border-2 border-accent"
+    />,
+    document.body,
   );
 }
