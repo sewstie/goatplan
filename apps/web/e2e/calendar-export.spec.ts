@@ -118,9 +118,9 @@ for (const width of [1440, 834, 375]) {
 
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();
-    // On a phone, Export sits in the "⋯" menu, which closes with the sheet.
+    // Export sits in the "⋯" menu, which closes with it.
     await expect(
-      width < 768 ? page.getByRole("button", { name: "More actions" }) : button,
+      page.getByRole("button", { name: "More actions" }),
     ).toBeFocused();
     await page.screenshot({
       path: `e2e/screenshots/calendar-export-header-${width}.png`,
@@ -138,6 +138,7 @@ test("the button is disabled until there is a schedule", async ({ page }) => {
     "data-planner-term-status",
     "ready",
   );
+  await openMoreActions(page);
   await expect(
     page.getByRole("button", { name: "Export", exact: true }),
   ).toBeDisabled();
@@ -168,11 +169,16 @@ test("Export is a popover under its button that a click outside closes", async (
     "data-planner-solve-status",
     "done",
   );
+  await openMoreActions(page);
   const button = page.getByRole("button", { name: "Export", exact: true });
   await button.click();
   const popover = page.getByRole("dialog", { name: "Export to calendar" });
   await expect(popover).toBeVisible();
   await expect(button).toHaveAttribute("aria-expanded", "true");
+  // Wait for the open animation to finish before measuring.
+  await expect
+    .poll(() => popover.evaluate((element) => element.getAnimations().length))
+    .toBe(0);
   const anchor = (await button.boundingBox())!;
   const box = (await popover.boundingBox())!;
   expect(box.width).toBe(360);
@@ -183,5 +189,6 @@ test("Export is a popover under its button that a click outside closes", async (
   // No backdrop: the page behind stays clickable.
   await page.mouse.click(700, 600);
   await expect(popover).toBeHidden();
+  await openMoreActions(page);
   await expect(button).toHaveAttribute("aria-expanded", "false");
 });

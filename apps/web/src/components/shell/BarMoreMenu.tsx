@@ -74,13 +74,14 @@ export function BarMoreMenu({ children }: { children: ReactNode }) {
         aria-label="More actions"
         aria-expanded={open}
         onClick={() => setOpen(!open)}
-        className="flex size-44 cursor-pointer items-center justify-center rounded-row border border-line-button bg-surface text-ink hover:bg-surface-selected"
+        className="flex size-44 cursor-pointer items-center justify-center rounded-row border border-line-button bg-surface text-ink transition-[background-color,scale] duration-150 ease-out hover:bg-surface-selected active:scale-97 tablet:size-36"
       >
         <DotsThree aria-hidden weight="bold" className="size-18" />
       </button>
       <div
         className={cx(
-          "absolute top-[calc(100%+--spacing(6))] right-0 z-30 w-max flex-col items-stretch gap-6 rounded-card border border-line-popover bg-surface p-8 shadow-popover",
+          // Only a fade: while a scale runs, the Share and Export popovers inside would be placed from this box, not the window.
+          "absolute top-[calc(100%+--spacing(6))] right-0 z-30 w-max flex-col items-stretch gap-6 rounded-card border border-line-popover bg-surface p-8 shadow-popover transition-opacity duration-150 ease-out starting:opacity-0",
           open ? "flex" : "hidden",
         )}
       >

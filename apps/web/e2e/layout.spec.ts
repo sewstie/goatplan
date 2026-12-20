@@ -1,4 +1,4 @@
-import { expect, test } from "./fixtures/test";
+import { expect, openMoreActions, test } from "./fixtures/test";
 import type { Page } from "@playwright/test";
 import {
   DEGREE_FLAG_KEY,
@@ -618,6 +618,7 @@ test("shared plan actions stay on one row inside the bar at tablet widths", asyn
 }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openPlanner(page);
+  await openMoreActions(page);
   await page.getByRole("button", { name: "Share", exact: true }).click();
   const link = await page
     .getByRole("dialog", { name: "Share this schedule" })
@@ -725,9 +726,7 @@ test.describe("the top bar", () => {
         "Previous schedule",
         "Next schedule",
         "Saved plans",
-        "Share",
-        "Export",
-        "Add to degree",
+        "More actions",
         "Save schedule",
         "Switch to dark theme",
       ]);
@@ -1338,6 +1337,7 @@ for (const [width, height] of [
       "done",
       { timeout: 30_000 },
     );
+    await openMoreActions(page);
     await page.getByRole("button", { name: "Share", exact: true }).click();
     const link = await page
       .getByRole("dialog", { name: "Share this schedule" })

@@ -36,7 +36,7 @@ export function AddToCalendarButton() {
         aria-controls={panelId}
         onClick={() => setOpen(!open)}
       >
-        <span className="tablet:max-wide:sr-only">Export</span>
+        Export
       </Button>
       {open && (
         <ExportPanel

@@ -51,10 +51,10 @@ export function SaveScheduleButton({
         aria-label="Schedule saved"
         aria-disabled="true"
         icon={<Check aria-hidden />}
-        className="tablet:max-wide:min-w-0 min-w-84"
+        className="min-w-84"
         aria-live="polite"
       >
-        <span className="tablet:max-wide:sr-only">Saved</span>
+        Saved
       </Button>
     );
   }
@@ -65,10 +65,10 @@ export function SaveScheduleButton({
       icon={<BookmarkSimple aria-hidden />}
       disabled={disabled}
       onClick={onSave}
-      className="tablet:max-wide:min-w-0 min-w-84"
+      className="min-w-84"
       aria-live="polite"
     >
-      <span className="tablet:max-wide:sr-only">Save</span>
+      Save
     </Button>
   );
 }

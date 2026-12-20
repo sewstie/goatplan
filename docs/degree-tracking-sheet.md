@@ -178,7 +178,7 @@ for one to four future regular terms. See [recommendations](course-recommendatio
 
 ## Explicit planner connections
 
-Tablet and desktop show Add to degree beside the planner's other actions. Its
+Tablet and desktop show Add to degree in More actions, with Share and Export. Its
 panel lists the displayed plan's courses and asks for an explicit Add action.
 On a phone, Add to My degree is a row in More actions and adds directly. Both
 paths use `useAddPlanToDegree`, add planned records for the displayed plan's term,

@@ -1,4 +1,4 @@
-import { expect, test } from "./fixtures/test";
+import { expect, openMoreActions, test } from "./fixtures/test";
 import type { Page } from "@playwright/test";
 import {
   auditReady,
@@ -547,12 +547,16 @@ test.describe("keyboard focus", () => {
       "done",
       { timeout: 30_000 },
     );
+    await openMoreActions(page);
     const share = page.getByRole("button", { name: "Share", exact: true });
     await share.focus();
     await page.keyboard.press("Enter");
     await expect(page.getByRole("button", { name: "Copy link" })).toBeFocused();
     await page.keyboard.press("Escape");
-    await expect(share).toBeFocused();
+    await expect(
+      page.getByRole("button", { name: "More actions" }),
+    ).toBeFocused();
+    await openMoreActions(page);
     const exportButton = page.getByRole("button", {
       name: "Export",
       exact: true,

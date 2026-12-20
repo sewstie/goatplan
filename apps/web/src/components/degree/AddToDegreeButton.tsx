@@ -24,7 +24,7 @@ export function AddToDegreeButton() {
         aria-controls={panelId}
         onClick={() => setOpen(!open)}
       >
-        <span className="tablet:max-wide:sr-only">Add to degree</span>
+        Add to degree
       </Button>
       {open && (
         <AddToDegreePanel

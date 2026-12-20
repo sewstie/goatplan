@@ -36,7 +36,7 @@ export function ShareButton() {
         aria-controls={panelId}
         onClick={() => setOpen(!open)}
       >
-        <span className="tablet:max-wide:sr-only">Share</span>
+        Share
       </Button>
       {open && (
         <SharePanel

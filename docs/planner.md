@@ -101,6 +101,8 @@ uses the same week-grid component with phone-specific density and bounds.
 Share and Export live in More actions. Their bottom sheets close with Escape,
 the Close control or backdrop dismissal. Focus returns directly to More actions,
 and the menu closes; it must not return focus to a now-hidden Export button.
+From 768 px up, the top bar's More actions holds Share, Export and Add to
+degree too, and Escape in their panels closes the menu the same way.
 Repeated native-close tests still expose intermittent focus loss; see
 [current project checks](launch-check.md#local-integration-check-november-8-2026)
 for the latest evidence and remaining verification.

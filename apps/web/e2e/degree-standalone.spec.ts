@@ -123,6 +123,7 @@ test("planner courses reach My degree only through the explicit menu action", as
     .getByRole("navigation", { name: "Main" })
     .getByRole("link", { name: "Planner", exact: true })
     .click();
+  await page.getByRole("button", { name: "More actions" }).click();
   await page
     .getByRole("button", { name: "Add to degree", exact: true })
     .click();
