@@ -13,6 +13,8 @@ import {
   buildSearchIndex,
   searchCourses,
 } from "@/components/courses/searchCourses";
+import { courseCount } from "@/components/courses/courseSummary";
+import { SearchMessage } from "@/components/courses/SearchMessage";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { cx } from "@/components/ui/cx";
@@ -73,14 +75,16 @@ export function SearchTab({ history }: { history: DegreeHistory }) {
     () => new Map(courses.map((course) => [course.code, course])),
     [courses],
   );
+  const found = useMemo(
+    () => (search ? searchCourses(index, search) : []),
+    [index, search],
+  );
   const matches = useMemo(
     () =>
-      search
-        ? searchCourses(index, search)
-            .slice(0, MAX_RESULTS)
-            .map((match) => catalogCourses.get(match.course.code)!)
-        : [],
-    [index, search, catalogCourses],
+      found
+        .slice(0, MAX_RESULTS)
+        .map((match) => catalogCourses.get(match.course.code)!),
+    [found, catalogCourses],
   );
   const inHistory = new Set(history.courses.map((course) => course.code));
   const highlighted = Math.min(active, Math.max(0, matches.length - 1));
@@ -226,11 +230,19 @@ export function SearchTab({ history }: { history: DegreeHistory }) {
         <p className="pt-4 text-8 text-ink-muted">Loading catalog…</p>
       )}
       {matches.length > 0 && (
+        <div className="flex items-end justify-between gap-8 pt-8 pb-10">
+          <h3 className="text-11 leading-15-95 font-650">Search results</h3>
+          <span className="text-9 leading-13 font-450 text-ink-muted">
+            {courseCount(found.length)}
+          </span>
+        </div>
+      )}
+      {matches.length > 0 && (
         <ul
           id={listId}
           role="listbox"
           aria-label="Matching courses"
-          className="flex flex-col gap-2"
+          className="flex flex-col gap-5"
         >
           {matches.map((course, position) => {
             const already = inHistory.has(course.code);
@@ -247,46 +259,16 @@ export function SearchTab({ history }: { history: DegreeHistory }) {
                 aria-selected={position === highlighted}
                 onMouseEnter={() => setActive(position)}
                 className={cx(
-                  "flex items-center justify-between gap-12 rounded-row px-10 py-9",
-                  position === highlighted && !already && "bg-surface-selected",
+                  "flex flex-col gap-4 rounded-control border p-9",
+                  position === highlighted && !already
+                    ? "border-accent bg-surface-selected ring-1 ring-accent ring-inset"
+                    : "border-line",
                 )}
               >
-                <div className="min-w-0">
-                  <p className="text-9 leading-15 font-650">{course.code}</p>
-                  <p className="truncate pt-2 text-8 leading-12 text-ink-muted">
-                    {course.title}
-                    {course.credits !== null
-                      ? ` · ${unitLabel(course.credits)}`
-                      : ""}
+                <div className="flex min-h-21 items-center justify-between gap-8">
+                  <p className="text-11 leading-15-95 font-700">
+                    {course.code}
                   </p>
-                  {!hasRegistrationCode(course.code) && (
-                    <p className="pt-2 text-8 leading-12 text-ink-muted">
-                      Kept for review. It needs a numbered WPI course code to
-                      count.
-                    </p>
-                  )}
-                  {blocked && (
-                    <p className="pt-2 text-8 leading-12 text-warning-ink">
-                      {blocked}
-                    </p>
-                  )}
-                  {offer && (
-                    <p
-                      className={cx(
-                        "pt-2 text-8 leading-12",
-                        offer.offered ? "text-success-ink" : "text-warning-ink",
-                      )}
-                    >
-                      {offer.text}
-                    </p>
-                  )}
-                </div>
-                <div className="flex shrink-0 items-center gap-8">
-                  {note && !already && !blocked && !offer && (
-                    <Badge tone="warning" size="sm">
-                      {note}
-                    </Badge>
-                  )}
                   {blocked ? (
                     <Badge tone="warning" size="sm">
                       Can’t count
@@ -298,10 +280,8 @@ export function SearchTab({ history }: { history: DegreeHistory }) {
                     </Badge>
                   ) : (
                     <Button
-                      size="sm"
-                      variant={
-                        position === highlighted ? "primary" : "secondary"
-                      }
+                      variant="soft"
+                      size="xs"
                       icon={<Plus aria-hidden />}
                       aria-label={`Add ${course.code}`}
                       onClick={() => add(course)}
@@ -310,26 +290,70 @@ export function SearchTab({ history }: { history: DegreeHistory }) {
                     </Button>
                   )}
                 </div>
+                <p className="text-10 leading-14-5">{course.title}</p>
+                {course.credits !== null && (
+                  <p className="text-9 leading-13-5 text-ink-muted">
+                    {unitLabel(course.credits)}
+                  </p>
+                )}
+                {!hasRegistrationCode(course.code) && (
+                  <p className="text-9 leading-13-5 text-ink-muted">
+                    Kept for review. It needs a numbered WPI course code to
+                    count.
+                  </p>
+                )}
+                {blocked && (
+                  <p className="text-9 leading-13-5 text-warning-ink">
+                    {blocked}
+                  </p>
+                )}
+                {offer && (
+                  <p
+                    className={cx(
+                      "text-9 leading-13-5",
+                      offer.offered ? "text-success-ink" : "text-warning-ink",
+                    )}
+                  >
+                    {offer.text}
+                  </p>
+                )}
+                {note && !already && !blocked && !offer && (
+                  <div className="mt-5 flex">
+                    <Badge tone="warning" size="sm">
+                      {note}
+                    </Badge>
+                  </div>
+                )}
               </li>
             );
           })}
         </ul>
       )}
+      {found.length > matches.length && (
+        <p className="px-2 pt-8 text-9 leading-14-4 text-ink-muted">
+          Showing the first {matches.length}. Type more to narrow the list.
+        </p>
+      )}
       {search && catalog.ready && matches.length === 0 && (
-        <div className="rounded-card border border-card-line px-14 py-14">
-          <p className="text-8-5 leading-16">No course matches “{search}”.</p>
+        <SearchMessage
+          title={`No course matches ‘${search}’.`}
+          endsWithButton={typedCode !== null}
+        >
+          <p className="text-10 leading-16-5 text-ink-muted">
+            Try a code like CS 2102 or a title.
+          </p>
           {typedCode && (
             <Button
               variant="secondary"
               size="sm"
               icon={<Plus aria-hidden />}
-              className="mt-10"
+              className="mt-5 self-start"
               onClick={() => open({ kind: "manual", code: typedCode })}
             >
               Add {typedCode} as manual credit
             </Button>
           )}
-        </div>
+        </SearchMessage>
       )}
       <Notice
         title="Adding to history doesn’t depend on term offerings"
