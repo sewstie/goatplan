@@ -7,6 +7,8 @@ import type { Course } from "@/lib/data/types";
 import type { CourseFit } from "./courseFit";
 import { formatCredits } from "./courseSummary";
 import { FitBadge } from "./FitBadge";
+import type { TermPill } from "./coursePills";
+import { TermPills } from "./TermPills";
 
 type SearchResultCardProps = {
   course: Course;
@@ -15,6 +17,9 @@ type SearchResultCardProps = {
   countsToward?: readonly string[];
   addLabel?: string;
   onAdd(code: string): void;
+  /** A to D of the year. A click opens that term in the planner. */
+  pills?: TermPill[];
+  onPickTerm?(termId: string): void;
 };
 
 /** A course in the search results: code, Add, title, credits and fit badge. */
@@ -25,6 +30,8 @@ export function SearchResultCard({
   countsToward,
   addLabel = `Add ${course.code}`,
   onAdd,
+  pills,
+  onPickTerm,
 }: SearchResultCardProps) {
   return (
     <li className="flex flex-col gap-4 rounded-control border border-line p-9">
@@ -47,6 +54,15 @@ export function SearchResultCard({
         <p className="text-9 leading-13-5 text-ink-muted">
           {formatCredits(course.credits)}
         </p>
+      )}
+      {pills && onPickTerm && (
+        <TermPills
+          code={course.code}
+          pills={pills}
+          action="switch"
+          onPick={onPickTerm}
+          className="mt-3"
+        />
       )}
       {fit && (
         <div className="mt-5 flex">

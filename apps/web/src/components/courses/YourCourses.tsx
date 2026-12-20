@@ -5,10 +5,14 @@ import { useShallow } from "zustand/react/shallow";
 import { focusDetails } from "@/components/shell/detailsFocus";
 import { COURSE_COLORS, courseSlot } from "@/components/ui/courseColors";
 import type { Course } from "@/lib/data/types";
-import { selectChosenSections, usePlanner } from "@/lib/store";
+import { selectChosenSections, usePlanner, usePlannerStore } from "@/lib/store";
+import { browserStorage } from "@/lib/store/draft";
+import { moveCourse } from "@/lib/year/moveCourse";
 import { CourseListSkeleton } from "./CourseListSkeleton";
 import { CourseRow } from "./CourseRow";
 import { courseCredits, formatCredits, rowSections } from "./courseSummary";
+import { termPills } from "./coursePills";
+import { useYearFiles } from "./useYearFiles";
 
 function EmptyText({ lines }: { lines: [string, string] }) {
   return (
@@ -34,6 +38,11 @@ export function YourCourses({
   const chosen = usePlanner(useShallow(selectChosenSections));
   const selected = usePlanner((state) => state.selectedCourse);
   const selectCourse = usePlanner((state) => state.selectCourse);
+  const store = usePlannerStore();
+  const canMove = usePlanner(
+    (state) => state.termStatus === "ready" && !state.savedPlanId,
+  );
+  const { year, files, termId } = useYearFiles();
   const listRef = useRef<HTMLUListElement>(null);
   const focusAfterRemove = useRef<string | null>(null);
   const headingId = useId();
@@ -66,10 +75,21 @@ export function YourCourses({
     (row ?? searchRef.current)?.focus();
   }, [codes, searchRef]);
 
-  function remove(code: string) {
+  function focusNextRow(code: string) {
     const index = codes.indexOf(code);
     focusAfterRemove.current = codes[index + 1] ?? codes[index - 1] ?? "";
+  }
+
+  function remove(code: string) {
+    focusNextRow(code);
     removeCourse(code);
+  }
+
+  function move(code: string, to: string) {
+    const toFile = files[to];
+    if (!term || !toFile || typeof toFile !== "object") return;
+    focusNextRow(code);
+    moveCourse(store, browserStorage(), code, term, toFile);
   }
 
   return (
@@ -113,6 +133,9 @@ export function YourCourses({
                 if (fromKeyboard) focusDetails();
               }}
               onRemove={() => remove(course.code)}
+              pills={termPills(course.code, year, files, termId)}
+              canMove={canMove}
+              onMove={(to) => move(course.code, to)}
             />
           ))}
         </ul>

@@ -2,10 +2,13 @@
 
 import { useId, type KeyboardEvent, type Ref } from "react";
 import type { Course } from "@/lib/data/types";
+import { usePlanner } from "@/lib/store";
 import type { CourseFit } from "./courseFit";
 import { courseCount } from "./courseSummary";
 import { nextIndex } from "./listNavigation";
 import { SearchResultCard } from "./SearchResultCard";
+import { termPills } from "./coursePills";
+import { useYearFiles } from "./useYearFiles";
 
 export type ShownResult = {
   course: Course;
@@ -31,6 +34,8 @@ export function SearchResults({
   listRef,
 }: SearchResultsProps) {
   const headingId = useId();
+  const { year, files, termId } = useYearFiles();
+  const setTerm = usePlanner((state) => state.setTerm);
 
   function onKeyDown(event: KeyboardEvent<HTMLUListElement>) {
     if (event.key === "Escape") {
@@ -71,6 +76,8 @@ export function SearchResults({
             key={result.course.code}
             {...result}
             onAdd={onAdd}
+            pills={termPills(result.course.code, year, files, termId)}
+            onPickTerm={(id) => void setTerm(id)}
           />
         ))}
       </ul>
