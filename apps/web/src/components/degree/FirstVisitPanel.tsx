@@ -30,6 +30,7 @@ export function FirstVisitPanel() {
       </div>
       <div className="flex flex-wrap gap-8">
         <Button
+          variant="secondary"
           icon={<MagnifyingGlass aria-hidden />}
           className="min-h-38 px-14"
           onClick={() => open({ kind: "history", tab: "search" })}
