@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useTermFiles } from "@/components/year/useTermFiles";
 import { loadTermIndex } from "@/lib/data/load";
 import type { TermIndex } from "@/lib/data/types";
@@ -25,17 +25,25 @@ export function useYearFiles() {
     };
   }, []);
 
-  const year = termId ? yearTerms(terms, termId) : [];
+  const year = useMemo(
+    () => (termId ? yearTerms(terms, termId) : []),
+    [terms, termId],
+  );
   const listed = years?.[String(year[0]?.year)] ?? [];
   const ids = year
     .filter((term) => term.summary || listed.includes(term.id.slice(5)))
     .map((term) => term.id);
   const loaded = useTermFiles(ids);
-  const files: YearFiles = Object.fromEntries(
-    year.map((term) => [
-      term.id,
-      ids.includes(term.id) ? loaded[term.id] : null,
-    ]),
+  const key = ids.join(" ");
+  const files: YearFiles = useMemo(
+    () =>
+      Object.fromEntries(
+        year.map((term) => [
+          term.id,
+          key.split(" ").includes(term.id) ? loaded[term.id] : null,
+        ]),
+      ),
+    [year, key, loaded],
   );
-  return { year, files, termId };
+  return { year, files, loaded, termId };
 }

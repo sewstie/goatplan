@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import type { TermFile } from "@/lib/data/types";
 import { termSummary } from "@/lib/store/testing/fixtures";
 import { yearTerms } from "@/lib/year/yearTerms";
-import { termPills } from "./coursePills";
-import { ae2320, cs2102 } from "./testing/courses";
+import { runsIn, termPills, yearCourses } from "./coursePills";
+import { ae2320, cs2102, cs3013 } from "./testing/courses";
 
 const year = yearTerms(
   ["2027-C", "2027-D"].map((id) => termSummary(id)),
@@ -75,5 +75,43 @@ describe("termPills", () => {
       null,
     );
     expect(c.state).toBe("full");
+  });
+});
+
+describe("runsIn", () => {
+  it("names the upcoming terms that offer the course, not ended or open ones", () => {
+    const pills = termPills(
+      "CS 2102",
+      year,
+      {
+        "2026-A": file("2026-A", [cs2102]),
+        "2027-C": file("2027-C", [ae2320]),
+        "2027-D": file("2027-D", [full]),
+      },
+      "2027-C",
+    );
+    expect(runsIn(pills)).toEqual(["D"]);
+  });
+});
+
+describe("yearCourses", () => {
+  it("adds courses only upcoming terms offer, once each, after the open term's", () => {
+    const pool = yearCourses(
+      [ae2320],
+      year,
+      {
+        "2026-A": file("2026-A", [cs3013]),
+        "2027-C": file("2027-C", [ae2320]),
+        "2027-D": file("2027-D", [ae2320, cs2102]),
+      },
+      "2027-C",
+    );
+    expect(pool.map((course) => course.code)).toEqual(["AE 2320", "CS 2102"]);
+  });
+
+  it("skips terms still loading or that failed", () => {
+    expect(
+      yearCourses([ae2320], year, { "2027-D": "error" }, "2027-C"),
+    ).toEqual([ae2320]);
   });
 });

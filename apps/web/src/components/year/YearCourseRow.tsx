@@ -13,6 +13,8 @@ type YearCourseRowProps = {
   /** The terms that list this course, its own included. */
   terms: ListboxOption[];
   disabled: boolean;
+  /** In a term that has ended: greyed out, with no term field. */
+  ended?: boolean;
   onMove(termId: string): void;
 };
 
@@ -23,32 +25,43 @@ export function YearCourseRow({
   termId,
   terms,
   disabled,
+  ended = false,
   onMove,
 }: YearCourseRowProps) {
   return (
-    <li className="flex flex-col gap-3 rounded-card bg-surface-subtle px-10 py-9">
+    <li
+      className={cx(
+        "flex flex-col gap-3 rounded-card px-10 py-9",
+        ended ? "bg-surface text-ink-muted" : "bg-surface-subtle",
+      )}
+    >
       <div className="flex flex-wrap items-center gap-x-9 gap-y-3">
         <span
           aria-hidden
-          className={cx("size-8 shrink-0 rounded-swatch", swatch)}
+          className={cx(
+            "size-8 shrink-0 rounded-swatch",
+            ended ? "bg-line-strong" : swatch,
+          )}
         />
         <span className="text-11 leading-15-95 font-700 whitespace-nowrap">
           {code}
         </span>
-        <Listbox
-          id={yearCourseId(termId, code)}
-          label={`Term for ${code}`}
-          variant="link"
-          options={terms}
-          value={termId}
-          disabled={disabled}
-          onChange={(to) => {
-            if (to !== termId) onMove(to);
-          }}
-          className="ml-auto"
-        />
+        {!ended && (
+          <Listbox
+            id={yearCourseId(termId, code)}
+            label={`Term for ${code}`}
+            variant="link"
+            options={terms}
+            value={termId}
+            disabled={disabled}
+            onChange={(to) => {
+              if (to !== termId) onMove(to);
+            }}
+            className="ml-auto"
+          />
+        )}
       </div>
-      <span className="pl-17 text-10 leading-16">{title}</span>
+      {title && <span className="pl-17 text-10 leading-16">{title}</span>}
     </li>
   );
 }

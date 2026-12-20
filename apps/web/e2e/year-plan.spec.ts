@@ -151,6 +151,44 @@ for (const width of [1440, 834]) {
   });
 }
 
+for (const width of [1440, 834]) {
+  test(`Year plan greys out an ended term's courses and draws each term's week at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.addInitScript(
+      (a) => {
+        if (sessionStorage.getItem("seeded-a")) return;
+        sessionStorage.setItem("seeded-a", "1");
+        localStorage.setItem("goatplan:draft:v1:2026-A", a);
+      },
+      draft(["CS 1101"]),
+    );
+    await seed(page);
+    await page.goto("/year");
+
+    const a = term(page, "A Term · 2026");
+    await expect(a).toContainText("Ended");
+    await expect(a).toContainText("CS 1101");
+    await expect(a).not.toContainText("This term has ended.");
+    await expect(termField(a, "CS 1101")).toHaveCount(0);
+    await expect(a.getByRole("button")).toHaveCount(0);
+
+    await page.getByRole("button", { name: "Weeks" }).click();
+    const c = term(page, "C Term · 2027");
+    const week = c.getByRole("group", { name: "C Term week" });
+    await expect(week).toContainText("MA 1022");
+    await expect(week).toContainText("PH 1120");
+    await expect(termField(c, "MA 1022")).toHaveCount(0);
+    await page.screenshot({
+      path: `e2e/screenshots/year-plan-weeks-${width}.png`,
+    });
+
+    await page.getByRole("button", { name: "List" }).click();
+    await expect(termField(c, "MA 1022")).toBeVisible();
+  });
+}
+
 test("the planner's top bar keeps the Year plan tab clear of the schedule browser at 768px", async ({
   page,
 }) => {

@@ -11,6 +11,14 @@ come from precomputed valid options: a lecture can require a linked lab or
 discussion. Picking a professor restricts the lectures; it does not choose a
 professor for every associated section. Locks require particular section IDs.
 
+Search covers This term by default. Whole year also finds courses that only the
+year's other upcoming terms offer; they stay in the results greyed out, with no
+Add button, and say where they run, like "Runs in A, C." The arrow keys reach
+them through the first term pill they can switch to. While the search box is
+empty, Browse by department lists every subject code with its course count.
+Picking one lists all its courses, undergraduate first, until you type or pick
+All departments.
+
 The start-time rule, blocked times and Only open sections constrain schedules.
 The six sort choices rank schedules by Best overall, Fewest early classes,
 Latest start, Earliest finish, Most days off or Most compact. Most compact ranks
@@ -30,9 +38,21 @@ link supplies a numeric score in the UI.
 
 Year plan shows A, B, C and D Term of the open term's academic year side by side.
 Each published term lists its courses and says how many schedules fit, or which
-courses overlap. A term that has ended or that WPI hasn't posted yet says so.
+courses overlap. A term that WPI hasn't posted yet says so. A term that has
+ended shows the courses saved for it, greyed out and read-only, or says it has
+ended when nothing was saved. Course titles show only when this year's data
+still has that term's file.
 
-Each course has a term field that lists only the terms offering it. Picking
+List and Weeks switch how terms are shown. Weeks draws each term's best
+schedule as a small week, with the course numbers on the blocks and courses with
+no set time listed under it. All the weeks share one time scale, so a time sits
+at the same height in each, and Saturday or Sunday shows only when a class meets
+then. The open term shows the schedule
+picked in the planner. A term with no schedule to draw, and an ended term,
+keeps the list.
+
+Each course has a term field that lists only the terms offering it. An ended
+term that offered it is listed greyed out and can't be picked. Picking
 another term moves the course there. Its locks, professor and picked sections
 are dropped, since they belong to the old term's sections, and there is no Undo.
 Add courses opens that term in the sidebar search, and See schedule opens its
@@ -49,7 +69,9 @@ Each one is offered that term and fills a line or check that your history and
 the year's courses leave open. It still leaves a schedule that fits, and its
 background has to be done before that term, as on My degree. Only CS courses
 have their background tracked, so other courses skip that check. Add puts the
-course in that term. Without a major, the page links to My degree instead. The
+course in that term. Courses saved for an ended term count as planned too, so
+they aren't suggested again. Without a major, the page links to My degree
+instead. The
 sidebar's search badges still count only My degree's history.
 
 ## When no schedule fits
