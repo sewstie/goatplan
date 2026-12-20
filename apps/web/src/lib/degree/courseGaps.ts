@@ -15,6 +15,7 @@ import {
   foundCourse,
   hasRegistrationCode,
   type DegreeHistory,
+  type HistoryCourse,
 } from "./history";
 import { huaProblem } from "./humanities";
 import { DEFAULT_SHEET_ID, loadSheet, type TrackingSheet } from "./sheets";
@@ -22,6 +23,8 @@ import { DEFAULT_SHEET_ID, loadSheet, type TrackingSheet } from "./sheets";
 export interface OpenTerm {
   courses: readonly Course[];
   planned: readonly string[];
+  /** Counted as planned on top of the history, like the year plan's courses. */
+  alsoPlanned?: readonly HistoryCourse[];
 }
 
 export interface CourseGaps {
@@ -144,7 +147,11 @@ export function createGapSource({ degree, engine }: GapSourceDeps): GapSource {
         snapshot.sheet ??
         (await loadSheet(snapshot.history.sheetId ?? DEFAULT_SHEET_ID));
       if (asked !== latest) return;
-      const history = degree.getSnapshot().history;
+      const saved = degree.getSnapshot().history;
+      const history = {
+        ...saved,
+        courses: [...saved.courses, ...(term.alsoPlanned ?? [])],
+      };
       const response = await engine.audit(
         buildGapRequest(history, term, sheet),
       );
@@ -216,7 +223,8 @@ export function createGapSource({ degree, engine }: GapSourceDeps): GapSource {
       if (
         open &&
         open.courses === term.courses &&
-        samePlan(open.planned, term.planned)
+        samePlan(open.planned, term.planned) &&
+        open.alsoPlanned === term.alsoPlanned
       )
         return;
       open = term;

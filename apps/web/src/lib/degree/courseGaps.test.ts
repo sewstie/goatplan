@@ -124,6 +124,18 @@ describe("what the audit is asked", () => {
     expect(asked()[0].planned).toEqual([{ code: "MA 1022", credits: 3 }]);
   });
 
+  it("counts courses planned elsewhere as planned", async () => {
+    const { gaps, asked } = setup();
+    gaps.subscribe(() => {});
+    gaps.setOpenTerm({
+      courses: term,
+      planned: [],
+      alsoPlanned: [{ ...typedCourse("MA 1022"), status: "planned" }],
+    });
+    await pause();
+    expect(asked()[0].planned).toEqual([{ code: "MA 1022", credits: 3 }]);
+  });
+
   it("doesn't ask until a term is open", async () => {
     const { gaps, asked } = setup();
     gaps.subscribe(() => {});
