@@ -38,6 +38,32 @@ it("prints the number of overlapping options dropped for each course", async () 
   }
 });
 
+it("warns about an ended term with no saved file and no dates, and still writes the rest", async () => {
+  const sample = JSON.parse(
+    await readFile(new URL("../../data/fixtures/sample-sections.json", import.meta.url), "utf8"),
+  );
+  const rows = sample.Report_Entry.filter((row) => row.Offering_Period === "2027 Spring C Term");
+
+  const dir = await mkdtemp(join(tmpdir(), "goatplan-normalize-"));
+  try {
+    await writeFile(join(dir, "raw.json"), JSON.stringify({ ...sample, Report_Entry: rows }));
+    const result = spawnSync(
+      process.execPath,
+      [fileURLToPath(new URL("../normalize.mjs", import.meta.url)), join(dir, "raw.json"), join(dir, "data")],
+      { encoding: "utf8", env: { ...process.env, TODAY: "2026-12-19" } },
+    );
+    assert.equal(result.status, 0, result.stderr);
+    const warnings = result.stdout.split("\n").filter((line) => line.startsWith("::warning::"));
+    // A has dates, and D isn't posted yet rather than ended, so only B gets a warning.
+    assert.deepEqual(warnings, [
+      "::warning::2026-B missing: add its dates to TERM_DATES in scripts/lib/schedb.mjs",
+    ]);
+    assert.ok(JSON.parse(await readFile(join(dir, "data", "2027-C.json"), "utf8")));
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 it("keeps this year's ended terms and fills one WPI dropped from schedb", async () => {
   const sample = JSON.parse(
     await readFile(new URL("../../data/fixtures/sample-sections.json", import.meta.url), "utf8"),

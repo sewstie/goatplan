@@ -296,7 +296,11 @@ a warning. `scripts/lib/schedb.mjs` reads it:
   so it becomes one option, and its `<period>`s are the sections in it. No
   cluster rules are needed. An option whose sections overlap is left out.
 - schedb has no dates. Only terms with dates in `TERM_DATES` in that file can
-  be filled. `2026-A` is there, from WPI's 2026-27 academic calendar.
+  be filled. `2026-A` is there, from WPI's 2026-27 academic calendar. If WPI
+  drops an ended term before any run saved its file, and the term has no dates
+  there, the run prints a warning on the Actions page saying to add them, and
+  still succeeds. Saved term files keep their own dates, so a term that was
+  saved once never needs this.
 - schedb doesn't say its year either. It's used only if its sections match
   WPI's (same id, seats and times) for at least 80% of the terms both list.
 - It has no delivery mode except for online rooms, no section credits, and no

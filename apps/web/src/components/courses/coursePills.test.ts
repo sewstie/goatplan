@@ -49,7 +49,7 @@ describe("termPills", () => {
     ]);
   });
 
-  it("says not offered for a term with no file or one that failed to load", () => {
+  it("distinguishes a term with no file from a failed download", () => {
     const pills = termPills(
       "CS 2102",
       year,
@@ -58,7 +58,7 @@ describe("termPills", () => {
     );
     expect(pills.slice(0, 2).map((pill) => pill.state)).toEqual([
       "none",
-      "none",
+      "unknown",
     ]);
   });
 
