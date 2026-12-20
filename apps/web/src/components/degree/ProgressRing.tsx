@@ -46,9 +46,6 @@ export function ProgressRing({
           strokeDasharray={`${doneShare} ${LENGTH}`}
         />
       </svg>
-      <span className="text-17 leading-20-35 font-700 text-accent tablet:text-21">
-        {done}
-      </span>
     </span>
   );
 }
