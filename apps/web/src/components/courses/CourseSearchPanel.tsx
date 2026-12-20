@@ -10,10 +10,12 @@ import {
   type KeyboardEvent,
 } from "react";
 import { useShallow } from "zustand/react/shallow";
+import { SegmentedSwitch } from "@/components/ui/SegmentedSwitch";
 import { useCourseGaps } from "@/lib/degree";
 import { selectChosenSections, usePlanner } from "@/lib/store";
 import { normalizeCourseCode } from "./courseCode";
 import { courseFit } from "./courseFit";
+import { yearCourses } from "./coursePills";
 import { courseCount } from "./courseSummary";
 import { NoMatchMessage } from "./NoMatchMessage";
 import { NotOfferedMessage } from "./NotOfferedMessage";
@@ -26,11 +28,17 @@ import {
 } from "./searchCourses";
 import { SearchResults } from "./SearchResults";
 import { useTermsWithCourse } from "./useTermsWithCourse";
+import { useYearFiles } from "./useYearFiles";
 import { YourCourses } from "./YourCourses";
 import { ViewedSavedCourses } from "./ViewedSavedCourses";
 
 /** Results past this many are counted but not drawn; typing more narrows them down. */
 const MAX_RESULTS = 50;
+
+const SCOPES = [
+  { value: "term", label: "This term" },
+  { value: "year", label: "Whole year" },
+] as const;
 
 /** The search box, search results and "Your courses" (div.app-3.md, div.app-4.md, div.app-5.md). */
 export function CourseSearchPanel() {
@@ -38,6 +46,7 @@ export function CourseSearchPanel() {
   const [query, setQuery] = useState("");
   /** Said to screen readers after an add, like "AE 2320 added." */
   const [notice, setNotice] = useState("");
+  const [scope, setScope] = useState<"term" | "year">("term");
   const search = useDeferredValue(query).trim();
 
   const termStatus = usePlanner((state) => state.termStatus);
@@ -58,10 +67,22 @@ export function CourseSearchPanel() {
   const resultsId = useId();
 
   const ready = termStatus === "ready" && term !== null;
-  const index = useMemo(
-    () => (term ? buildSearchIndex(term.courses) : []),
-    [term],
+  const yearFiles = useYearFiles();
+  const pool = useMemo(
+    () =>
+      !term
+        ? []
+        : scope === "year"
+          ? yearCourses(
+              term.courses,
+              yearFiles.year,
+              yearFiles.files,
+              yearFiles.termId,
+            )
+          : term.courses,
+    [term, scope, yearFiles.year, yearFiles.files, yearFiles.termId],
   );
+  const index = useMemo(() => buildSearchIndex(pool), [pool]);
   const matches = useMemo(
     () => (ready && search ? searchCourses(index, search) : []),
     [ready, index, search],
@@ -77,11 +98,13 @@ export function CourseSearchPanel() {
     const plan = { courses, chosen, locks, preferences };
     return matches.slice(0, MAX_RESULTS).map(({ course }) => {
       const isAdded = planned.includes(course.code);
+      const elsewhere = !term.courses.includes(course);
       return {
         course,
         added: isAdded,
-        fit: isAdded ? null : courseFit(course, plan),
+        fit: isAdded || elsewhere ? null : courseFit(course, plan),
         countsToward: closes?.get(course.code),
+        elsewhere,
       };
     });
   }, [term, planned, chosen, locks, preferences, matches, closes]);
@@ -162,6 +185,15 @@ export function CourseSearchPanel() {
         disabled={!ready}
         resultsId={resultsId}
       />
+      <div className="pt-6 pb-14">
+        <SegmentedSwitch<"term" | "year">
+          label="Search in"
+          options={SCOPES}
+          value={scope}
+          onChange={setScope}
+          fullWidth
+        />
+      </div>
       <div id={resultsId} className="flex shrink-0 flex-col">
         {showResults &&
           (matches.length > 0 ? (
@@ -171,6 +203,7 @@ export function CourseSearchPanel() {
               total={matches.length}
               onAdd={add}
               onLeave={() => searchRef.current?.focus()}
+              yearFiles={yearFiles}
             />
           ) : notOffered ? (
             <NotOfferedMessage

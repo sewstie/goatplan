@@ -55,3 +55,36 @@ export function termPills(
     };
   });
 }
+
+/** Letters of the terms still to come, other than the open one, that offer the course: ["A", "C"]. */
+export function runsIn(pills: readonly TermPill[]): string[] {
+  return pills
+    .filter(
+      (pill) =>
+        !pill.ended &&
+        !pill.current &&
+        (pill.state === "open" || pill.state === "full"),
+    )
+    .map((pill) => pill.letter);
+}
+
+/** The open term's courses, then courses that only the year's other upcoming terms offer, each code once. */
+export function yearCourses(
+  courses: readonly Course[],
+  year: readonly YearTerm[],
+  files: YearFiles,
+  termId: string | null,
+): Course[] {
+  const all = [...courses];
+  const seen = new Set(courses.map((course) => course.code));
+  for (const term of year) {
+    const file = files[term.id];
+    if (term.ended || term.id === termId || !file || file === "error") continue;
+    for (const course of file.courses)
+      if (!seen.has(course.code)) {
+        seen.add(course.code);
+        all.push(course);
+      }
+  }
+  return all;
+}

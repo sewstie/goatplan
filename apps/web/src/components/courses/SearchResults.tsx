@@ -7,14 +7,16 @@ import type { CourseFit } from "./courseFit";
 import { courseCount } from "./courseSummary";
 import { nextIndex } from "./listNavigation";
 import { SearchResultCard } from "./SearchResultCard";
-import { termPills } from "./coursePills";
-import { useYearFiles } from "./useYearFiles";
+import { runsIn, termPills, type YearFiles } from "./coursePills";
+import type { YearTerm } from "@/lib/year/yearTerms";
 
 export type ShownResult = {
   course: Course;
   fit: CourseFit | null;
   added: boolean;
   countsToward?: readonly string[];
+  /** The open term doesn't offer it; it came from the year's other terms. */
+  elsewhere?: boolean;
 };
 
 type SearchResultsProps = {
@@ -23,6 +25,7 @@ type SearchResultsProps = {
   onAdd(code: string): void;
   onLeave(): void;
   listRef: Ref<HTMLUListElement>;
+  yearFiles: { year: YearTerm[]; files: YearFiles; termId: string | null };
 };
 
 /** "Search results" and the result cards. Up and down arrows move between the Add buttons. */
@@ -32,9 +35,9 @@ export function SearchResults({
   onAdd,
   onLeave,
   listRef,
+  yearFiles: { year, files, termId },
 }: SearchResultsProps) {
   const headingId = useId();
-  const { year, files, termId } = useYearFiles();
   const setTerm = usePlanner((state) => state.setTerm);
 
   function onKeyDown(event: KeyboardEvent<HTMLUListElement>) {
@@ -71,15 +74,19 @@ export function SearchResults({
         </span>
       </div>
       <ul ref={listRef} onKeyDown={onKeyDown} className="flex flex-col gap-5">
-        {results.map((result) => (
-          <SearchResultCard
-            key={result.course.code}
-            {...result}
-            onAdd={onAdd}
-            pills={termPills(result.course.code, year, files, termId)}
-            onPickTerm={(id) => void setTerm(id)}
-          />
-        ))}
+        {results.map(({ elsewhere, ...result }) => {
+          const pills = termPills(result.course.code, year, files, termId);
+          return (
+            <SearchResultCard
+              key={result.course.code}
+              {...result}
+              onAdd={onAdd}
+              pills={pills}
+              onPickTerm={(id) => void setTerm(id)}
+              runsIn={elsewhere ? runsIn(pills) : undefined}
+            />
+          );
+        })}
       </ul>
       {total > results.length && (
         <p className="px-2 pt-8 text-9 leading-14-4 text-ink-muted">
