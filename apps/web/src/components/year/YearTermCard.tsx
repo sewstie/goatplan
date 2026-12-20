@@ -5,6 +5,7 @@ import { useShallow } from "zustand/react/shallow";
 import { Plus, Warning } from "@phosphor-icons/react/ssr";
 import { summaryText } from "@/components/schedule/scheduleCopy";
 import { Button } from "@/components/ui/Button";
+import { Badge } from "@/components/ui/Badge";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { COURSE_COLORS, courseSlot } from "@/components/ui/courseColors";
 import { cx } from "@/components/ui/cx";
@@ -49,7 +50,8 @@ export function YearTermCard({
   const { courses } = draft;
   const headingId = useId();
   const loaded = typeof file === "object" ? file : null;
-  const check = useTermCheck(open ? null : loaded, draft);
+  const { ended } = term;
+  const check = useTermCheck(open || ended ? null : loaded, draft);
   const planner = usePlanner(
     useShallow((state) => ({
       termStatus: state.termStatus,
@@ -82,8 +84,10 @@ export function YearTermCard({
     !response.diagnosis?.unsure;
 
   const note = !term.summary
-    ? term.ended
-      ? "This term has ended."
+    ? ended
+      ? courses.length > 0
+        ? null
+        : "This term has ended."
       : "WPI hasn’t posted sections for this term yet."
     : file === "error"
       ? "Couldn’t load this term’s courses."
@@ -114,6 +118,7 @@ export function YearTermCard({
         >
           {term.name} · {term.year}
         </h2>
+        {ended && !note && <Badge>Ended</Badge>}
         {term.summary?.status === "in-progress" && (
           <span className="rounded-badge bg-accent px-5 py-1 text-8 leading-16 font-650 text-on-accent">
             Now
@@ -124,7 +129,7 @@ export function YearTermCard({
         <p className="text-10 leading-16 text-ink-muted">{note}</p>
       ) : (
         <>
-          {text && (
+          {text && !ended && (
             <p
               className={cx(
                 "flex items-start gap-5 text-10 leading-16",
@@ -155,6 +160,7 @@ export function YearTermCard({
                   termId={term.id}
                   terms={termOptions(code)}
                   disabled={!canMove}
+                  ended={ended}
                   onMove={(to) => onMove(code, to)}
                 />
               ))}
@@ -170,28 +176,30 @@ export function YearTermCard({
               onAdd={onAddSuggestion}
             />
           )}
-          <div className="flex flex-wrap gap-6 pt-2">
-            <Button
-              variant="secondary"
-              size="sm"
-              icon={<Plus aria-hidden />}
-              aria-label={`Add courses to ${term.name}`}
-              onClick={onAdd}
-            >
-              Add courses
-            </Button>
-            {courses.length > 0 && (
-              <ButtonLink
-                href="/"
+          {!ended && (
+            <div className="flex flex-wrap gap-6 pt-2">
+              <Button
                 variant="secondary"
                 size="sm"
-                aria-label={`See schedule for ${term.name}`}
-                onClick={onSee}
+                icon={<Plus aria-hidden />}
+                aria-label={`Add courses to ${term.name}`}
+                onClick={onAdd}
               >
-                See schedule
-              </ButtonLink>
-            )}
-          </div>
+                Add courses
+              </Button>
+              {courses.length > 0 && (
+                <ButtonLink
+                  href="/"
+                  variant="secondary"
+                  size="sm"
+                  aria-label={`See schedule for ${term.name}`}
+                  onClick={onSee}
+                >
+                  See schedule
+                </ButtonLink>
+              )}
+            </div>
+          )}
         </>
       )}
     </section>

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useShallow } from "zustand/react/shallow";
 import { ArrowClockwise } from "@phosphor-icons/react/ssr";
+import { useYearFiles } from "@/components/courses/useYearFiles";
 import { Button } from "@/components/ui/Button";
 import type { ListboxOption } from "@/components/ui/Listbox";
 import {
@@ -14,8 +15,6 @@ import {
 } from "@/lib/store";
 import { browserStorage, emptyDraft, sanitizeDraft } from "@/lib/store/draft";
 import { addToTerm, moveCourse } from "@/lib/year/moveCourse";
-import { yearTerms } from "@/lib/year/yearTerms";
-import { useTermFiles } from "./useTermFiles";
 import { useYearSuggestions } from "./useYearSuggestions";
 import { yearCourseId } from "./YearCourseRow";
 import { YearTermCard } from "./YearTermCard";
@@ -24,7 +23,6 @@ const SEARCH_ID = "tutorial-search";
 
 export function YearPlan() {
   const store = usePlannerStore();
-  const terms = usePlanner((state) => state.terms);
   const termId = usePlanner((state) => state.termId);
   const termStatus = usePlanner((state) => state.termStatus);
   const termError = usePlanner((state) => state.termError);
@@ -49,21 +47,21 @@ export function YearPlan() {
   const searchAfterLoad = useRef<string | null>(null);
   const focusAfterChange = useRef<string | null>(null);
 
-  const year = termId ? yearTerms(terms, termId) : [];
-  const files = useTermFiles(
-    year.flatMap((term) => (term.summary ? [term.id] : [])),
-  );
+  // Ended terms come too when this year's data keeps their files.
+  const { year, loaded: files } = useYearFiles();
   // Read on every render, since the planner writes them too. The open term's is the store's.
   const drafts: Record<string, Draft> = Object.fromEntries(
     year.map((term) => {
       const file = files[term.id];
       if (term.id === termId) return [term.id, openDraft];
-      const draft = typeof file === "object" ? storedDraft(term.id) : null;
+      // An ended term shows its saved draft even without its file: there's nothing to check it against.
+      const draft =
+        typeof file === "object" || term.ended ? storedDraft(term.id) : null;
       return [
         term.id,
         draft && typeof file === "object"
           ? sanitizeDraft(draft, file)
-          : emptyDraft(),
+          : (draft ?? emptyDraft()),
       ];
     }),
   );
@@ -85,10 +83,14 @@ export function YearPlan() {
   function termOptions(code: string): ListboxOption[] {
     return year.flatMap((term) => {
       const file = files[term.id];
-      return typeof file === "object" &&
-        file.courses.some((course) => course.code === code)
-        ? [{ value: term.id, label: term.name }]
-        : [];
+      if (
+        typeof file !== "object" ||
+        !file.courses.some((course) => course.code === code)
+      )
+        return [];
+      return term.ended
+        ? [{ value: term.id, label: `${term.name} (ended)`, disabled: true }]
+        : [{ value: term.id, label: term.name }];
     });
   }
 
