@@ -11,7 +11,7 @@ come from precomputed valid options: a lecture can require a linked lab or
 discussion. Picking a professor restricts the lectures; it does not choose a
 professor for every associated section. Locks require particular section IDs.
 
-Search covers This term by default. Whole year also finds courses that only the
+Search covers This term by default. Rest of year also finds courses that only the
 year's other upcoming terms offer; they stay in the results greyed out, with no
 Add button, and say where they run, like "Runs in A, C." The arrow keys reach
 them through the first term pill they can switch to. While the search box is
