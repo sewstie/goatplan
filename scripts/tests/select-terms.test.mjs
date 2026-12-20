@@ -18,9 +18,10 @@ const NEXT_C = built("2028-C", "Spring", "2028-01-12", "2028-03-03");
 const AFTER_NEXT_A = built("2028-A", "Fall", "2028-08-24", "2028-10-12");
 
 const select = (terms, today) => {
-  const { kept, dropped } = selectTerms(terms, today);
+  const { kept, ended, dropped } = selectTerms(terms, today);
   return {
     kept: kept.map(({ term, status }) => `${term.id} ${status}`),
+    ended: ended.map(({ term }) => term.id),
     dropped: dropped.map(({ id }) => id),
   };
 };
@@ -46,8 +47,8 @@ describe("todayInNewYork", () => {
 describe("selectTerms", () => {
   const year = [A, B, C, D, NEXT_B];
 
-  it("drops a term that has ended and holds back next year's (October 11, 2026)", () => {
-    const { kept, dropped } = selectTerms(year, "2026-10-11");
+  it("keeps this year's ended term aside and holds back next year's (October 11, 2026)", () => {
+    const { kept, ended, dropped, year: academicYear } = selectTerms(year, "2026-10-11");
     assert.deepEqual(
       kept.map(({ term, status }) => [term.id, status]),
       [
@@ -56,10 +57,14 @@ describe("selectTerms", () => {
         ["2027-D", "upcoming"],
       ],
     );
+    assert.deepEqual(
+      ended.map(({ term, status }) => [term.id, status]),
+      [["2026-A", "ended"]],
+    );
     assert.deepEqual(dropped, [
-      { id: "2026-A", reason: "ended 2026-10-09" },
       { id: "2027-B", reason: "next year's term, held back until C Term ends 2027-03-05" },
     ]);
+    assert.equal(academicYear, 2026);
   });
 
   it("keeps the courses of the terms it keeps", () => {
@@ -69,7 +74,8 @@ describe("selectTerms", () => {
 
   it("counts a term as current through its last day", () => {
     assert.deepEqual(select(year, "2026-10-09").kept[0], "2026-A in-progress");
-    assert.deepEqual(select(year, "2026-10-10").dropped, ["2026-A", "2027-B"]);
+    assert.deepEqual(select(year, "2026-10-10").ended, ["2026-A"]);
+    assert.deepEqual(select(year, "2026-10-10").dropped, ["2027-B"]);
   });
 
   it("labels a term in-progress from its first day", () => {
@@ -87,11 +93,13 @@ describe("selectTerms", () => {
     const terms = [A, B, C, D, NEXT_A, NEXT_B];
     assert.deepEqual(select(terms, "2027-03-05"), {
       kept: ["2027-C in-progress", "2027-D upcoming"],
-      dropped: ["2026-A", "2026-B", "2027-A", "2027-B"],
+      ended: ["2026-A", "2026-B"],
+      dropped: ["2027-A", "2027-B"],
     });
     assert.deepEqual(select(terms, "2027-03-06"), {
       kept: ["2027-D upcoming", "2027-A upcoming", "2027-B upcoming"],
-      dropped: ["2026-A", "2026-B", "2027-C"],
+      ended: ["2026-A", "2026-B", "2027-C"],
+      dropped: [],
     });
   });
 
@@ -106,7 +114,8 @@ describe("selectTerms", () => {
   it("holds next year's terms back while C Term is not published yet", () => {
     assert.deepEqual(select([A, B, NEXT_B], "2026-10-11"), {
       kept: ["2026-B upcoming"],
-      dropped: ["2026-A", "2027-B"],
+      ended: ["2026-A"],
+      dropped: ["2027-B"],
     });
   });
 
@@ -114,6 +123,7 @@ describe("selectTerms", () => {
     const terms = [C, D, NEXT_A, NEXT_B, NEXT_C, AFTER_NEXT_A];
     assert.deepEqual(select(terms, "2027-06-01"), {
       kept: ["2027-A upcoming", "2027-B upcoming", "2028-C upcoming"],
+      ended: [],
       dropped: ["2027-C", "2027-D", "2028-A"],
     });
   });
@@ -124,6 +134,10 @@ describe("selectTerms", () => {
   });
 
   it("keeps nothing when every term has ended", () => {
-    assert.deepEqual(select([A, B], "2027-01-01"), { kept: [], dropped: ["2026-A", "2026-B"] });
+    assert.deepEqual(select([A, B], "2027-01-01"), {
+      kept: [],
+      ended: [],
+      dropped: ["2026-A", "2026-B"],
+    });
   });
 });

@@ -23,7 +23,7 @@ function combinations(groups) {
   );
 }
 
-function hasOverlap(sections) {
+export function hasOverlap(sections) {
   return sections.some((section, index) =>
     sections.slice(index + 1).some((other) =>
       (section.meetings ?? []).some((a) =>

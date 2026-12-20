@@ -545,6 +545,7 @@ describe("the term file", () => {
         status: "upcoming",
         courses: courses.length,
       })),
+      years: { 2026: ["A", "B", "C", "D"] },
     };
     const text = formatIndexFile(index);
     assert.deepEqual(JSON.parse(text), index);

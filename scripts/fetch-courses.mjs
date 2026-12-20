@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Downloads WPI's public course-section listing (the same file
-// courselistings.wpi.edu loads) and saves it to data/raw/.
+// courselistings.wpi.edu loads) and saves it to data/raw/. Also saves
+// planner.wpi.edu's schedb, the backup for terms the listing has dropped.
 //
 // Usage:
 //   npm run data:fetch
@@ -16,14 +17,30 @@ import { fileURLToPath } from "node:url";
 const SOURCE_URL =
   process.env.COURSES_URL ?? "https://courselistings.wpi.edu/assets/prod-data.json";
 
+const SCHEDB_URL = process.env.SCHEDB_URL ?? "https://planner.wpi.edu/new.schedb";
+const headers = { "User-Agent": "GoatPlan course planner (student project)" };
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outFile = join(root, "data", "raw", "courselistings.json");
+const schedbFile = join(root, "data", "raw", "new.schedb");
+
+// Only a backup, so a failed download is a warning, not a failed update.
+async function fetchSchedb() {
+  try {
+    const res = await fetch(SCHEDB_URL, { headers });
+    if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
+    const xml = await res.text();
+    if (!xml.includes("<schedb")) throw new Error("no <schedb> element");
+    await writeFile(schedbFile, xml);
+    console.log(`Saved ${SCHEDB_URL} to ${relative(root, schedbFile)}`);
+  } catch (err) {
+    console.warn(`Warning: couldn't fetch ${SCHEDB_URL}: ${err.message}`);
+  }
+}
 
 async function main() {
   console.log(`Fetching ${SOURCE_URL} ...`);
-  const res = await fetch(SOURCE_URL, {
-    headers: { "User-Agent": "GoatPlan course planner (student project)" },
-  });
+  const res = await fetch(SOURCE_URL, { headers });
   if (!res.ok) {
     throw new Error(`Request failed: HTTP ${res.status} ${res.statusText}`);
   }
@@ -53,6 +70,8 @@ async function main() {
   for (const [term, count] of Object.entries(byTerm).sort()) {
     console.log(`  ${term}: ${count} sections`);
   }
+
+  await fetchSchedb();
 }
 
 main().catch((err) => {

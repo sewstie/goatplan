@@ -1,0 +1,80 @@
+import { cx } from "@/components/ui/cx";
+import type { TermPill, TermPillState } from "./coursePills";
+
+const STATE_TEXT: Record<TermPillState, string> = {
+  open: "seats open",
+  full: "full",
+  none: "not offered",
+  loading: "loading",
+};
+
+const STATE_CLASSES: Record<TermPillState, string> = {
+  open: "bg-success-soft text-success",
+  full: "bg-warning-soft text-warning",
+  none: "border border-dashed border-line text-ink-muted",
+  loading: "bg-neutral-soft text-neutral-ink",
+};
+
+type TermPillsProps = {
+  code: string;
+  pills: TermPill[];
+  /** What a click does: open that term in the planner, or move the course there. */
+  action: "switch" | "move";
+  disabled?: boolean;
+  onPick(termId: string): void;
+  className?: string;
+};
+
+/** A, B, C and D for one course, colored by seats. Ended terms are dimmed and can't be picked. */
+export function TermPills({
+  code,
+  pills,
+  action,
+  disabled = false,
+  onPick,
+  className,
+}: TermPillsProps) {
+  if (pills.length === 0) return null;
+  return (
+    <div
+      role="group"
+      aria-label={`Terms for ${code}`}
+      className={cx("flex gap-3", className)}
+    >
+      {pills.map((pill) => {
+        const usable =
+          !disabled &&
+          !pill.ended &&
+          !pill.current &&
+          (pill.state === "open" || pill.state === "full");
+        const status = [
+          STATE_TEXT[pill.state],
+          pill.ended && "ended",
+          pill.current && "shown now",
+        ]
+          .filter(Boolean)
+          .join(", ");
+        const verb = action === "move" ? `Move ${code} to` : "Switch to";
+        return (
+          <button
+            key={pill.id}
+            type="button"
+            aria-label={`${usable ? `${verb} ` : ""}${pill.name}: ${status}`}
+            aria-disabled={!usable || undefined}
+            aria-current={pill.current || undefined}
+            onClick={() => usable && onPick(pill.id)}
+            className={cx(
+              "flex h-16 min-w-16 items-center justify-center rounded-badge px-4 text-8 leading-11-2 font-650",
+              STATE_CLASSES[pill.state],
+              pill.ended && "opacity-50",
+              pill.current && "ring-1 ring-accent",
+              usable ? "cursor-pointer hover:brightness-95" : "cursor-default",
+            )}
+          >
+            {pill.letter}
+          </button>
+        );
+      })}
+    </div>
+  );
+}

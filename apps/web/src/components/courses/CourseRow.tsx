@@ -2,6 +2,8 @@ import { LockSimple, X } from "@phosphor-icons/react/ssr";
 import { IconButton } from "@/components/ui/IconButton";
 import { cx } from "@/components/ui/cx";
 import { useShowPhoneScreen } from "@/components/phone/phoneScreen";
+import type { TermPill } from "./coursePills";
+import { TermPills } from "./TermPills";
 
 type CourseRowProps = {
   code: string;
@@ -11,6 +13,10 @@ type CourseRowProps = {
   selected: boolean;
   onSelect(fromKeyboard: boolean): void;
   onRemove(): void;
+  /** A to D of the year. A click moves the course to that term. */
+  pills?: TermPill[];
+  canMove?: boolean;
+  onMove?(termId: string): void;
 };
 
 /** A planned course in "Your courses" (div.app-3.md). The remove button shows on hover and keyboard focus. */
@@ -22,10 +28,18 @@ export function CourseRow({
   selected,
   onSelect,
   onRemove,
+  pills,
+  canMove = false,
+  onMove,
 }: CourseRowProps) {
   const showPhoneScreen = useShowPhoneScreen();
   return (
-    <li className="group relative">
+    <li
+      className={cx(
+        "group relative rounded-card",
+        selected ? "bg-surface-selected" : "hover:bg-surface-subtle",
+      )}
+    >
       <button
         type="button"
         aria-current={selected || undefined}
@@ -34,10 +48,7 @@ export function CourseRow({
           showPhoneScreen("course");
         }}
         data-course-row={code}
-        className={cx(
-          "flex w-full cursor-pointer gap-9 rounded-card border border-transparent px-10 py-12 text-left",
-          selected ? "bg-surface-selected" : "hover:bg-surface-subtle",
-        )}
+        className="flex w-full cursor-pointer gap-9 rounded-card border border-transparent px-10 py-12 text-left"
       >
         <span
           aria-hidden
@@ -56,6 +67,16 @@ export function CourseRow({
           <span className="text-10 leading-16">{title}</span>
         </span>
       </button>
+      {pills && onMove && (
+        <TermPills
+          code={code}
+          pills={pills}
+          action="move"
+          disabled={!canMove}
+          onPick={onMove}
+          className="-mt-6 pb-12 pl-27"
+        />
+      )}
       <span className="absolute top-15 right-10 flex opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 pointer-coarse:opacity-100">
         <IconButton
           variant="ghost"

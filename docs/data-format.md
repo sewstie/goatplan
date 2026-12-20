@@ -18,9 +18,9 @@ data/raw/courselistings.json   →   normalize.mjs   →   apps/web/public/data/
 It runs after `fetch-courses.mjs` in the daily workflow. It parses everything
 once, so the browser and the C++ engine never deal with WPI's text formats.
 
-Only current and upcoming terms get a file. See
-[Which terms are published](#which-terms-are-published) for why a file shows
-up or disappears.
+Current and upcoming terms get a file, and so do this academic year's ended
+terms, read-only. See [Which terms are published](#which-terms-are-published)
+for why a file shows up or disappears.
 
 ## A term file
 
@@ -235,13 +235,19 @@ The list of terms for the term picker, in date order:
       "sections": 1145,
       "generatedAt": "2026-10-11T21:26:05Z"
     }
-  ]
+  ],
+  "years": { "2026": ["A", "B", "C", "D"] }
 }
 ```
 
-`status` is `"in-progress"` from the term's first day through its last, and
-`"upcoming"` before that. The term picker can default to the first upcoming
-term.
+`terms` lists only terms that haven't ended. `status` is `"in-progress"` from
+the term's first day through its last, and `"upcoming"` before that. The term
+picker can default to the first upcoming term.
+
+`years` lists every term file by academic year, ended ones included. A term
+that is in `years` but not in `terms` has ended: its file is there to read, not
+to plan in. Next year's terms join once they are published, for example
+`{ "2026": ["A", "B", "C", "D"], "2027": ["A", "B"] }` after March 6, 2027.
 
 ## Which terms are published
 
@@ -249,12 +255,17 @@ WPI publishes one file containing every term, so you can't fetch just some
 terms. The filtering happens in `normalize.mjs`, after fetching. If a term file
 appears or disappears, it's one of these rules:
 
-- Finished terms are dropped. Any term whose end date is before today is
-  skipped. A Term ended October 9, so `2026-A.json` disappeared.
-- A term counts as current through its last day, so the end date is inclusive.
-- Files for dropped terms are deleted from `apps/web/public/data/` and removed
-  from `index.json`, so stale files don't stay in the folder. Only files named
-  like a term (`2026-A.json`) are ever deleted.
+- This year's ended terms stay, so the year plan has all four terms. Their
+  file is still written while WPI lists them, and they leave `terms` in
+  `index.json` but stay in `years`. Once WPI drops one from its file, the file
+  from an earlier run is kept as it is.
+- If WPI dropped an ended term before any run saved it, it's filled from the
+  [backup source](#backup-source-schedb). That's where `2026-A.json` comes from.
+- Earlier years' terms are dropped. A term counts as current through its last
+  day, so the end date is inclusive.
+- Files for dropped terms are deleted from `apps/web/public/data/`, so stale
+  files don't stay in the folder. Only files named like a term (`2026-A.json`)
+  are ever deleted.
 - Next year's terms are held back until the current year's C Term has ended
   (the C/D break in early March). The C Term end date comes from the data, not
   a hard-coded date, so it adjusts every year. This also hides the stray
@@ -273,6 +284,26 @@ Two things that aren't obvious:
 
 If every term in WPI's file has ended, the script stops with an error and
 changes nothing. Better that than deleting every file.
+
+### Backup source: schedb
+
+`fetch-courses.mjs` also saves `https://planner.wpi.edu/new.schedb` to
+`data/raw/new.schedb`. It's a public XML file that lists all four terms of the
+year, including the ones WPI's listing has dropped. A failed download is only
+a warning. `scripts/lib/schedb.mjs` reads it:
+
+- Each `<section>` in schedb is one way to take the course (`AL02/AD02/AX01`),
+  so it becomes one option, and its `<period>`s are the sections in it. No
+  cluster rules are needed. An option whose sections overlap is left out.
+- schedb has no dates. Only terms with dates in `TERM_DATES` in that file can
+  be filled. `2026-A` is there, from WPI's 2026-27 academic calendar.
+- schedb doesn't say its year either. It's used only if its sections match
+  WPI's (same id, seats and times) for at least 80% of the terms both list.
+- It has no delivery mode except for online rooms, no section credits, and no
+  late-start online sections. That's fine for a term nobody can plan in.
+
+If anything is wrong with it, the term stays missing and the rest of the run
+goes on.
 
 To see what a run would do on another day:
 
