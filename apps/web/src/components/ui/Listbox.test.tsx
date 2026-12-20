@@ -238,6 +238,28 @@ describe("field variant", () => {
     await user.tab();
     expect(screen.getByRole("button", { name: "Next field" })).toHaveFocus();
   });
+
+  it("won't pick a disabled option by pointer or keyboard", async () => {
+    const user = userEvent.setup();
+    const onChange = vi.fn();
+    render(
+      <Listbox
+        label="Term"
+        options={[
+          { value: "a", label: "A Term (ended)", disabled: true },
+          { value: "c", label: "C Term" },
+        ]}
+        value="c"
+        onChange={onChange}
+      />,
+    );
+    await user.click(screen.getByRole("combobox"));
+    const ended = screen.getByRole("option", { name: "A Term (ended)" });
+    expect(ended).toHaveAttribute("aria-disabled", "true");
+    await user.click(ended);
+    await user.keyboard("{Home}{Enter}");
+    expect(onChange).not.toHaveBeenCalled();
+  });
 });
 
 // ── Menu variant ──────────────────────────────────────────────────────

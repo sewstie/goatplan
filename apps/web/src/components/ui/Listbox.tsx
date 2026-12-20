@@ -17,6 +17,8 @@ export type ListboxOption = {
   value: string;
   label: string;
   description?: string;
+  /** Shown greyed out and can't be picked. */
+  disabled?: boolean;
 };
 export type ListboxVariant = "field" | "menu" | "link" | "pill";
 
@@ -177,6 +179,7 @@ export function Listbox({
           } else if (event.key === "Enter" || event.key === " ") {
             event.preventDefault();
             if (open) {
+              if (options[active].disabled) return;
               onChange(options[active].value);
               setOpen(false);
             } else {
@@ -291,6 +294,7 @@ export function Listbox({
                   id={`${id}-option-${index}`}
                   role="option"
                   aria-selected={chosen}
+                  aria-disabled={option.disabled || undefined}
                   aria-labelledby={`${id}-name-${index}`}
                   aria-describedby={
                     option.description
@@ -298,12 +302,16 @@ export function Listbox({
                       : undefined
                   }
                   className={cx(
-                    "relative flex cursor-pointer flex-col justify-center rounded-option px-9 pr-26",
+                    "relative flex flex-col justify-center rounded-option px-9 pr-26",
                     rowClasses,
+                    option.disabled
+                      ? "cursor-default text-ink-faint"
+                      : "cursor-pointer",
                   )}
                   onMouseDown={(event) => event.preventDefault()}
                   onMouseEnter={() => setActive(index)}
                   onClick={() => {
+                    if (option.disabled) return;
                     onChange(option.value);
                     setOpen(false);
                     button.current?.focus();
