@@ -512,8 +512,14 @@
     cursor: pointer;
   }
 
+  /* The ring sits over the 1px border, so focus reads as a stronger border, not a second line. */
   :where(:focus-visible) {
     outline: 2px solid var(--color-focus);
+    outline-offset: -1px;
+  }
+
+  /* A text link has no border to sit on, so its ring keeps clear of the letters. */
+  :where([class*="underline"]:focus-visible) {
     outline-offset: 2px;
   }
 

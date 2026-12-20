@@ -25,7 +25,7 @@ export function CheckBox({
       <input
         type="checkbox"
         className={cx(
-          "peer cursor-[inherit] appearance-none rounded-swatch border border-ink-secondary bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:border-line-strong",
+          "peer cursor-[inherit] appearance-none rounded-swatch border border-ink-secondary bg-surface disabled:border-line-strong",
           small ? "size-13" : "size-16",
         )}
         {...rest}

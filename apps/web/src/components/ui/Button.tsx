@@ -17,10 +17,11 @@ type ButtonProps = ComponentProps<"button"> &
 
 // Hover only where the button can be pressed. aria-disabled keeps its colors and focus but loses the
 // hover, for buttons like "Saved" that stay in the Tab order with nothing to do. The primary fill gets
-// lighter on hover, so its border goes transparent to keep the edge from looking darker.
+// lighter on hover, so its border goes transparent to keep the edge from looking darker. The usual
+// focus ring is the fill's own color, so this one uses the text color.
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "border-accent bg-accent text-on-accent not-disabled:not-aria-disabled:hover:border-transparent not-disabled:not-aria-disabled:hover:bg-accent/90 disabled:border-button-disabled disabled:bg-button-disabled disabled:text-button-disabled-ink disabled:[&_svg]:opacity-45",
+    "border-accent bg-accent text-on-accent focus-visible:outline-ink not-disabled:not-aria-disabled:hover:border-transparent not-disabled:not-aria-disabled:hover:bg-accent/90 disabled:border-button-disabled disabled:bg-button-disabled disabled:text-button-disabled-ink disabled:[&_svg]:opacity-45",
   secondary:
     "border-line-button bg-surface text-ink not-disabled:not-aria-disabled:hover:bg-surface-selected",
   warning:

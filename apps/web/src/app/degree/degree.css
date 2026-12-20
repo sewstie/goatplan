@@ -26,6 +26,9 @@
   color: var(--color-accent);
   box-shadow: none;
 }
+.degree-major > button:focus-visible {
+  outline-offset: 2px;
+}
 .degree-title > div:last-child {
   gap: 8px;
 }
@@ -566,10 +569,6 @@
   border-radius: 8px;
   background: var(--color-canvas);
 }
-.flow-scroller:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
-}
 .flow-canvas {
   position: relative;
   transform-origin: 0 0;
@@ -672,17 +671,13 @@
 .flow-card:hover {
   border-color: var(--color-accent);
 }
-.flow-card:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
-}
 .flow-card-selected {
-  outline: 2.5px solid var(--color-accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--color-accent);
+  outline-offset: -1px;
 }
+/* The selected edge is already the focus color, so focus turns it to the text color. */
 .flow-card-selected:focus-visible {
-  outline-color: var(--color-focus);
-  outline-offset: 4px;
+  outline-color: var(--color-ink);
 }
 .flow-taken {
   border-color: var(--color-success);

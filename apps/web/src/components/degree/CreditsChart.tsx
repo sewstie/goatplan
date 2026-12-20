@@ -43,7 +43,7 @@ function Bar({
           aria-hidden
           className={cx(
             "flex w-full flex-col justify-end overflow-hidden rounded-t-swatch",
-            isSelected && "outline-2 outline-offset-1 outline-ink",
+            isSelected && "outline-2 outline-offset-0 outline-ink",
           )}
         >
           {bar.planned > 0 && (

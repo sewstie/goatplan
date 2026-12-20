@@ -2,6 +2,7 @@
 
 import { ListBullets, SquaresFour } from "@phosphor-icons/react/ssr";
 import { cx } from "@/components/ui/cx";
+import { focusWithin } from "@/components/ui/focusRing";
 import { SegmentedSwitch } from "@/components/ui/SegmentedSwitch";
 import { useDegreeUi } from "./degreeUi";
 import { useFilterCount } from "./useFilterCount";
@@ -17,7 +18,8 @@ export function SheetControls({ view: sheet }: { view: DegreeView }) {
     <div className="degree-sheet-controls flex flex-wrap items-center gap-10">
       <label
         className={cx(
-          "flex min-h-32 cursor-pointer items-center gap-7 rounded-pill border px-12 text-8-5 leading-13 transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus",
+          "flex min-h-32 cursor-pointer items-center gap-7 rounded-pill border px-12 text-8-5 leading-13 transition-colors",
+          focusWithin,
           left
             ? "border-accent bg-accent-soft font-600 text-accent"
             : "border-line-button bg-surface text-ink-soft hover:bg-surface-selected",

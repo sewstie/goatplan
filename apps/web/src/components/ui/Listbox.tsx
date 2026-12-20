@@ -37,7 +37,8 @@ const triggerBase =
   "cursor-pointer border aria-expanded:border-focus aria-expanded:hover:border-focus aria-expanded:outline-none border-line bg-surface px-9 text-left text-10 leading-14-5 text-ink disabled:cursor-not-allowed disabled:bg-surface-disabled disabled:text-ink-faint";
 
 // The menu is the field look, sized to sit in the Preferences row. The link is plain muted text,
-// like the phone calendar's "Fewest early classes ⌄". The pill is the phone top bar's term picker.
+// like the phone calendar's "Fewest early classes ⌄", so its focus ring keeps clear of the letters
+// like a text link's. The pill is the phone top bar's term picker.
 const triggerClasses: Record<ListboxVariant, string> = {
   field: cx(
     triggerBase,
@@ -48,7 +49,7 @@ const triggerClasses: Record<ListboxVariant, string> = {
     "relative inline-flex rounded-row min-h-32 min-w-146 items-center gap-6 py-7",
   ),
   pill: "flex min-h-40 w-full cursor-pointer items-center justify-end gap-8 rounded-row px-4 text-right text-8 font-510 text-ink-soft disabled:cursor-not-allowed disabled:text-ink-faint",
-  link: "relative inline-flex min-w-0 cursor-pointer items-center gap-3 rounded-badge text-9 leading-13 text-ink-muted hover:text-ink",
+  link: "relative inline-flex min-w-0 cursor-pointer items-center gap-3 rounded-badge text-9 leading-13 text-ink-muted hover:text-ink focus-visible:outline-offset-2",
 };
 
 type Side = "below" | "above";
