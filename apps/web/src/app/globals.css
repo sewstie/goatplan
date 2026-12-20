@@ -285,10 +285,10 @@
   --text-22--line-height: 1.75rem;
   --text-tile: 0.71875rem;
   --text-tile--line-height: 1rem;
-  --text-caption: 0.625rem;
-  --text-caption--line-height: 0.875rem;
-  --text-micro: 0.5625rem;
-  --text-micro--line-height: 0.75rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 0.875rem;
   --text-21: 1.125rem;
   --text-21--line-height: 1.5rem;
   --text-19: 1.125rem;
