@@ -69,3 +69,35 @@ describe("searching the whole year", () => {
     ).toHaveFocus();
   });
 });
+
+describe("browsing by department", () => {
+  it("lists a department's courses and goes back to the list", async () => {
+    const user = renderPanel();
+    await user.click(screen.getByText("Browse by department"));
+    await user.click(screen.getByRole("button", { name: "AE, 3 courses" }));
+    expect(
+      screen.getByRole("button", { name: "All departments" }),
+    ).toHaveFocus();
+
+    const results = screen.getByRole("region", { name: "AE courses" });
+    expect(
+      within(results)
+        .getAllByRole("heading", { level: 3 })
+        .map((heading) => heading.textContent),
+    ).toEqual(["AE 2320", "AE 2410", "AE 5131"]);
+
+    await user.click(screen.getByRole("button", { name: "All departments" }));
+    expect(screen.queryByRole("region", { name: "AE courses" })).toBeNull();
+    expect(screen.getByRole("button", { name: "AE, 3 courses" })).toHaveFocus();
+  });
+
+  it("leaves the department once you type a search", async () => {
+    const user = renderPanel();
+    await user.click(screen.getByText("Browse by department"));
+    await user.click(screen.getByRole("button", { name: "AE, 3 courses" }));
+    await user.type(searchBox(), "2410");
+    expect(
+      screen.getByRole("region", { name: "Search results" }),
+    ).toBeVisible();
+  });
+});

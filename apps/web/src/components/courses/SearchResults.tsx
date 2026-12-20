@@ -26,6 +26,7 @@ type SearchResultsProps = {
   onLeave(): void;
   listRef: Ref<HTMLUListElement>;
   yearFiles: { year: YearTerm[]; files: YearFiles; termId: string | null };
+  title?: string;
 };
 
 /** "Search results" and the result cards. Up and down arrows move between the Add buttons. */
@@ -36,6 +37,7 @@ export function SearchResults({
   onLeave,
   listRef,
   yearFiles: { year, files, termId },
+  title = "Search results",
 }: SearchResultsProps) {
   const headingId = useId();
   const setTerm = usePlanner((state) => state.setTerm);
@@ -67,7 +69,7 @@ export function SearchResults({
     >
       <div className="flex items-end justify-between gap-8 pb-10">
         <h2 id={headingId} className="text-11 leading-15-95 font-650">
-          Search results
+          {title}
         </h2>
         <span className="text-9 leading-13 font-450 text-ink-muted">
           {courseCount(total)}
