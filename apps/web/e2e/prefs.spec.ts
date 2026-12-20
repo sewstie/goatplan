@@ -173,6 +173,10 @@ test("the block form works with the keyboard and checks its days", async ({
   await expect(
     dialog.getByRole("textbox", { name: "Name (optional)" }),
   ).toBeFocused();
+  // Wait for the open animation to finish before measuring.
+  await expect
+    .poll(() => dialog.evaluate((element) => element.getAnimations().length))
+    .toBe(0);
   const before = await dialog.boundingBox();
   await dialog.getByRole("button", { name: "Block time" }).click();
   await expect(dialog.getByRole("alert")).toHaveText("Pick at least one day.");
@@ -200,6 +204,10 @@ test("the block form opens without a ring on Close and keeps its size while hove
     dialog.getByRole("textbox", { name: "Name (optional)" }),
   ).toBeFocused();
   await expect(dialog.getByRole("button", { name: "Close" })).not.toBeFocused();
+  // Wait for the open animation to finish before measuring.
+  await expect
+    .poll(() => dialog.evaluate((element) => element.getAnimations().length))
+    .toBe(0);
 
   const size = await dialog.boundingBox();
   const parts = [

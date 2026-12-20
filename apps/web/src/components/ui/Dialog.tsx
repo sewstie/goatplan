@@ -36,7 +36,7 @@ export function Dialog({
       onClose={handleClose}
       onPointerDown={handlePointerDown}
       onClick={handleBackdropClick}
-      className="m-auto w-(--size-message) max-w-[calc(100vw-32px)] rounded-message bg-surface p-0 text-ink shadow-popover backdrop:bg-scrim"
+      className="m-auto w-(--size-message) max-w-[calc(100vw-32px)] rounded-message bg-surface p-0 text-ink shadow-popover transition-[opacity,scale] duration-200 ease-out backdrop:bg-scrim starting:scale-97 starting:opacity-0 motion-reduce:transition-opacity"
     >
       <div className="flex flex-col gap-6 px-20 pt-24 pb-20">
         <div className="flex items-start justify-between gap-12">

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 import { X } from "@phosphor-icons/react/ssr";
+import { cx } from "./cx";
 import { useModalDialog } from "./useModalDialog";
 
 const DRAWER_TITLE_ID = "drawer-title";
@@ -27,15 +28,22 @@ export function Drawer({
       data-degree-dialog={centered ? "centered" : undefined}
       aria-labelledby={DRAWER_TITLE_ID}
       onClose={handleClose}
-      className="fixed inset-x-0 top-(--size-topbar) bottom-0 m-0 h-auto max-h-none w-full max-w-none overflow-hidden bg-transparent p-0 text-ink backdrop:bg-transparent open:flex open:flex-col"
+      className="fixed inset-x-0 top-(--size-topbar) bottom-0 m-0 h-auto max-h-none w-full max-w-none overflow-clip bg-transparent p-0 text-ink backdrop:bg-transparent open:flex open:flex-col"
     >
       <div className="flex min-h-0 flex-1 flex-col tablet:flex-row">
         <div
           aria-hidden
           onClick={close}
-          className="hidden bg-scrim-flat tablet:block tablet:flex-1"
+          className="hidden bg-scrim-flat transition-opacity duration-200 ease-out starting:opacity-0 tablet:block tablet:flex-1"
         />
-        <div className="flex min-h-0 w-full flex-1 flex-col overflow-hidden bg-surface tablet:w-(--size-drawer) tablet:flex-none tablet:shadow-popover">
+        <div
+          className={cx(
+            "flex min-h-0 w-full flex-1 flex-col overflow-hidden bg-surface tablet:w-(--size-drawer) tablet:flex-none tablet:shadow-popover",
+            centered
+              ? "transition-[opacity,scale] duration-200 ease-out starting:scale-97 starting:opacity-0 motion-reduce:transition-opacity"
+              : "tablet:transition-[translate] tablet:duration-300 tablet:ease-drawer tablet:motion-safe:starting:translate-x-full",
+          )}
+        >
           {children}
         </div>
       </div>

@@ -413,6 +413,10 @@
   --shadow-guide: 0 8px 30px 0 rgb(50 48 81 / 0.08);
   --shadow-listbox: 0 8px 24px 0 rgb(41 49 82 / 0.1);
 
+  /* Stronger than Tailwind's ease-out, so motion starts at once; the drawer curve settles like iOS sheets. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
   --spacing: 0.0625rem;
 
   /* Phone styles are written unprefixed; from 768 px up, `tablet:` keeps today's layout. */
@@ -525,6 +529,14 @@
 
   html:has(dialog[open]:modal) {
     overflow: hidden;
+  }
+
+  dialog[open]::backdrop {
+    transition: opacity 200ms var(--ease-out);
+
+    @starting-style {
+      opacity: 0;
+    }
   }
 }
 

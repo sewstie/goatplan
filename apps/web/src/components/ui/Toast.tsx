@@ -82,7 +82,7 @@ function ToastMessage({
   if (dark) {
     return (
       <div
-        className="pointer-events-auto flex w-full items-center gap-10 rounded-card bg-toast-dark px-16 py-11 text-9 leading-14-5 text-on-dark shadow-guide tablet:w-510"
+        className="pointer-events-auto flex w-full items-center gap-10 rounded-card bg-toast-dark px-16 py-11 text-9 leading-14-5 text-on-dark shadow-guide transition-[opacity,translate] duration-150 ease-out starting:translate-y-8 starting:opacity-0 motion-reduce:transition-none tablet:w-510"
         onPointerEnter={() => setHovered(true)}
         onPointerLeave={() => setHovered(false)}
         onFocus={() => setFocused(true)}

@@ -103,6 +103,10 @@ test("choosing a major opens as a page that fits the screen", async ({
 }) => {
   await page.getByRole("button", { name: "Change major" }).click();
   const dialog = page.getByRole("dialog", { name: "Choose your major" });
+  // Wait for the open animation to finish before measuring.
+  await expect
+    .poll(() => dialog.evaluate((element) => element.getAnimations().length))
+    .toBe(0);
   const box = (await dialog.boundingBox())!;
   expect(box.x).toBe(0);
   expect(box.width).toBe(375);

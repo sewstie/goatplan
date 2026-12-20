@@ -53,23 +53,29 @@ export function Popover({
     function place() {
       if (!element || !anchor.current) return;
       const button = anchor.current.getBoundingClientRect();
-      const size = element.getBoundingClientRect();
+      // The layout width: the box may still be scaled down by its opening animation.
+      const width = element.offsetWidth;
       const viewport = { width: window.innerWidth, height: window.innerHeight };
       const { left, top } = floatingPosition(
         button,
-        { width: size.width, height: 0 },
+        { width, height: 0 },
         viewport,
-        { offsetX: button.width - size.width, margin: MARGIN },
+        { offsetX: button.width - width, margin: MARGIN },
       );
       element.style.left = `${left}px`;
       element.style.top = `${top}px`;
+      element.style.transformOrigin = `right ${top < button.top ? "bottom" : "top"}`;
       element.style.maxHeight = `${viewport.height - top - MARGIN}px`;
       element.style.visibility = "visible";
     }
     place();
+    // A button let go of mid-press is still shrinking back; place again once it's full size.
+    const button = anchor.current;
+    button?.addEventListener("transitionend", place);
     window.addEventListener("resize", place);
     window.addEventListener("scroll", place, true);
     return () => {
+      button?.removeEventListener("transitionend", place);
       window.removeEventListener("resize", place);
       window.removeEventListener("scroll", place, true);
     };
@@ -126,7 +132,7 @@ export function Popover({
           close.current();
       }}
       className={cx(
-        "invisible fixed z-40 flex w-360 max-w-[calc(100vw-16px)] flex-col overflow-y-auto overscroll-contain rounded-card border border-line-popover bg-surface p-16 text-left text-ink shadow-listbox",
+        "invisible fixed z-40 flex w-360 max-w-[calc(100vw-16px)] flex-col overflow-y-auto overscroll-contain rounded-card border border-line-popover bg-surface p-16 text-left text-ink shadow-listbox transition-[opacity,scale] duration-150 ease-out starting:scale-97 starting:opacity-0 motion-reduce:transition-opacity",
         className,
       )}
     >

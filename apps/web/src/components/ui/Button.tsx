@@ -43,7 +43,7 @@ export function buttonClasses({
   fullWidth = false,
 }: ButtonStyle = {}): string {
   return cx(
-    "inline-flex shrink-0 cursor-pointer items-center justify-center border font-570 whitespace-nowrap transition-[color,background-color,border-color] disabled:cursor-not-allowed aria-disabled:cursor-default [&_svg]:shrink-0",
+    "inline-flex shrink-0 cursor-pointer items-center justify-center border font-570 whitespace-nowrap transition-[color,background-color,border-color,scale] duration-150 ease-out not-disabled:not-aria-disabled:active:scale-97 disabled:cursor-not-allowed aria-disabled:cursor-default [&_svg]:shrink-0",
     variantClasses[variant],
     sizeClasses[size],
     fullWidth && "w-full",
