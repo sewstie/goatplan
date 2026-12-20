@@ -16,9 +16,7 @@ export function PlansSidebar() {
   if (!selectedPlan || !plan)
     return (
       <>
-        <div className="pb-10">
-          <TermPicker />
-        </div>
+        <TermPicker />
         <CourseSearchPanel />
       </>
     );

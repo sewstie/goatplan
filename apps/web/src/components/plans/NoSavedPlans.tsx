@@ -22,7 +22,7 @@ export function NoSavedPlans({
           No saved plans yet
         </h2>
         <p className="text-11 leading-19-8 text-ink-muted">
-          Build a schedule in the planner, then press Save schedule.
+          Build a schedule in the planner, then press Save.
         </p>
         <ButtonLink href="/" className="mt-8">
           Go to the planner

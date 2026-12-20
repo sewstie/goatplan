@@ -17,11 +17,7 @@ export function PlansSubtitle() {
   }
   if (planId) return null;
   const count = snapshot.plans.length;
-  return (
-    <>
-      {count === 0
-        ? "No saved plans yet"
-        : `${countLabel(count, "saved plan")} · Pick one to see its sections`}
-    </>
-  );
+  // The empty list says it itself.
+  if (count === 0) return null;
+  return <>{countLabel(count, "saved plan")} · Pick one to see its sections</>;
 }
