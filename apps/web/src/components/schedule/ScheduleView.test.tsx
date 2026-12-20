@@ -58,7 +58,6 @@ describe("ScheduleView", () => {
     });
     renderInCard();
     expect(screen.getByText("Auto-fit · 8:00 AM–8:00 PM")).toBeInTheDocument();
-    expect(screen.getByText("7 days")).toBeInTheDocument();
     expect(screen.getByRole("group", { name: "Saturday" })).toHaveTextContent(
       "6 PM–8 PM",
     );
@@ -79,7 +78,6 @@ describe("ScheduleView", () => {
     ]);
     expect(screen.getByText("No classes before 9:00 AM")).toBeInTheDocument();
     expect(screen.getByText("Auto-fit · 8:00 AM–5:00 PM")).toBeInTheDocument();
-    expect(screen.getByText("Monday–Friday")).toBeInTheDocument();
     expect(
       within(screen.getByRole("group", { name: "Tuesday" })).getByText(
         "2 PM–4 PM",

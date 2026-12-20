@@ -183,7 +183,7 @@ export function WeekCalendar({
         </p>
       )}
       {footer}
-      <CalendarCaption left={caption} dayCount={days.length} />
+      <CalendarCaption left={caption} />
     </div>
   );
 }

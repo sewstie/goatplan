@@ -126,7 +126,7 @@ test("long ranges scroll with their hour labels and remain keyboard accessible",
   await page.setViewportSize({ width: 1440, height: 720 });
   await openCalendar(page, [660], [{ day: "Sun", start: 0, end: 1440 }]);
   const week = calendar(page);
-  await expect(week.getByText("7 days")).toBeVisible();
+  await expect(week.getByRole("group", { name: "Sunday" })).toBeVisible();
   const grid = week.getByRole("group", { name: "Calendar time grid" });
   await expect
     .poll(() => grid.evaluate((node) => node.scrollHeight > node.clientHeight))
