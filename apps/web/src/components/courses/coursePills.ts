@@ -2,7 +2,7 @@ import { optionOpenSeats } from "@/lib/data/seats";
 import type { Course, TermFile } from "@/lib/data/types";
 import type { YearTerm } from "@/lib/year/yearTerms";
 
-export type TermPillState = "open" | "full" | "none" | "loading";
+export type TermPillState = "open" | "full" | "none" | "loading" | "unknown";
 
 export interface TermPill {
   id: string;
@@ -37,14 +37,11 @@ export function termPills(
       file && typeof file === "object"
         ? file.courses.find((item) => item.code === code)
         : undefined;
-    const state: TermPillState =
-      file === undefined
-        ? "loading"
-        : !course
-          ? "none"
-          : hasOpenSeats(course)
-            ? "open"
-            : "full";
+    let state: TermPillState;
+    if (file === undefined) state = "loading";
+    else if (file === "error") state = "unknown";
+    else if (!course) state = "none";
+    else state = hasOpenSeats(course) ? "open" : "full";
     return {
       id: term.id,
       letter: term.id.slice(5),

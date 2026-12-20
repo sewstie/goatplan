@@ -6,6 +6,7 @@ const STATE_TEXT: Record<TermPillState, string> = {
   full: "full",
   none: "not offered",
   loading: "loading",
+  unknown: "availability unknown",
 };
 
 const STATE_CLASSES: Record<TermPillState, string> = {
@@ -13,6 +14,7 @@ const STATE_CLASSES: Record<TermPillState, string> = {
   full: "bg-warning-soft text-warning",
   none: "border border-dashed border-line text-ink-muted",
   loading: "bg-neutral-soft text-neutral-ink",
+  unknown: "bg-neutral-soft text-neutral-ink",
 };
 
 type TermPillsProps = {
@@ -79,7 +81,7 @@ export function TermPills({
                 : "cursor-default",
             )}
           >
-            {pill.letter}
+            {pill.state === "unknown" ? "?" : pill.letter}
           </button>
         );
       })}
