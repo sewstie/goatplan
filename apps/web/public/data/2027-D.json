@@ -1,6 +1,6 @@
 {
   "term": {"id":"2027-D","name":"D Term","season":"Spring","year":2027,"start":"2027-03-15","end":"2027-05-05"},
-  "generatedAt": "2026-12-20T02:32:59Z",
+  "generatedAt": "2026-12-20T15:10:15Z",
   "courses": [
     {
       "code": "ACC 2060",
@@ -24,7 +24,7 @@
       "level": "Undergraduate",
       "description": "This course covers the fundamentals of inviscid and viscous incompressible fluid dynamics. Topics presented will be considered from the following: fluid kinematics and deformation; integral conservation laws of mass, momentum and energy for finite systems and control volumes; differential conservation laws of mass, momentum and energy; the Navier-Stokes equations; the streamfunction and the velocity potential. Applications will be considered from the following topics: hydrostatics; incompressible, inviscid, irrotational (potential) flows; incompressible boundary layer flows; viscous incompressible steady internal and external flows; and dimensional analysis. Recommended background: differential equations (MA2051 or equivalent), dynamics (ES 2503, PH 2101 or equivalent), thermodynamics (ES 3001, PH 2101, CH 3510 or equivalent). Students may not receive credit for both AE 2110 and AE 3602.",
       "sections": [
-        {"id":"AE 2110-D01","code":"D01","type":"lecture","status":"open","enrolled":44,"capacity":82,"waitlist":{"taken":0,"capacity":10},"instructors":["Zachary Taillefer"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":660,"end":710,"location":"Washburn 229"}]}
+        {"id":"AE 2110-D01","code":"D01","type":"lecture","status":"open","enrolled":43,"capacity":82,"waitlist":{"taken":0,"capacity":10},"instructors":["Zachary Taillefer"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":660,"end":710,"location":"Washburn 229"}]}
       ],
       "options": [
         ["AE 2110-D01"]
@@ -198,7 +198,7 @@
       "description": "This course is an introductory graduate level course. Fundamental topics will be chosen from the following: three-dimensional states of stress; measures of strain; plane stress and plane strain; thermoelasticity; Airy stress function; and energy methods. Applied topics will be chosen from the following: bending and shear stresses on unsymmetric cross-sections; bending of composite beams; bending of curved beams; torsion of thin-walled noncircular cross sections; and failure criteria. Students cannot receive credit for this course if they have taken AE/ME 5380 “Foundations of Elasticity” or AE/ME 5381 “Applied Elasticity”.",
       "sections": [
         {"id":"AE 5431-D01","code":"D01","type":"lecture","status":"open","enrolled":33,"capacity":35,"waitlist":{"taken":0,"capacity":15},"instructors":["Mark Richman"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Higgins Labs 154"}]},
-        {"id":"AE 5431-D02","code":"D02","type":"lecture","status":"open","enrolled":5,"capacity":35,"waitlist":{"taken":0,"capacity":10},"instructors":["Mark Richman"],"delivery":"online-sync","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Online-synchronous"}]}
+        {"id":"AE 5431-D02","code":"D02","type":"lecture","status":"open","enrolled":4,"capacity":35,"waitlist":{"taken":0,"capacity":10},"instructors":["Mark Richman"],"delivery":"online-sync","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Online-synchronous"}]}
       ],
       "options": [
         ["AE 5431-D01"],
@@ -301,7 +301,7 @@
       "level": "Undergraduate",
       "description": "This course will introduce students to concepts and techniques for live action digital filmmaking. Topics will include constructing a visual narrative, principles of cinematography, visual and audio editing, working with actors, and the stylistic elements of various genres of filmmaking.Recommended background: Basic knowledge of the history and theory of film (HU 2251 or equivalent).",
       "sections": [
-        {"id":"AR 2401-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":24,"capacity":24,"waitlist":{"taken":3,"capacity":10},"instructors":["Nathan Wright"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Fuller Labs 222 IMGD Computer Lab"}]}
+        {"id":"AR 2401-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":24,"capacity":24,"waitlist":{"taken":4,"capacity":10},"instructors":["Nathan Wright"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Fuller Labs 222 IMGD Computer Lab"}]}
       ],
       "options": [
         ["AR 2401-D01"]
@@ -1165,7 +1165,7 @@
       "level": "Graduate",
       "description": "This biomechanics course focuses on advanced techniques for the characterization of the structure and function of hard and soft tissues and their relationship to physiological processes. Applications include tissue injury, wound healing, the effect of pathological conditions upon tissue properties, and design of medical devices and prostheses. (Prerequisite: An understanding of basic continuum mechanics.)",
       "sections": [
-        {"id":"BME 552-S01","code":"S01","type":"lecture","status":"open","enrolled":19,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Adriana Hera"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":1080,"end":1250,"location":"Kaven Hall 115"}]}
+        {"id":"BME 552-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":20,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Adriana Hera"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":1080,"end":1250,"location":"Kaven Hall 115"}]}
       ],
       "options": [
         ["BME 552-S01"]
@@ -1586,8 +1586,8 @@
       "level": "Undergraduate",
       "description": "Cat. I The synthesis, isolation, and characterization of inorganic compounds are emphasized. Syntheses of main group compounds, classical transition metal complexes, and organotransition metal compounds are included. In addition to reinforcing and building on standard techniques of synthesis and characterization, several new techniques are introduced: synthesis under inert atmosphere, measurement of magnetic susceptibility by NMR, and cyclic voltammetry. Some exposure to 13C NMR is also provided. The final experiment of the course requires the student to design a synthesis for a compound selected from a list provided, based on strategies learned in the course.Recommended background: Principles of inorganic chemistry, chemical bonding and reactions, thermodynamic stability of inorganic species, solubility and precipitation of inorganic compounds. Advanced chemistry laboratory skills (see CH 2660)",
       "sections": [
-        {"id":"CH 2670-DL01","code":"DL01","type":"lecture","status":"open","enrolled":12,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Drew Brodeur"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Salisbury Labs 104"}]},
-        {"id":"CH 2670-DX01","code":"DX01","type":"lab","status":"open","enrolled":12,"capacity":20,"waitlist":{"taken":0,"capacity":0},"instructors":["Drew Brodeur"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu"],"start":840,"end":1010,"location":"Goddard Hall 307 CBC Lab"}]}
+        {"id":"CH 2670-DL01","code":"DL01","type":"lecture","status":"open","enrolled":13,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Drew Brodeur"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Salisbury Labs 104"}]},
+        {"id":"CH 2670-DX01","code":"DX01","type":"lab","status":"open","enrolled":13,"capacity":20,"waitlist":{"taken":0,"capacity":0},"instructors":["Drew Brodeur"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu"],"start":840,"end":1010,"location":"Goddard Hall 307 CBC Lab"}]}
       ],
       "options": [
         ["CH 2670-DL01","CH 2670-DX01"]
@@ -2018,9 +2018,9 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces students to an object-oriented model of programming.Building from the design methodology covered in CS 1101/CS 1102, thiscourse shows how programs can be decomposed into classes and objects. Byemphasizing design, this course shows how to implement small defect-freeprograms and evaluate design decisions to select an optimal design under specificassumptions. Topics include inheritance, exceptions, interface, design bycontract, basic design patterns, and reuse. Students will be expected to design,implement, and debug object-oriented programs composed of multiple classesand over a variety of data structures.Recommended background: CS 1101 or CS 1102.",
       "sections": [
-        {"id":"CS 2102-DL01","code":"DL01","type":"lecture","status":"open","enrolled":91,"capacity":108,"waitlist":{"taken":0,"capacity":20},"instructors":["Shubbhi Taneja"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Olin Hall 107"}]},
+        {"id":"CS 2102-DL01","code":"DL01","type":"lecture","status":"open","enrolled":92,"capacity":108,"waitlist":{"taken":0,"capacity":20},"instructors":["Shubbhi Taneja"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Olin Hall 107"}]},
         {"id":"CS 2102-DX01","code":"DX01","type":"lab","status":"closed","enrolled":27,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":780,"end":830,"location":"Salisbury Labs 123 Computer Lab"}]},
-        {"id":"CS 2102-DX02","code":"DX02","type":"lab","status":"open","enrolled":24,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Salisbury Labs 123 Computer Lab"}]},
+        {"id":"CS 2102-DX02","code":"DX02","type":"lab","status":"open","enrolled":25,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2102-DX03","code":"DX03","type":"lab","status":"open","enrolled":26,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2102-DX04","code":"DX04","type":"lab","status":"open","enrolled":14,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":960,"end":1010,"location":"Salisbury Labs 123 Computer Lab"}]}
       ],
@@ -2497,7 +2497,7 @@
       "description": "CS 552 / DS552. Generative Artificial Intelligence (3 credits) Generative Artificial Intelligence (Gen-AI) is a class of machine learning models that generate new data (text, images, faces, voice, artwork) that is near indistinguishable from the equivalent real data typically generated by humans. These models are trained based on realistic example data sets from the real world. This course covers the underlying fundamentals of generative models. It also introduces the design and modeling of some of the modern generative models: Variational Autoencoders (VAEs), Generative Adversarial Networks (GANs), Diffusion models, ChatGPT, Large Language Models, to name a few. Several applications will be discussed, ranging from image generation for engineering or science applications to the utilization of generated data for data augmentation in AI systems. Ethical concerns related to the danger of these generative technologies concerning issues from misinformation, bias, to data ownership are reviewed. Recommended Background: Core artificial intelligence classes, such as machine learning and deep learning, or equivalent background is highly recommended.",
       "sections": [
         {"id":"CS 552-S01","code":"S01","type":"lecture","status":"open","enrolled":19,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Walter Gerych"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Fuller Labs 320"}]},
-        {"id":"CS 552-S02","code":"S02","type":"lecture","status":"open","enrolled":20,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Narahara Chari Dingari"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"CS 552-S02","code":"S02","type":"lecture","status":"open","enrolled":21,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Narahara Chari Dingari"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["CS 552-S01"],
@@ -2877,7 +2877,7 @@
       "description": "CS 552 / DS552. Generative Artificial Intelligence (3 credits) Generative Artificial Intelligence (Gen-AI) is a class of machine learning models that generate new data (text, images, faces, voice, artwork) that is near indistinguishable from the equivalent real data typically generated by humans. These models are trained based on realistic example data sets from the real world. This course covers the underlying fundamentals of generative models. It also introduces the design and modeling of some of the modern generative models: Variational Autoencoders (VAEs), Generative Adversarial Networks (GANs), Diffusion models, ChatGPT, Large Language Models, to name a few. Several applications will be discussed, ranging from image generation for engineering or science applications to the utilization of generated data for data augmentation in AI systems. Ethical concerns related to the danger of these generative technologies concerning issues from misinformation, bias, to data ownership are reviewed. Recommended Background: Core artificial intelligence classes, such as machine learning and deep learning, or equivalent background is highly recommended.",
       "sections": [
         {"id":"DS 552-S01","code":"S01","type":"lecture","status":"open","enrolled":19,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Walter Gerych"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Fuller Labs 320"}]},
-        {"id":"DS 552-S02","code":"S02","type":"lecture","status":"open","enrolled":20,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Narahara Chari Dingari"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"DS 552-S02","code":"S02","type":"lecture","status":"open","enrolled":21,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Narahara Chari Dingari"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["DS 552-S01"],
@@ -3295,7 +3295,7 @@
       "description": "This graduate level course introduces the student to the effects of electromagnetic transients in distribution systems. Topics include transient analysis, lightning and switching surges, mechanisms of transient generation, insulation coordination, grounding, surge protection devices, and shielding. Prerequisite: ECE 5500 Power System Analysis.",
       "sections": [
         {"id":"ECE 5511-LS01","code":"LS01","type":"lecture","status":"open","enrolled":6,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Edvina Uzunovic"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]},
-        {"id":"ECE 5511-S01","code":"S01","type":"lecture","status":"open","enrolled":22,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Edvina Uzunovic"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"ECE 5511-S01","code":"S01","type":"lecture","status":"open","enrolled":23,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Edvina Uzunovic"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["ECE 5511-LS01"],
@@ -4651,7 +4651,7 @@
       "level": "Undergraduate",
       "description": "Cat. II (1/6 – 1/3 unit) Arranged by individual faculty with special expertise, this course explores emerging and experimental topics that are not covered by the regular IMGD offerings . Content and format varies to suit the interests and needs of the faculty and students . Specific course descriptions are disseminated by IMGD program in advance of the offering . This course may be repeated for different topic offerings . Recommended background: Varies depending on topic. This course explores the creation and implementation of real-time visual effects in game engines. Students will learn techniques for simulating fire, smoke, liquids, and other dynamic elements, as well as procedural generation methods for environmental and interactive effects. The course will also cover shader development, optimization strategies, and industry best practices for integrating VFX into interactive experiences.",
       "sections": [
-        {"id":"IMGD 4099-D01","code":"D01","type":"lecture","title":"Special Topics In IMGD: Real-Time VFX for Games and Interactive Media","status":"open","enrolled":16,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Farley Chery"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Fuller Labs 222 IMGD Computer Lab"}]}
+        {"id":"IMGD 4099-D01","code":"D01","type":"lecture","title":"Special Topics In IMGD: Real-Time VFX for Games and Interactive Media","status":"open","enrolled":17,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Farley Chery"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Fuller Labs 222 IMGD Computer Lab"}]}
       ],
       "options": [
         ["IMGD 4099-D01"]
@@ -4679,7 +4679,7 @@
       "level": "Graduate",
       "description": "Tangible and embodied interaction sees humans at the center of the designed experience . A number of systems continue to emerge to immerse the body into a system, such as virtual reality, augmented reality, mixed reality, alternative controls in the forms of guitars or cockpits, sewing machines, mobile phones and technologies, and even more . Through a combination of traditional lecture, literature review, and hands-on work, students will learn to critically evaluate different alternatives, build prototype systems, and design comparative evaluations to test the effectiveness of various techniques . Students will be expected to implement several techniques as part of this course.",
       "sections": [
-        {"id":"IMGD 5100-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":24,"waitlist":{"taken":0,"capacity":5},"instructors":["Mali Ghajargar"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":840,"end":1010,"location":"Unity Hall 235 IMGD Lab"}]}
+        {"id":"IMGD 5100-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":24,"waitlist":{"taken":0,"capacity":5},"instructors":["Mali Ghajargar"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":840,"end":1010,"location":"Unity Hall 235 IMGD Lab"}]}
       ],
       "options": [
         ["IMGD 5100-S01"]
@@ -4763,7 +4763,7 @@
       "level": "Undergraduate",
       "description": "In this course students will practice analytical reading, writing, and thinking intensively, through a variety of exercises and assignments . Emphasis is placed on using various methods of organization appropriate to the writer’s purpose and audience . Students will read and discuss a selection of non-fiction texts; these readings will form the basis for writing assignments in summary, critique, synthesis, and persuasion . The course also stresses the ability to understand, use, and document college-level non-fiction readings as evidence for effectively formulating and accurately supporting a thesis . This course is for international students who have already studied grammar extensively and need to refine the ability to produce acceptable academic English . Recommended Background: ISE 1801 or equivalent skills (determined by Writing Placement or consent of the instructor) .",
       "sections": [
-        {"id":"ISE 2800-D01","code":"D01","type":"lecture","status":"open","enrolled":13,"capacity":15,"waitlist":{"taken":0,"capacity":5},"instructors":["Esther Boucher-Yip"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":480,"end":590,"location":"Olin Hall 126"}]}
+        {"id":"ISE 2800-D01","code":"D01","type":"lecture","status":"open","enrolled":12,"capacity":15,"waitlist":{"taken":0,"capacity":5},"instructors":["Esther Boucher-Yip"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":480,"end":590,"location":"Olin Hall 126"}]}
       ],
       "options": [
         ["ISE 2800-D01"]
@@ -5850,7 +5850,7 @@
       "level": "Graduate",
       "description": "This biomechanics course focuses on advanced techniques for the characterization of the structure and function of hard and soft tissues and their relationship to physiological processes. Applications include tissue injury, wound healing, the effect of pathological conditions upon tissue properties, and design of medical devices and prostheses. (Prerequisite: An understanding of basic continuum mechanics.)",
       "sections": [
-        {"id":"ME 552-S01","code":"S01","type":"lecture","status":"open","enrolled":19,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Adriana Hera"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":1080,"end":1250,"location":"Kaven Hall 115"}]}
+        {"id":"ME 552-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":20,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Adriana Hera"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":1080,"end":1250,"location":"Kaven Hall 115"}]}
       ],
       "options": [
         ["ME 552-S01"]
@@ -6342,7 +6342,7 @@
       "description": "This course introduces students to current developments in nanoscale science and technology. The current advance of materials and devices constituting of building blocks of metals, semiconductors, ceramics or polymers that are nanometer size (1- 100 nm) are reviewed. The profound implications for technology and science of this research field are discussed. The differences of the properties of matter on the nanometer scale from those on the macroscopic scale due to the size confinement, predominance of interfacial phenomena and quantum mechanics are studied. The main issues and techniques relevant to science and technologies on the nanometer scale are considered. New developments in this field and future perspectives are presented. Topics covered include: fabrication of nanoscale structures, characterization at nanoscale, molecular electronics, nanoscale mechanics, new architecture, nano-optics and societal impacts. Recommended background: ES 2001 Introduction to Materials or equivalent.",
       "sections": [
         {"id":"MTE 575-D01","code":"D01","type":"lecture","status":"open","enrolled":29,"capacity":40,"waitlist":{"taken":0,"capacity":15},"instructors":["Pratap Rao"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Stratton Hall 201"}]},
-        {"id":"MTE 575-D02","code":"D02","type":"lecture","status":"open","enrolled":6,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Pratap Rao"],"delivery":"online-async","meetings":[]}
+        {"id":"MTE 575-D02","code":"D02","type":"lecture","status":"open","enrolled":7,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Pratap Rao"],"delivery":"online-async","meetings":[]}
       ],
       "options": [
         ["MTE 575-D01"],
@@ -7585,7 +7585,7 @@
       "level": "Graduate",
       "description": "Motion planning is the study of algorithms that reason about the movement of physical or virtual entities. These algorithms can be used to generate sequences of motions for many kinds of robots, robot teams, animated characters, and even molecules. This course will cover the major topics of motion planning including (but not limited to) planning for manipulation with robot arms, mobile robot path planning with kinodynamic constraints, multi-robot path planning, highdimensional sampling-based planning, learning and planning, and task and motion planning. Students will implement motion planning algorithms in open-source frameworks such as OMPL and complete projects that draw on the course material. Recommended Background: Undergraduate Linear Algebra, knowledge of algorithmic principles, kinematics, and significant programming experience.",
       "sections": [
-        {"id":"RBE 550-S02","code":"S02","type":"lecture","status":"open","enrolled":28,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Constantinos Chamzas"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":720,"end":800,"location":"Unity Hall 420"}]}
+        {"id":"RBE 550-S02","code":"S02","type":"lecture","status":"open","enrolled":27,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Constantinos Chamzas"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":720,"end":800,"location":"Unity Hall 420"}]}
       ],
       "options": [
         ["RBE 550-S02"]
@@ -8403,7 +8403,7 @@
       "level": "Undergraduate",
       "description": "Club Sports are activities in various sports and wellness that are organized and recognized by SGA as Class II organizations and open to any undergraduate student. Students who are properly registered in advance for the club activity in their interest area (more information regarding Club Sports can be found at wpi.edu/+techsync) and meet the established criteria for participation by the club as well as by PERA department policy, may be eligible for WPE course credit. Practice and/or competition times vary but are generally in the evenings and weekends. Participating students may incur additional fees for equipment, travel, and/or uniforms",
       "sections": [
-        {"id":"WPE 1230-S01","code":"S01","type":"workshop","status":"open","enrolled":4,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"WPE 1230-S01","code":"S01","type":"workshop","status":"open","enrolled":5,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["WPE 1230-S01"]
