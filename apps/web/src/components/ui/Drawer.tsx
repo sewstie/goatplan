@@ -59,7 +59,7 @@ type DrawerFrameProps = {
   footer?: ReactNode;
 };
 
-/** The inside of a drawer: the "MY DEGREE" title, tabs when there are any, a scrolling body and a footer. */
+/** The inside of a drawer: the title, tabs when there are any, a scrolling body and a footer. */
 export function DrawerFrame({
   title,
   onClose,
@@ -81,14 +81,11 @@ export function DrawerFrame({
       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto px-20 pt-24 tablet:px-25 tablet:pt-30">
         <div className="flex items-start justify-between gap-12">
           <div className="min-w-0">
-            <p className="text-micro leading-13 font-570 tracking-[0.06em] text-ink-muted uppercase">
-              My degree
-            </p>
             <h2
               ref={heading}
               id={DRAWER_TITLE_ID}
               tabIndex={-1}
-              className="pt-3 text-24 leading-30 font-700 tracking-tight outline-none"
+              className="text-24 leading-30 font-700 tracking-tight outline-none"
             >
               {title}
             </h2>
