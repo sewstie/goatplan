@@ -26,9 +26,9 @@ export function formatTermFile({ term, generatedAt, courses }) {
   return `${out.join("\n")}\n`;
 }
 
-export function formatIndexFile({ terms }) {
+export function formatIndexFile({ terms, years }) {
   const out = ["{", `  "terms": [`];
   terms.forEach((t, i) => out.push(line("    ", t, i === terms.length - 1)));
-  out.push("  ]", "}");
+  out.push("  ],", `  "years": ${JSON.stringify(years)}`, "}");
   return `${out.join("\n")}\n`;
 }

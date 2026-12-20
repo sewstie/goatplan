@@ -16,17 +16,23 @@ export function todayInNewYork(now = new Date()) {
 const academicYear = (term) => (term.season === "Fall" ? term.year : term.year - 1);
 const letter = (term) => term.id.split("-")[1];
 
+// This year's ended terms stay, read-only, so the year plan still has all four.
 export function selectTerms(terms, today) {
   const hasEnded = (term) => term.end < today;
   const open = terms.filter(({ term }) => !hasEnded(term));
-  const dropped = terms
-    .filter(({ term }) => hasEnded(term))
-    .map(({ term }) => ({ id: term.id, reason: `ended ${term.end}` }));
-  if (open.length === 0) return { kept: [], dropped };
+  const endedBy = (keep) =>
+    terms
+      .filter((t) => hasEnded(t.term) && keep(t))
+      .map(({ term }) => ({ id: term.id, reason: `ended ${term.end}` }));
+  if (open.length === 0) return { kept: [], ended: [], dropped: endedBy(() => true), year: null };
 
   // "This year" is the academic year of the earliest term still open.
   const thisYear = Math.min(...open.map(({ term }) => academicYear(term)));
   const isThisYear = ({ term }) => academicYear(term) === thisYear;
+  const ended = terms
+    .filter((t) => hasEnded(t.term) && isThisYear(t))
+    .map((t) => ({ ...t, status: "ended" }));
+  const dropped = endedBy((t) => !isThisYear(t));
   const cTerm = terms.find((t) => isThisYear(t) && letter(t.term) === "C")?.term;
   // If WPI already removed C Term from its file, it's over once only D Term or later is left.
   const cTermEnded = cTerm
@@ -45,5 +51,5 @@ export function selectTerms(terms, today) {
       dropped.push({ id: term.id, reason: "more than a year ahead" });
     }
   }
-  return { kept, dropped };
+  return { kept, ended, dropped, year: thisYear };
 }

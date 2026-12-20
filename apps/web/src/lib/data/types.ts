@@ -99,4 +99,6 @@ export interface TermSummary extends Term {
 
 export interface TermIndex {
   terms: TermSummary[];
+  /** Every term file by academic year, ended ones included: `{ "2026": ["A", "B", "C", "D"] }`. */
+  years?: Record<string, string[]>;
 }
