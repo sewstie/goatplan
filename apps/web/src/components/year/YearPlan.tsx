@@ -1,12 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useShallow } from "zustand/react/shallow";
-import { ArrowClockwise } from "@phosphor-icons/react/ssr";
+import {
+  ArrowClockwise,
+  CalendarBlank,
+  ListBullets,
+} from "@phosphor-icons/react/ssr";
 import { useYearFiles } from "@/components/courses/useYearFiles";
 import { Button } from "@/components/ui/Button";
 import type { ListboxOption } from "@/components/ui/Listbox";
+import { SegmentedSwitch } from "@/components/ui/SegmentedSwitch";
 import {
   storedDraft,
   usePlanner,
@@ -17,9 +22,15 @@ import { browserStorage, emptyDraft, sanitizeDraft } from "@/lib/store/draft";
 import { addToTerm, moveCourse } from "@/lib/year/moveCourse";
 import { useYearSuggestions } from "./useYearSuggestions";
 import { yearCourseId } from "./YearCourseRow";
+import { sharedBounds, type WeekBounds } from "./weekBounds";
 import { YearTermCard } from "./YearTermCard";
 
 const SEARCH_ID = "tutorial-search";
+
+const VIEWS = [
+  { value: "list", label: "List", icon: <ListBullets aria-hidden /> },
+  { value: "weeks", label: "Weeks", icon: <CalendarBlank aria-hidden /> },
+] as const;
 
 export function YearPlan() {
   const store = usePlannerStore();
@@ -44,6 +55,19 @@ export function YearPlan() {
   const storage = browserStorage();
   // Bumped after a change, so the other terms' drafts are read again.
   const [, setChanges] = useState(0);
+  const [view, setView] = useState<"list" | "weeks">("list");
+  const [weekBoundsById, setWeekBoundsById] = useState<
+    Record<string, WeekBounds | null>
+  >({});
+  const reportWeek = useCallback(
+    (id: string, bounds: WeekBounds | null) =>
+      setWeekBoundsById((all) =>
+        JSON.stringify(all[id] ?? null) === JSON.stringify(bounds)
+          ? all
+          : { ...all, [id]: bounds },
+      ),
+    [],
+  );
   const searchAfterLoad = useRef<string | null>(null);
   const focusAfterChange = useRef<string | null>(null);
 
@@ -66,6 +90,9 @@ export function YearPlan() {
     }),
   );
   const suggestions = useYearSuggestions(year, files, drafts, canMove);
+  const sharedWeek = sharedBounds(
+    year.flatMap((term) => weekBoundsById[term.id] ?? []),
+  );
 
   useEffect(() => {
     if (searchAfterLoad.current !== termId || termStatus !== "ready") return;
@@ -143,24 +170,37 @@ export function YearPlan() {
 
   return (
     <div className="min-h-0 flex-1 overflow-y-auto">
-      {suggestions.needsMajor && (
-        <p className="px-12 pt-12 text-10 leading-16 text-ink-muted">
-          Pick your major in{" "}
-          <Link
-            href="/degree"
-            className="rounded-badge font-600 text-accent underline"
-          >
-            My degree
-          </Link>{" "}
-          to see suggested courses.
-        </p>
-      )}
+      <div className="flex flex-wrap items-center gap-8 px-12 pt-12">
+        {suggestions.needsMajor && (
+          <p className="text-10 leading-16 text-ink-muted">
+            Pick your major in{" "}
+            <Link
+              href="/degree"
+              className="rounded-badge font-600 text-accent underline"
+            >
+              My degree
+            </Link>{" "}
+            to see suggested courses.
+          </p>
+        )}
+        <div className="ml-auto">
+          <SegmentedSwitch<"list" | "weeks">
+            label="Show terms as"
+            options={VIEWS}
+            value={view}
+            onChange={setView}
+          />
+        </div>
+      </div>
       <div className="grid gap-8 p-12 tablet:grid-cols-2 desk:grid-cols-4">
         {year.map((term) => (
           <YearTermCard
             key={term.id}
             term={term}
             file={files[term.id]}
+            weeks={view === "weeks"}
+            sharedWeek={sharedWeek}
+            onWeekBounds={reportWeek}
             draft={drafts[term.id]}
             open={term.id === termId}
             suggested={suggestions.suggested(term)}
