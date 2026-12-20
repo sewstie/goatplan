@@ -54,8 +54,9 @@ export function TermPills({
     >
       {pills.map((pill) => {
         const pickable = usable(pill);
+        const offered = pill.state === "open" || pill.state === "full";
         const status = [
-          STATE_TEXT[pill.state],
+          pill.ended && offered ? "offered" : STATE_TEXT[pill.state],
           pill.ended && "ended",
           pill.current && "shown now",
         ]
