@@ -1,10 +1,6 @@
 .degree-page {
   --size-drawer: 520px;
 }
-.degree-page > header {
-  padding-inline: 30px;
-  height: 59px;
-}
 .degree-page > main {
   max-width: 1600px;
   padding: 28px 42px 30px;
@@ -179,10 +175,6 @@
   }
   .degree-footer > div {
     padding: 14px 16px;
-  }
-  .degree-page > header {
-    padding-inline: 16px;
-    height: 51px;
   }
   .degree-page .degree-title {
     margin-bottom: 0;
