@@ -15,6 +15,9 @@ GoatPlan is not affiliated with or endorsed by Worcester Polytechnic Institute.
 - Search published courses, compare sections and professors, lock sections, and
   find schedules around start-time preferences and blocked times.
 - Explain clashes and offer tested changes, including other lecture professors.
+- Plan the whole year: see A to D Term side by side, choose the term for each
+  course, check that every term still has a schedule that fits, and add
+  suggested courses for your degree.
 - Save plans, open a registration sheet, share a schedule by link, and download
   a calendar file.
 - Track Class of 2030 requirements for CS, RBE, ME, ECE and Data Science, with

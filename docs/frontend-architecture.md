@@ -13,6 +13,7 @@ and [the engine API](engine-api.md).
 | Route                    | Responsibility                                                  |
 | ------------------------ | --------------------------------------------------------------- |
 | `/`                      | Editable term planner, saved snapshots and shared-link previews |
+| `/year`                  | Year plan: the year's four terms and the term for each course   |
 | `/plans`                 | Saved plans and Sections to register                            |
 | `/degree`                | Major selection, degree tracking, Plan ahead and Course map     |
 | `/data/catalog.json`     | Persistent degree catalog from `data/catalog.json`              |
@@ -41,6 +42,7 @@ Paths below are relative to `apps/web/src/`.
 | `components/sections/`                      | Section choices, professor controls, locks and diagnosis actions        |
 | `components/preferences/`                   | Availability controls and sort presets                                  |
 | `components/plans/`                         | Plan saving, opening, saved views and registration sheets               |
+| `components/year/`, `lib/year/`             | Year plan cards, moving courses between terms and per-term checks       |
 | `components/share/`, `components/calendar/` | Shared links and calendar export                                        |
 | `components/degree/`                        | Degree UI, history entry, plan grid and planner transfer                |
 | `components/courseMap/`                     | Background maps, course selection and map details                       |
@@ -110,6 +112,31 @@ The app requests at most 200 returned schedules. The engine has its own caps.
 An empty draft clears the answer without solving. Superseded answers are ignored.
 EngineClient queues worker operations and rejects requests replaced by newer
 loads or solves. Audits have their own request path.
+
+## Year plan
+
+`/year` has no state of its own. It shows the per-term drafts the planner already
+keeps: the open term's comes from the store and the others from storage. Moving a
+course changes the open term through store actions and any other term's draft
+directly in storage. Locks, professor and picked sections are dropped, since they
+name the old term's sections. Moves wait until the open term is ready. The new
+term is written first and read back, so a course is never lost when storage is
+full or blocked.
+
+The open term's card uses the planner's own answer. The other terms are counted
+by `lib/year/checkTerm` on a second EngineClient, so the planner's loaded term
+never changes. It solves one term at a time with the daily seat file, asks for a
+single schedule since only the counts are shown, and keeps answers for requests
+it has seen. The sidebar is the planner's: Add courses opens that term in it and
+focuses search. The tab is hidden below the tablet width until there is a phone
+layout, and reads "Year" up to 820px so the planner's top bar keeps its room.
+
+Suggestions use a second gap source (`components/year/useYearSuggestions`), so
+the sidebar's source stays on the open term. It audits every course the year's
+terms offer and counts the year's plans as planned through `alsoPlanned`.
+`lib/year/suggest` filters and ranks them per term with the degree page's
+ranking, background and seminar rules. `YearSuggestions` shows the first three
+that still leave a schedule (`firstFits`, on the year plan's engine).
 
 ## Data and seats
 

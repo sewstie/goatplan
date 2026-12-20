@@ -26,6 +26,32 @@ Course details show meetings, section-specific information, seats, professor
 links and description text. Rate My Professors is above Check OSCAR. Neither
 link supplies a numeric score in the UI.
 
+## Year plan
+
+Year plan shows A, B, C and D Term of the open term's academic year side by side.
+Each published term lists its courses and says how many schedules fit, or which
+courses overlap. A term that has ended or that WPI hasn't posted yet says so.
+
+Each course has a term field that lists only the terms offering it. Picking
+another term moves the course there. Its locks, professor and picked sections
+are dropped, since they belong to the old term's sections, and there is no Undo.
+Add courses opens that term in the sidebar search, and See schedule opens its
+week in the planner. The year plan uses the same draft as the planner for each
+term, so changes show up in both places.
+
+Other terms are checked with the daily seat file. The term open in the planner
+uses live seats, so its count can differ slightly from what it showed before
+opening.
+
+With a major picked in My degree, each upcoming term under a full load of 9
+credits suggests up to three courses, ranked like the degree page's suggestions.
+Each one is offered that term and fills a line or check that your history and
+the year's courses leave open. It still leaves a schedule that fits, and its
+background has to be done before that term, as on My degree. Only CS courses
+have their background tracked, so other courses skip that check. Add puts the
+course in that term. Without a major, the page links to My degree instead. The
+sidebar's search badges still count only My degree's history.
+
 ## When no schedule fits
 
 The calendar can preview the courses involved while the diagnosis explains which
