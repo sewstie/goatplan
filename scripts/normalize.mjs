@@ -221,6 +221,13 @@ async function main() {
   const saved = new Set(await readdir(outDir).catch(() => []));
   const kept = missing.filter((id) => saved.has(`${id}.json`));
   const gaps = missing.filter((id) => !saved.has(`${id}.json`) && TERM_DATES[id]?.end < today);
+  // A missing term before one WPI still lists has ended; without dates it can't be filled.
+  const undated = missing.filter(
+    (id) => !saved.has(`${id}.json`) && !TERM_DATES[id] && thisYear.some(({ term }) => term.id > id),
+  );
+  for (const id of undated) {
+    console.log(`::warning::${id} missing: add its dates to TERM_DATES in scripts/lib/schedb.mjs`);
+  }
   const filled = await fillFromSchedb(gaps, join(dirname(inFile), SCHEDB), thisYear);
   const terms = [...fromWpi, ...filled];
   printSummary({ terms, kept, dropped, report, unparsed, today });
