@@ -48,13 +48,13 @@ function renderPanel() {
 const searchBox = () =>
   screen.getByRole("searchbox", { name: "Search courses" });
 
-describe("searching the whole year", () => {
+describe("searching the rest of the year", () => {
   it("keeps courses from other terms, greyed out with where they run and no Add", async () => {
     const user = renderPanel();
     await user.type(searchBox(), "CS 2102");
     expect(screen.queryByRole("heading", { name: "CS 2102" })).toBeNull();
 
-    await user.click(screen.getByRole("button", { name: "Whole year" }));
+    await user.click(screen.getByRole("button", { name: "Rest of year" }));
     const card = (
       await screen.findByRole("heading", { name: "CS 2102" })
     ).closest("li")!;

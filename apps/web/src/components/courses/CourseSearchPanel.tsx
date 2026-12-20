@@ -41,7 +41,7 @@ const MAX_RESULTS = 50;
 
 const SCOPES = [
   { value: "term", label: "This term" },
-  { value: "year", label: "Whole year" },
+  { value: "year", label: "Rest of year" },
 ] as const;
 
 /** The search box, search results and "Your courses" (div.app-3.md, div.app-4.md, div.app-5.md). */
