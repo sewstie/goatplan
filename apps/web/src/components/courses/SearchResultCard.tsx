@@ -13,6 +13,7 @@ type SearchResultCardProps = {
   fit: CourseFit | null;
   added: boolean;
   countsToward?: readonly string[];
+  addLabel?: string;
   onAdd(code: string): void;
 };
 
@@ -22,6 +23,7 @@ export function SearchResultCard({
   fit,
   added,
   countsToward,
+  addLabel = `Add ${course.code}`,
   onAdd,
 }: SearchResultCardProps) {
   return (
@@ -32,7 +34,7 @@ export function SearchResultCard({
           variant="soft"
           size="xs"
           icon={added ? <Check aria-hidden /> : <Plus aria-hidden />}
-          aria-label={added ? `${course.code} added` : `Add ${course.code}`}
+          aria-label={added ? `${course.code} added` : addLabel}
           aria-disabled={added || undefined}
           onClick={() => !added && onAdd(course.code)}
           data-result-action

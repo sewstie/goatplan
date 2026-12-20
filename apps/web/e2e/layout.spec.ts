@@ -722,6 +722,7 @@ test.describe("the top bar", () => {
       expect(names).toEqual([
         "GoatPlan",
         "Planner",
+        "Year plan",
         "My degree",
         "Previous schedule",
         "Next schedule",
