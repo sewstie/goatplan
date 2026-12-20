@@ -7,8 +7,10 @@
       "title": "Elementary Arabic I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AB 1532",
@@ -133,6 +135,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -143,6 +146,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -163,6 +167,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "C",
         "D"
       ]
@@ -172,8 +177,10 @@
       "title": "Fundamentals of Compressible Fluid Dynamics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AE 3120",
@@ -190,8 +197,10 @@
       "title": "Fundamentals of Navigation and Communication",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AE 3420",
@@ -218,16 +227,20 @@
       "title": "Fundamentals of Air-Breathing Propulsion",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AE 4220",
       "title": "Fundamentals of Rocket Propulsion",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AE 4310",
@@ -286,6 +299,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -344,6 +358,16 @@
       ]
     },
     {
+      "code": "AE 5233",
+      "title": "Combustion",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "AE 5335",
       "title": "Autonomous Aerial Vehicles",
       "credits": 2,
@@ -381,6 +405,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -391,6 +416,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -401,6 +427,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -411,6 +438,7 @@
       "level": "Graduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -425,12 +453,23 @@
       ]
     },
     {
+      "code": "AE 6532",
+      "title": "Computational Solid Mechanics",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "AR 1100",
       "title": "Essentials Of Art",
       "credits": 3,
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -443,6 +482,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -455,6 +495,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -495,6 +536,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -546,6 +588,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -556,6 +599,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -604,6 +648,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -703,6 +748,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -711,8 +757,10 @@
       "title": "Architectural Design I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AREN 2004",
@@ -787,8 +835,10 @@
       "title": "Architectural Design IV - Building Energy Simulation",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AREN 3022",
@@ -825,6 +875,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -845,8 +896,10 @@
       "title": "Heritage and Values I (General Military Course)",
       "credits": 1,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AS 1002",
@@ -883,8 +936,10 @@
       "title": "Team and Leadership Fundamentals I (General Military Course)",
       "credits": 1,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AS 2002",
@@ -921,8 +976,10 @@
       "title": "Leading People and Effective Communication I (Professional Officer Course)",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AS 3002",
@@ -959,8 +1016,10 @@
       "title": "National Security/Commissioning Preparation I (Professional Officer Course)",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "AS 4002",
@@ -1011,6 +1070,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -1031,6 +1091,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -1042,6 +1103,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -1110,8 +1172,10 @@
       "title": "Foundations of Physiology",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BB 2550",
@@ -1157,11 +1221,13 @@
     },
     {
       "code": "BB 2815",
-      "title": "Microbial and Molecular Investigations Laboratory",
+      "title": "Microbial and Molecular Investigations Laboratory (",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BB 2920",
@@ -1170,16 +1236,19 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
     {
       "code": "BB 3003",
-      "title": "Medical Microbiology: Plagues of the Modern World, a Case Study Approach",
+      "title": "Medical Microbiology: Plagues Of The Modern World",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BB 3010",
@@ -1213,11 +1282,13 @@
     },
     {
       "code": "BB 3101",
-      "title": "Human Anatomy & Physiology: Movement and Communication",
+      "title": "Human Anatomy and Physiology: Movement And Communication",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BB 3102",
@@ -1270,6 +1341,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1290,8 +1362,10 @@
       "title": "Microscopy Laboratory",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BB 3825",
@@ -1308,8 +1382,10 @@
       "title": "Molecular Biology and Genetic Engineering Laboratory",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BB 3830",
@@ -1424,6 +1500,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1436,6 +1513,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1448,6 +1526,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1499,6 +1578,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1520,6 +1600,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1562,6 +1643,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1574,6 +1656,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1584,6 +1667,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1596,6 +1680,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1631,11 +1716,13 @@
     },
     {
       "code": "BCB 4004",
-      "title": "Statistical Methods in Genetics and Bioinformatics",
+      "title": "Statistical Methods In Genetics And Bioinformatics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BCB 402X",
@@ -1654,6 +1741,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1666,6 +1754,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1676,6 +1765,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -1688,6 +1778,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1748,6 +1839,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -1758,16 +1850,19 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
     {
       "code": "BME 2610",
-      "title": "Introduction to Bioprocess Engineering",
+      "title": "Introduction To Bioprocess Engineering",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BME 3012",
@@ -1817,6 +1912,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -1837,6 +1933,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -1847,6 +1944,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -1855,8 +1953,10 @@
       "title": "Skeletal Biomechanics Laboratory: Techniques",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BME 3607",
@@ -1886,6 +1986,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -1925,8 +2026,10 @@
       "title": "Biomedical Instrumentation Design",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BME 4201",
@@ -2039,16 +2142,20 @@
       "title": "Cellular Engineering Laboratory: Applications",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BME 4814",
       "title": "Biomaterials",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "BME 4828",
@@ -2077,6 +2184,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2087,6 +2195,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2108,6 +2217,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2183,6 +2293,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2203,6 +2314,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -2215,6 +2327,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2225,6 +2338,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2235,6 +2349,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -2267,6 +2382,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -2277,6 +2393,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -2308,6 +2425,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2340,6 +2458,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2350,6 +2469,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2371,6 +2491,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2381,6 +2502,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -2391,8 +2513,10 @@
       "title": "Analytical Mechanics I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 2001",
@@ -2419,8 +2543,10 @@
       "title": "Land Surveying",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 2030",
@@ -2467,8 +2593,10 @@
       "title": "Project Management",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 3022",
@@ -2561,6 +2689,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -2606,11 +2735,13 @@
     },
     {
       "code": "CE 3070",
-      "title": "Urban and Environmental Planning",
+      "title": "Urban And Environmental Planning",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 3074",
@@ -2619,6 +2750,16 @@
       "level": "Undergraduate",
       "lastOffered": null,
       "termLetters": []
+    },
+    {
+      "code": "CE 333X",
+      "title": "Exploratory Data Analysis in the Built and Natural Environment",
+      "credits": 3,
+      "level": "Undergraduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 4007",
@@ -2653,8 +2794,10 @@
       "title": "Hydrology",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 4063",
@@ -2699,8 +2842,10 @@
       "title": "Environmental Engineering Laboratory II",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CE 501",
@@ -2720,7 +2865,18 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
+      ]
+    },
+    {
+      "code": "CE 514",
+      "title": "Continuum Mechanics",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -2751,6 +2907,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2772,7 +2929,18 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
+      ]
+    },
+    {
+      "code": "CE 575",
+      "title": "Climate and the Earth System",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -2782,6 +2950,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2792,6 +2961,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -2813,6 +2983,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -2825,16 +2996,19 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
     {
       "code": "CH 1001",
       "title": "Exploring Majors and Careers in Chemistry and Biochemistry",
-      "credits": 3,
+      "credits": 0.75,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CH 1010",
@@ -2843,6 +3017,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -2914,6 +3089,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -2923,8 +3099,10 @@
       "title": "Experimental Chemistry I: Instrumental Analysis",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CH 2650",
@@ -2966,19 +3144,23 @@
     },
     {
       "code": "CH 3410",
-      "title": "Structure, Bonding, and Reactivity in Inorganic Chemistry",
+      "title": "Structure, Bonding, And Reactivity In Inorganic Chemistry",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CH 3510",
       "title": "Chemical Thermodynamics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CH 3520",
@@ -3012,11 +3194,13 @@
     },
     {
       "code": "CH 4110",
-      "title": "Protein Structure and Function",
+      "title": "Protein Structure And Function",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CH 4120",
@@ -3093,8 +3277,10 @@
       "title": "AI in Molecular Life Sciences",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CH 4330",
@@ -3194,12 +3380,23 @@
       ]
     },
     {
+      "code": "CH 554",
+      "title": "Molecular Modeling",
+      "credits": 3,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "CH 555",
       "title": "Advanced Topics",
       "credits": 2,
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3212,6 +3409,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -3233,6 +3431,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3253,8 +3452,10 @@
       "title": "Chemical Engineering Fundamentals",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CHE 2012",
@@ -3347,11 +3548,13 @@
     },
     {
       "code": "CHE 4401",
-      "title": "Unit Operations of Chemical Engineering I",
+      "title": "Unit Operations Of Chemical Engineering I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CHE 4402",
@@ -3368,8 +3571,10 @@
       "title": "Chemical Engineering Design",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CHE 4404",
@@ -3406,6 +3611,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3418,6 +3624,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3430,6 +3637,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3453,7 +3661,18 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
+      ]
+    },
+    {
+      "code": "CHE 515",
+      "title": "Research Analysis And Design",
+      "credits": 3,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -3467,12 +3686,23 @@
       ]
     },
     {
+      "code": "CHE 554",
+      "title": "Molecular Modeling",
+      "credits": 3,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "CHE 561",
       "title": "Thermodynamics",
       "credits": 3,
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -3504,6 +3734,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -3513,8 +3744,10 @@
       "title": "Elementary Chinese I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CN 1542",
@@ -3551,8 +3784,10 @@
       "title": "Intermediate Chinese II",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CN 2543",
@@ -3589,8 +3824,10 @@
       "title": "Advanced Chinese II",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CN 3543",
@@ -3619,12 +3856,23 @@
       "termLetters": []
     },
     {
+      "code": "CP 1001",
+      "title": "A Term Co-Op:",
+      "credits": 0,
+      "level": "Undergraduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "CS 1004",
       "title": "Introduction To Programming For Non-Majors",
       "credits": 3,
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -3636,6 +3884,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -3646,16 +3895,19 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
     {
       "code": "CS 1102",
-      "title": "Accelerated Introduction to Program Design",
+      "title": "Accelerated Introduction To Program Design",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "CS 2011",
@@ -3675,6 +3927,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3718,6 +3971,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -3739,6 +3993,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -3749,6 +4004,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -3770,6 +4026,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3782,6 +4039,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -3803,6 +4061,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3913,6 +4172,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -3931,6 +4191,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3943,6 +4204,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -3955,6 +4217,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -4032,6 +4295,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -4053,6 +4317,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -4168,6 +4433,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4202,6 +4468,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4214,6 +4481,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4226,6 +4494,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4236,6 +4505,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4246,6 +4516,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4256,6 +4527,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4279,6 +4551,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4289,6 +4562,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4312,6 +4586,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4324,6 +4599,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4336,6 +4612,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4370,6 +4647,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4382,6 +4660,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4392,6 +4671,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4415,6 +4695,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4425,6 +4706,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4437,6 +4719,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4449,6 +4732,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4461,6 +4745,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4482,6 +4767,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4514,6 +4800,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4526,6 +4813,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4538,6 +4826,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4548,6 +4837,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4558,6 +4848,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4581,6 +4872,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4593,6 +4885,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4605,6 +4898,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4638,6 +4932,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4659,6 +4954,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4680,6 +4976,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4690,6 +4987,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4733,6 +5031,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -4784,6 +5083,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4805,6 +5105,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4817,6 +5118,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4829,6 +5131,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4852,6 +5155,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4864,6 +5168,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4874,6 +5179,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4884,6 +5190,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4896,6 +5203,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4908,6 +5216,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4920,6 +5229,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4952,6 +5262,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4964,6 +5275,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -4974,6 +5286,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -4994,6 +5307,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -5006,6 +5320,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -5027,6 +5342,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -5058,6 +5374,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -5089,6 +5406,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -5115,11 +5433,13 @@
     },
     {
       "code": "ECE 3113",
-      "title": "Introduction to RF Circuit Design",
+      "title": "Introduction To RF Circuit Design",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ECE 3204",
@@ -5134,11 +5454,13 @@
     },
     {
       "code": "ECE 3308",
-      "title": "Introduction to Wireless Networks",
+      "title": "Introduction To Wireless Networks",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ECE 3311",
@@ -5173,8 +5495,10 @@
       "title": "Electric Power and Renewable Energy Systems",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ECE 3501",
@@ -5193,6 +5517,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -5222,8 +5547,10 @@
       "title": "Biomedical Instrumentation Design",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ECE 4305",
@@ -5298,8 +5625,10 @@
       "title": "CMOS Fundamentals",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ECE 4902",
@@ -5326,6 +5655,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -5349,6 +5679,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5359,6 +5690,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5369,6 +5701,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5390,6 +5723,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5400,6 +5734,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5410,6 +5745,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5442,6 +5778,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5463,6 +5800,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5484,6 +5822,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -5528,6 +5867,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5549,6 +5889,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5569,6 +5910,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5611,6 +5953,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5621,6 +5964,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5631,6 +5975,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5652,6 +5997,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -5675,6 +6021,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -5687,6 +6034,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -5699,6 +6047,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -5709,6 +6058,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "C",
         "D"
       ]
@@ -5720,6 +6070,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -5731,6 +6082,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -5757,8 +6109,10 @@
       "title": "Public Economics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ECON 2130",
@@ -5876,11 +6230,13 @@
     },
     {
       "code": "EDU 3200",
-      "title": "Sheltered English Immersion Endorsement Course for Teachers",
+      "title": "Sheltered English Immersion Endorsement Course For Teachers",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "EDU 3300",
@@ -5919,6 +6275,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6015,17 +6372,20 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
     },
     {
       "code": "EN 1222",
-      "title": "Shakespeare in the Age of Elizabeth",
+      "title": "Shakespeare In The Age Of Elizabeth",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "EN 1251",
@@ -6034,6 +6394,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -6063,6 +6424,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6073,6 +6435,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6155,6 +6518,16 @@
       "termLetters": []
     },
     {
+      "code": "EN 226X",
+      "title": "Machine and Me: Tales of Heartaches and Hard Drives",
+      "credits": 3,
+      "level": "Undergraduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "EN 2271",
       "title": "American Literary Histories",
       "credits": 3,
@@ -6208,8 +6581,10 @@
       "title": "Supernatural Literatures",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "EN 3234",
@@ -6260,6 +6635,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -6315,8 +6691,10 @@
       "title": "Global Environmental Politics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ENV 2500",
@@ -6410,11 +6788,13 @@
     },
     {
       "code": "ES 1020",
-      "title": "Introduction to Engineering",
+      "title": "Introduction To Engineering",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ES 1310",
@@ -6423,6 +6803,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6445,6 +6826,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6457,6 +6839,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6469,6 +6852,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6481,6 +6865,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6503,6 +6888,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6526,6 +6912,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6538,6 +6925,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6550,6 +6938,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -6591,6 +6980,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6649,6 +7039,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6670,6 +7061,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -6681,6 +7073,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -6695,12 +7088,24 @@
       ]
     },
     {
+      "code": "FIN 330X",
+      "title": "Corporate Finance",
+      "credits": 3,
+      "level": "Undergraduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "FIN 3310",
       "title": "Financial Markets and Digital Currencies",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "FIN 331X",
@@ -6729,6 +7134,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6743,6 +7149,16 @@
       "termLetters": [
         "C",
         "D"
+      ]
+    },
+    {
+      "code": "FIN 530",
+      "title": "Cryptocurrencies and Financial Markets",
+      "credits": 3,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -6763,6 +7179,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6794,8 +7211,10 @@
       "title": "Fire Laboratory",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "FP 4001",
@@ -6814,6 +7233,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6824,6 +7244,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6845,6 +7266,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6866,6 +7288,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6887,6 +7310,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6908,6 +7332,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -6931,6 +7356,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6941,6 +7367,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -6949,8 +7376,10 @@
       "title": "The Great Problems Seminars",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "FY 1101",
@@ -6969,6 +7398,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -6979,6 +7409,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -6987,8 +7418,10 @@
       "title": "Elementary German I: Identities and Communities",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "GN 1512",
@@ -7035,8 +7468,10 @@
       "title": "Advanced German I: Exploration and Innovation in the German-Speaking World",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "GN 3512",
@@ -7087,8 +7522,10 @@
       "title": "U.S. Government",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "GOV 1303",
@@ -7110,19 +7547,23 @@
     },
     {
       "code": "GOV 1320",
-      "title": "Topics in International Politics",
+      "title": "Topics In International Politics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "GOV 1400",
       "title": "International Relations",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "GOV 2100",
@@ -7199,8 +7640,10 @@
       "title": "Global Environmental Politics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "GOV 2320",
@@ -7245,6 +7688,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -7330,8 +7774,10 @@
       "title": "American Colonial History",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "HI 2313",
@@ -7376,11 +7822,13 @@
     },
     {
       "code": "HI 2318",
-      "title": "Topics in Law, Justice and American Society",
+      "title": "Topics In Law, Justice And American Society",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "HI 2320",
@@ -7389,6 +7837,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -7496,8 +7945,10 @@
       "title": "Topics in American Political History",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "HI 2517",
@@ -7516,6 +7967,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -7570,8 +8022,10 @@
       "title": "The American Revolution",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "HI 3317",
@@ -7642,8 +8096,10 @@
       "title": "Pacific Worlds",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "HI 3510",
@@ -7690,6 +8146,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -7788,6 +8245,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -7800,6 +8258,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -7820,6 +8279,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -7838,6 +8298,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -7882,8 +8343,10 @@
       "title": "Comparative Business Environments: Political Economies in Latin America",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ID 3527",
@@ -7939,6 +8402,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8002,6 +8466,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8012,6 +8477,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8033,6 +8499,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8083,6 +8550,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -8103,6 +8571,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -8123,6 +8592,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -8143,6 +8613,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8179,8 +8650,10 @@
       "title": "Digital Game Design I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "IMGD 2901",
@@ -8207,8 +8680,10 @@
       "title": "Technical Game Development I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "IMGD 3030",
@@ -8301,8 +8776,10 @@
       "title": "Artistic Game Development I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "IMGD 3700",
@@ -8439,6 +8916,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8449,6 +8927,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8480,6 +8959,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8495,12 +8975,23 @@
       ]
     },
     {
+      "code": "IMGD 6000",
+      "title": "IMGD Graduate Colloquium",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "INTL 1100",
       "title": "Introduction To International And Global Studies",
       "credits": 3,
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -8550,8 +9041,10 @@
       "title": "Modern Latin America",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "INTL 2320",
@@ -8568,8 +9061,10 @@
       "title": "Modern Africa",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "INTL 2420",
@@ -8598,6 +9093,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8633,11 +9129,13 @@
     },
     {
       "code": "ISE 1803",
-      "title": "Oral Communication for Non-Native Speakers of English",
+      "title": "Oral Communication for English Language Learners",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ISE 2800",
@@ -8698,6 +9196,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8708,6 +9207,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -8719,6 +9219,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8731,6 +9232,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8743,6 +9245,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8753,8 +9256,10 @@
       "title": "Theoretical Calculus III",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MA 1034",
@@ -8784,6 +9289,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -8804,6 +9310,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8816,6 +9323,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8849,6 +9357,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8866,11 +9375,13 @@
     },
     {
       "code": "MA 2211",
-      "title": "Theory of Interest I",
+      "title": "Theory Of Interest I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MA 2212",
@@ -8939,6 +9450,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8962,6 +9474,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -8974,6 +9487,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -9010,8 +9524,10 @@
       "title": "Linear Programming",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MA 3233",
@@ -9114,6 +9630,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -9161,6 +9678,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9204,11 +9722,13 @@
     },
     {
       "code": "MA 4411",
-      "title": "Numerical Analysis of Differential Equations",
+      "title": "Numerical Analysis Of Differential Equations",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MA 4451",
@@ -9232,11 +9752,13 @@
     },
     {
       "code": "MA 4603",
-      "title": "Statistical Methods in Genetics and Bioinformatics",
+      "title": "Statistical Methods In Genetics And Bioinformatics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MA 4631",
@@ -9245,6 +9767,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9314,6 +9837,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9326,6 +9850,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9336,6 +9861,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9368,6 +9894,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9378,6 +9905,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9401,6 +9929,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9411,6 +9940,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9432,6 +9962,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9464,6 +9995,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9476,6 +10008,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9486,6 +10019,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9507,6 +10041,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9517,6 +10052,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9550,6 +10086,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9562,6 +10099,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -9604,6 +10142,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -9681,6 +10220,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9704,6 +10244,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -9747,6 +10288,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -9785,8 +10327,10 @@
       "title": "Mechanical Vibrations",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ME 4512",
@@ -9810,19 +10354,23 @@
     },
     {
       "code": "ME 4813",
-      "title": "Ceramics and Glasses for Engineering Applications",
+      "title": "Ceramics And Glasses For Engineering Applications",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ME 4814",
       "title": "Biomaterials",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ME 4821",
@@ -9881,6 +10429,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9919,6 +10468,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -9990,6 +10540,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10002,6 +10553,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10034,6 +10586,7 @@
       "level": "Graduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -10086,6 +10639,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10107,6 +10661,16 @@
       "lastOffered": "2027-C",
       "termLetters": [
         "C"
+      ]
+    },
+    {
+      "code": "ME 5383",
+      "title": "Continuum Mechanics",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -10137,7 +10701,18 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
+      ]
+    },
+    {
+      "code": "ME 5431",
+      "title": "Computer Integrated Manufacturing",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -10188,6 +10763,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10202,6 +10778,16 @@
       "termLetters": [
         "B",
         "C"
+      ]
+    },
+    {
+      "code": "ME 595",
+      "title": "Independent Study",
+      "credits": 0,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -10222,6 +10808,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10255,16 +10842,19 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
     {
       "code": "MFE 531",
       "title": "Computer Integrated Manufacturing",
-      "credits": 3,
-      "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MFE 5385",
@@ -10325,6 +10915,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10371,8 +10962,10 @@
       "title": "Artificial Intelligence with Business Application",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MIS 3787",
@@ -10391,6 +10984,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -10432,6 +11026,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10453,6 +11048,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10463,6 +11059,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10484,6 +11081,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10507,6 +11105,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10528,6 +11127,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10540,6 +11140,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10550,6 +11151,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -10570,16 +11172,20 @@
       "title": "Marketing Research",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MKT 2630",
       "title": "Sales Management and Analytics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MKT 2640",
@@ -10634,6 +11240,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -10654,6 +11261,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10664,6 +11272,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10674,6 +11283,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10695,6 +11305,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10711,11 +11322,13 @@
     },
     {
       "code": "ML 1011",
-      "title": "Foundations of Officership I",
+      "title": "Foundations Of Officership I",
       "credits": 0,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ML 1012",
@@ -10752,8 +11365,10 @@
       "title": "Individual Leadership Studies I",
       "credits": 0.75,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ML 2012",
@@ -10787,11 +11402,13 @@
     },
     {
       "code": "ML 3011",
-      "title": "Leadership and Problem Solving I",
+      "title": "Leadership And Problem Solving I",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ML 3012",
@@ -10825,11 +11442,13 @@
     },
     {
       "code": "ML 4011",
-      "title": "Leadership and Management I",
+      "title": "Leadership And Management I",
       "credits": 1.5,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "ML 4022",
@@ -10868,6 +11487,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -10904,12 +11524,23 @@
       ]
     },
     {
+      "code": "MTE 509",
+      "title": "Electron Microscopy",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "MTE 511",
       "title": "Structure And Properties Of Engineering Materials",
       "credits": 2,
       "level": "Graduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -10931,6 +11562,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11033,9 +11665,20 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
+      ]
+    },
+    {
+      "code": "MTE 5816",
+      "title": "Ceramics And Glasses For Engineering Applications",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
       ]
     },
     {
@@ -11056,6 +11699,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11106,6 +11750,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -11117,6 +11762,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11127,8 +11773,10 @@
       "title": "History of Western Art Music Before 1750",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MU 2002",
@@ -11180,6 +11828,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -11197,11 +11846,13 @@
     },
     {
       "code": "MU 2301",
-      "title": "Making Music with Machines",
+      "title": "Making Music With Machines",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "MU 2401",
@@ -11210,6 +11861,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11222,6 +11874,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11234,6 +11887,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11246,6 +11900,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11258,6 +11913,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11270,6 +11926,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11282,6 +11939,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11294,6 +11952,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11306,6 +11965,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11318,6 +11978,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11330,6 +11991,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11342,6 +12004,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11354,6 +12017,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11364,6 +12028,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11386,6 +12051,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -11440,6 +12106,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11450,6 +12117,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -11471,6 +12139,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11481,6 +12150,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11491,6 +12161,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11523,6 +12194,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11544,6 +12216,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11592,6 +12265,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11604,6 +12278,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11685,6 +12360,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -11721,8 +12397,10 @@
       "title": "Advanced Prescriptive Analytics: From Data to Impact",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "OIE 4460",
@@ -11741,6 +12419,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -11753,6 +12432,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11774,6 +12454,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11806,6 +12487,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11827,6 +12509,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11837,6 +12520,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -11868,17 +12552,20 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
     },
     {
       "code": "PH 1111",
-      "title": "Principles of Physics—Mechanics",
+      "title": "Principles Of Physics-Mechanics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PH 1120",
@@ -11920,6 +12607,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -11948,8 +12636,10 @@
       "title": "Intermediate Mechanics I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PH 2202",
@@ -12050,8 +12740,10 @@
       "title": "Electromagnetic Theory I",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PH 3301",
@@ -12170,6 +12862,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12180,6 +12873,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12212,6 +12906,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12222,6 +12917,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12254,6 +12950,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12266,6 +12963,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12278,6 +12976,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12290,6 +12989,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -12325,19 +13025,23 @@
     },
     {
       "code": "PSY 2401",
-      "title": "The Psychology of Education",
+      "title": "The Psychology Of Education",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PSY 2402",
       "title": "Social Psychology",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PSY 2403",
@@ -12411,8 +13115,10 @@
       "title": "The Psychology of AI and Emerging Technologies",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PSY 2800",
@@ -12513,8 +13219,10 @@
       "title": "Psychophysiology",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PSY 4400",
@@ -12555,6 +13263,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12576,6 +13285,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12606,6 +13316,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -12659,11 +13370,13 @@
     },
     {
       "code": "PY 2734",
-      "title": "Philosophy and Spirituality",
+      "title": "Philosophy And Spirituality",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "PY 3711",
@@ -12703,6 +13416,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12725,6 +13439,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -12746,6 +13461,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -12757,6 +13473,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -12788,6 +13505,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -12808,6 +13526,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -12816,8 +13535,10 @@
       "title": "Vision-based Robotic Manipulation",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "RBE 455X",
@@ -12844,8 +13565,10 @@
       "title": "Artificial Intelligence for Robotics",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "RBE 4744",
@@ -12875,6 +13598,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12887,6 +13611,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12899,6 +13624,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -12921,6 +13647,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12931,6 +13658,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -12978,6 +13706,16 @@
       ]
     },
     {
+      "code": "RBE 544",
+      "title": "Imaging for Medical Robotics",
+      "credits": 2,
+      "level": "Graduate",
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
+    },
+    {
       "code": "RBE 549",
       "title": "Computer Vision",
       "credits": 3,
@@ -12995,6 +13733,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13018,6 +13757,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13040,6 +13780,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13052,6 +13793,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13064,6 +13806,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13157,11 +13900,13 @@
     },
     {
       "code": "SD 1510",
-      "title": "Introduction to System Dynamics Modeling",
+      "title": "Introduction To System Dynamics Modeling",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "SD 2520",
@@ -13247,8 +13992,10 @@
       "title": "Intermediate Spanish I: Expanding Language Proficiency",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "SP 2522",
@@ -13311,8 +14058,10 @@
       "title": "Comparative Business Environments: Political Economies in Latin America",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "SP 3527",
@@ -13363,8 +14112,10 @@
       "title": "Voices of Spain: Exploring Classic and Modern Spanish Literature",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "SP 3533",
@@ -13397,6 +14148,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -13415,6 +14167,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13435,6 +14188,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -13451,11 +14205,13 @@
     },
     {
       "code": "STS 1200",
-      "title": "Fundamentals of Global Health",
+      "title": "Fundamentals Of Global Health",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "STS 4000",
@@ -13472,6 +14228,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13484,6 +14241,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -13516,6 +14274,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -13581,6 +14340,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13593,6 +14353,7 @@
       "level": "Graduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13605,6 +14366,7 @@
       "level": "Graduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -13615,6 +14377,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -13653,6 +14416,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -13663,6 +14427,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -13671,8 +14436,10 @@
       "title": "Fundamentals of Technical Theatre: Scenery, Lighting, Sound, Projections",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "TH 2520",
@@ -13772,8 +14539,10 @@
       "title": "Stage Management",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "TH 3800",
@@ -13808,6 +14577,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13820,6 +14590,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13832,6 +14603,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -13842,6 +14614,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13852,8 +14625,10 @@
       "title": "Softball",
       "credits": 0.75,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "WPE 1017",
@@ -13870,6 +14645,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13882,6 +14658,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13894,6 +14671,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13906,6 +14684,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13962,6 +14741,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -13974,6 +14754,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -13994,6 +14775,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14004,6 +14786,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14016,6 +14799,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14028,6 +14812,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14049,6 +14834,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -14067,6 +14853,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14079,6 +14866,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14091,6 +14879,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14125,6 +14914,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14145,6 +14935,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -14156,6 +14947,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14174,16 +14966,19 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
     {
       "code": "WPE 1220",
-      "title": "Club Sport - SMAS: Boffer Games",
+      "title": "Club Sport - Smas: Boffer Games",
       "credits": 0.75,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "WPE 1221",
@@ -14192,6 +14987,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14204,6 +15000,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14214,6 +15011,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14224,6 +15022,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14246,6 +15045,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14256,6 +15056,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14268,6 +15069,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14280,6 +15082,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14304,6 +15107,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14314,6 +15118,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14345,6 +15150,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14367,6 +15173,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14377,6 +15184,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14389,6 +15197,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14401,6 +15210,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14424,6 +15234,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14436,6 +15247,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14469,6 +15281,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "C",
         "D"
       ]
@@ -14502,6 +15315,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14512,6 +15326,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14522,6 +15337,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14532,6 +15348,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14542,6 +15359,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14552,6 +15370,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14649,6 +15468,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -14659,6 +15479,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "D"
       ]
     },
@@ -14669,6 +15490,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "C",
         "D"
@@ -14681,6 +15503,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "B",
         "C"
       ]
@@ -14692,6 +15515,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
@@ -14743,6 +15567,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-D",
       "termLetters": [
+        "A",
         "B",
         "D"
       ]
@@ -14752,8 +15577,10 @@
       "title": "Intercultural Communication",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "WR 2310",
@@ -14782,6 +15609,7 @@
       "level": "Undergraduate",
       "lastOffered": "2026-B",
       "termLetters": [
+        "A",
         "B"
       ]
     },
@@ -14810,8 +15638,10 @@
       "title": "Rhetorical Theory",
       "credits": 3,
       "level": "Undergraduate",
-      "lastOffered": null,
-      "termLetters": []
+      "lastOffered": "2026-A",
+      "termLetters": [
+        "A"
+      ]
     },
     {
       "code": "WR 3210",
@@ -14820,6 +15650,7 @@
       "level": "Undergraduate",
       "lastOffered": "2027-C",
       "termLetters": [
+        "A",
         "C"
       ]
     },
