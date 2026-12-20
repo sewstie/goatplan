@@ -127,6 +127,22 @@ it("tries the sidebar when classes fill the bottom of the calendar on the last s
   expect(covers(position, eveningClass)).toBe(false);
 });
 
+it("puts the last step right under the schedule switcher in the top bar", () => {
+  const switcher = { left: 565, top: 10, width: 191, height: 36 };
+  const places = preferredPlaces(
+    "schedules",
+    "tutorial-schedules",
+    switcher,
+    size,
+    { sidebar, calendar, details },
+  );
+  const position = guidePlacement(switcher, size, viewport, places);
+  expect(position.top).toBe(switcher.top + switcher.height + 12);
+  expect(position.left + size.width / 2).toBe(
+    switcher.left + switcher.width / 2,
+  );
+});
+
 it("keeps step 4 off the calendar when the details are under it on a tablet", () => {
   const blockTime = { left: 390, top: 60, width: 110, height: 34 };
   const tablet = {

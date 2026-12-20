@@ -72,7 +72,11 @@ export function preferredPlaces(
       const calendarBottom = calendar
         ? calendar.top + calendar.height
         : target.top + target.height + size.height;
+      const below = target.top + target.height + GAP;
       return [
+        { left: target.left + (target.width - size.width) / 2, top: below },
+        { left: target.left, top: below },
+        { left: target.left + target.width - size.width, top: below },
         {
           left: (calendar?.left ?? target.left) + 24,
           top: calendarBottom - size.height - 22,
