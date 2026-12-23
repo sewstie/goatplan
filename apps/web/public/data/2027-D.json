@@ -1,6 +1,6 @@
 {
   "term": {"id":"2027-D","name":"D Term","season":"Spring","year":2027,"start":"2027-03-15","end":"2027-05-05"},
-  "generatedAt": "2026-12-22T16:36:06Z",
+  "generatedAt": "2026-12-23T16:26:44Z",
   "courses": [
     {
       "code": "ACC 2060",
@@ -38,7 +38,7 @@
       "level": "Undergraduate",
       "description": "AE 2210: Introduction to Thermal Engineering (1/3 units; Cat. I) Thermal engineering encompasses a broad range of topics that include the behavior of matter and energy and their interaction as part of a system with the surrounding environment. This course covers topics from the fields of thermodynamics and heat transfer. You will learn how to identify systems and to use thermodynamic analysis to describe the behavior of the system in terms of properties and processes. Heat transfer between systems is a fundamental part of many engineering disciplines. While thermodynamics provides the foundation for understanding the energy distribution in a system in equilibrium, heat transfer provides a means for determining the rates of energy transfer under a variety of conditions. Understanding how to apply these concepts is a powerful tool for the engineer, enabling the evaluation of material states (phases) under different conditions and the maximum efficiency achievable with various power cycles. After completing this course, you should be able to define and describe properties and processes used in thermodynamic analysis and the governing laws. You should also be able to define and describe the phenomena of conduction, convection, and radiation and apply the heat diffusion equation to determine the temperature distribution in objects subject to different thermal boundary conditions. Finally, you should be able to calculate the heat transfer rates for objects subject to different (and combined) modes of heat transfer. Recommended background: basic physics, (PH 1110, PH 1111) elementary differential and integral calculus (MA 1021, MA 1022), ordinary differential equations (MA2051) or equivalent.",
       "sections": [
-        {"id":"AE 2210-D01","code":"D01","type":"lecture","status":"open","enrolled":60,"capacity":80,"waitlist":{"taken":0,"capacity":30},"instructors":["David Olinger"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":540,"end":590,"location":"Higgins Labs 218 Discovery Classroom"}]}
+        {"id":"AE 2210-D01","code":"D01","type":"lecture","status":"open","enrolled":58,"capacity":80,"waitlist":{"taken":0,"capacity":30},"instructors":["David Olinger"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":540,"end":590,"location":"Higgins Labs 218 Discovery Classroom"}]}
       ],
       "options": [
         ["AE 2210-D01"]
@@ -66,7 +66,7 @@
       "level": "Undergraduate",
       "description": "Cat I This course introduces the ambient atmospheric and space environments encountered by aerospace vehicles. Topics include: the sun and solar activity; the solar wind; planetary magnetospheres; planetary atmospheres; radiation environments; galactic cosmic rays; meteoroids; and space debris. Recommended background: mechanics (PH1110 / 1111 or equivalent), electromagnetism (PH 1120 / 1121 or equivalent), and ordinary differential equations (MA 2051 or equivalent).",
       "sections": [
-        {"id":"AE 2550-D01","code":"D01","type":"lecture","status":"open","enrolled":155,"capacity":180,"waitlist":{"taken":0,"capacity":30},"instructors":["Hektor Kashuri"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Olin Hall 107"}]}
+        {"id":"AE 2550-D01","code":"D01","type":"lecture","status":"open","enrolled":156,"capacity":180,"waitlist":{"taken":0,"capacity":30},"instructors":["Hektor Kashuri"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Olin Hall 107"}]}
       ],
       "options": [
         ["AE 2550-D01"]
@@ -287,7 +287,7 @@
       "level": "Undergraduate",
       "description": "This course introduces design principles and their application to create effective forms of graphic communication. The students will learn the fundamentals of visual communication and will work on projects to analyze, organize, and solve design problems. Topics may include: the design process; figure/ground; shape; dynamic balance; Gestalt principles; typography; layout and composition; color; production and presentation in digital formats.",
       "sections": [
-        {"id":"AR 2301-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":24,"capacity":24,"waitlist":{"taken":9,"capacity":10},"instructors":["Roshanak Bigonah"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":600,"end":710,"location":"Salisbury Labs 123 Computer Lab"}]}
+        {"id":"AR 2301-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":24,"capacity":24,"waitlist":{"taken":8,"capacity":10},"instructors":["Roshanak Bigonah"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":600,"end":710,"location":"Salisbury Labs 123 Computer Lab"}]}
       ],
       "options": [
         ["AR 2301-D01"]
@@ -573,7 +573,7 @@
       "level": "Undergraduate",
       "description": "BB 2003 Fundamentals of Microbiology (Cat. I; 1/3 unit) This course will introduce the basic principles of microbiology through lectures, discussion, readings, and projects. The course will explore both the fundamental biology of microbes and the ways in which microbes influence society and the world. Topics will include the morphology, physiology, and genetics of unicellular organisms with a primary focus on bacteria. Special attention will be given to organisms known to have important roles in health, research, industry, and the environment. This course is designed for life sciences majors. Students may not receive credit for both BB 2002 and BB 2003. Recommended background: A working knowledge of concepts of cellular and molecular biology (BB 1101 or equivalent), and knowledge of chemical properties and reactions (CH 1010 and CH 1020 or equivalent). Suggested background: a working knowledge of chemical kinetics, equilibrium, and thermodynamics (CH 1030 or equivalent)",
       "sections": [
-        {"id":"BB 2003-D01","code":"D01","type":"lecture","status":"open","enrolled":70,"capacity":80,"waitlist":{"taken":0,"capacity":20},"instructors":["Jeff Bourgeois"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":840,"end":890,"location":"Atwater Kent 219"}]}
+        {"id":"BB 2003-D01","code":"D01","type":"lecture","status":"open","enrolled":69,"capacity":80,"waitlist":{"taken":0,"capacity":20},"instructors":["Jeff Bourgeois"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":840,"end":890,"location":"Atwater Kent 219"}]}
       ],
       "options": [
         ["BB 2003-D01"]
@@ -736,7 +736,7 @@
       "level": "Undergraduate",
       "description": "BB 4900 Advanced Topics in Biology and Biotechnology (Cat. I; 1/3 unit) These classes will serve as integrative experiences for students majoring in Biology & Biotechnology. The course will help students integrate concepts from other courses in the curriculum, practice skills of critical analysis, and evaluate and communicate scientific information effectively. The specific theme of each offering will center around a current topic of biological interest, and may include such areas as genomics, cancer, environmental problems, and synthetic biology. Recommended Background: Prior to enrolling in the course, a student should have completed all of the BB course distribution requirements for BBT majors at the 1000 and 2000 level, or should seek advice from the course instructor. Topics will be announced prior to registration in the year preceding the course offering. Only one offering of BB 4900 can count toward BBT major distribution requirements, although additional offerings may be taken as free electives.",
       "sections": [
-        {"id":"BB 4900-D01","code":"D01","type":"lecture","status":"closed","enrolled":15,"capacity":15,"waitlist":{"taken":5,"capacity":5},"instructors":["Jagan Srinivasan"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":960,"end":1070,"location":"Kaven Hall 204"}]}
+        {"id":"BB 4900-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":15,"capacity":15,"waitlist":{"taken":4,"capacity":5},"instructors":["Jagan Srinivasan"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":960,"end":1070,"location":"Kaven Hall 204"}]}
       ],
       "options": [
         ["BB 4900-D01"]
@@ -836,7 +836,7 @@
       "level": "Graduate",
       "description": "(3 Credits) This advanced level course uses a seminar format based on research articles to discuss current topics related to the molecular/cell biology of viral structure, function, and evolution. Particular emphasis is placed on pathological mechanisms of various human disorders, especially emerging disease, and the use of viruses in research.",
       "sections": [
-        {"id":"BB 565-LS01","code":"LS01","type":"lecture","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Monir Ejemel"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]}
+        {"id":"BB 565-LS01","code":"LS01","type":"lecture","status":"open","enrolled":10,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Monir Ejemel"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]}
       ],
       "options": [
         ["BB 565-LS01"]
@@ -851,8 +851,8 @@
       "description": "Antibodies constitute the most rapidly growing class of human therapeutics, and the second largest class of drugs after vaccines. The generation of a potent antibody therapeutics is an iterative design process that involves the generation and optimization of antibodies to improve their clinical potential. Dozens of monoclonal antibodies are in clinical use to treat graft rejection, Crohn’s disease, asthma, leukemia, other cancers, and immune disorders. They continue to generate a market value approaching $200 billion and growing nearly 15% each year. Molecular biology makes it possible to reproducibly clone recombinant versions of antibodies, including chimeric, humanized, and human antibodies with optimized effectiveness. In this course, we explore the use of antibodies as therapeutic agents based on early-stage discovery, generation, and selection of antibodies from immune and non-immune sources. Topics include the origin and structure of antibodies, their molecular and pharmacological properties, and key methods used in the biotechnology industry to develop and produce them. In addition, will uncover the fast-growing antibodies as antibody-drug conjugates for cancer therapeutics. Weekly online assessments are designed to ensure understanding. Prerequisite Courses: An undergraduate level background in Molecular Biology, Cell Biology, basics of immunology or equivalent experience is recommended.",
       "sections": [
         {"id":"BB 570-LS01","code":"LS01","type":"lecture","title":"ST: Advanced Topics in Biotechnology","status":"open","enrolled":1,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Masha Fridkis-Hareli"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[],"description":"This course covers selected topics and trends in science and technology that drive innovative approaches in healthcare as they relate to the development of therapies for different types of diseases. Current state of biotechnology in the US and worldwide, overview of the biotechnology industry from the bench to the bedside, from start-ups to global operations, drug development stages, biologics and small molecules, gene and cell-based therapies, diagnostics, regulations, and outsourcing models will be discussed. The overall goal of the course is to provide the students with a solid understanding of the processes, trends, cutting- edge technologies, as well as ethical issues around animal use and healthcare decisions in biopharmaceutical industry. Using individual, group, and whole class learning strategies, the course includes planned activities, while also providing students a forum to raise and address their own questions and learning issues that arise from lecture and outside assignments. Students are given the opportunity to work cooperatively as a team, and develop critical thinking skills, while applying scientific concepts to unique problems."},
-        {"id":"BB 570-SL02","code":"SL02","type":"lecture","title":"ST: Antibody Therapeutics","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Monir Ejemel"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]},
-        {"id":"BB 570-SX02","code":"SX02","type":"lab","title":"ST: Antibody Therapeutics","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Monir Ejemel"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"BB 570-SL02","code":"SL02","type":"lecture","title":"ST: Antibody Therapeutics","status":"open","enrolled":10,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Monir Ejemel"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]},
+        {"id":"BB 570-SX02","code":"SX02","type":"lab","title":"ST: Antibody Therapeutics","status":"open","enrolled":10,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Monir Ejemel"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["BB 570-LS01"],
@@ -1320,7 +1320,7 @@
       "level": "Graduate",
       "description": "Developing predictive behavioral models, which heavily rely on quantitative (numeric) data, are a major success factor in helping businesses develop competitive products and services. This course focuses on methods for collecting and analyzing quantitative research data with the purpose of enabling students to make the novel discoveries that characterize PhD research in business. Students will become familiar with one or more internationally utilized statistical software packages and with the array of statistical analysis techniques in them. They will understand which statistical analysis techniques to use in which situations, how to interpret the output from these packages, and how data collection and analysis methods affect research results. In our increasingly data intensive business environment, these skills are critical for understanding business data and using that understanding to design better processes and systems and to make better decisions within and across industries. (Prerequisite: Admission to the Business School PhD program or to another WPI PhD program, BUS 631 or equivalent knowledge)",
       "sections": [
-        {"id":"BUS 633-S01","code":"S01","type":"lecture","status":"open","enrolled":1,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Nima Kordzadeh"],"delivery":"hybrid","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Higgins Labs 154"}]}
+        {"id":"BUS 633-S01","code":"S01","type":"lecture","status":"open","enrolled":2,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Nima Kordzadeh"],"delivery":"hybrid","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Higgins Labs 154"}]}
       ],
       "options": [
         ["BUS 633-S01"]
@@ -1348,7 +1348,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course provides an understanding of the practice of structural engineering. It builds upon the fundamental skills developed in CE 2000, CE 2001, and CE 2002 to present the principles of structures and their elements. The courseprovides a perspective for dealing with the issues of strength, stiffness, and stability. Although wood is the principle material used to develop the study of the interrelationship between analysis and design of structural systems, structural steel and reinforced concrete systems are also discussed. It also introduces students to the use of building codes for design criteria. The role of the structural engineer in the design process and cost factors are also discussed.Recommended background: CE 2000, CE 2001, and CE 2002.Suggested background: CE 1030.",
       "sections": [
-        {"id":"CE 3010-D01","code":"D01","type":"lecture","status":"open","enrolled":97,"capacity":110,"waitlist":{"taken":0,"capacity":20},"instructors":["Tahar El-Korchi"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Unity Hall 500"}]}
+        {"id":"CE 3010-D01","code":"D01","type":"lecture","status":"open","enrolled":96,"capacity":110,"waitlist":{"taken":0,"capacity":20},"instructors":["Tahar El-Korchi"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Unity Hall 500"}]}
       ],
       "options": [
         ["CE 3010-D01"]
@@ -1435,7 +1435,7 @@
       "level": "Graduate",
       "description": "Professional practices in engineering and architecture. Legal issues of business organizations, contracts and liability; business practice of staffing, fee structures, accounts receivable, negotiation and dispute resolution, and loss prevention; marketing and proposal development; project management involving organizing and staffing, budgeting, scheduling, performance and monitoring, and presentation of deliverables; professionalism, ethics and responsibilities.",
       "sections": [
-        {"id":"CE 501-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Jessica Rosewitz"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
+        {"id":"CE 501-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Jessica Rosewitz"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
         {"id":"CE 501-S02","code":"S02","type":"lecture","status":"open","enrolled":9,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Jessica Rosewitz"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":1020,"end":1190,"location":"Kaven Hall 116"}]}
       ],
       "options": [
@@ -1507,13 +1507,13 @@
       "level": "Undergraduate",
       "description": "Cat. I Bonding theories introduced earlier in the sequence are applied to chemical reactions, including reduction/oxidation reactions, to demonstrate patterns in reactivity. Solution thermodynamics, concentration scales, and colligative properties are discussed in the context of balanced chemical reactions both in aqueous solution and in the gas phase.Recommended background: Properties of matter, basic bonding theory, Lewis structures and molecular orbitals, intermolecular forces. See CH1010.",
       "sections": [
-        {"id":"CH 1020-DL01","code":"DL01","type":"lecture","status":"open","enrolled":48,"capacity":72,"waitlist":{"taken":0,"capacity":0},"instructors":["George Kaminski"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":660,"end":710,"location":"Atwater Kent 116 Newell Hall"}]},
+        {"id":"CH 1020-DL01","code":"DL01","type":"lecture","status":"open","enrolled":49,"capacity":72,"waitlist":{"taken":0,"capacity":0},"instructors":["George Kaminski"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":660,"end":710,"location":"Atwater Kent 116 Newell Hall"}]},
         {"id":"CH 1020-DL02","code":"DL02","type":"lecture","status":"open","enrolled":70,"capacity":72,"waitlist":{"taken":0,"capacity":0},"instructors":["Ivan Mardilovich"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":480,"end":530,"location":"Atwater Kent 116 Newell Hall"}]},
         {"id":"CH 1020-DX02","code":"DX02","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Goddard Hall 109 Chem Lab"}]},
         {"id":"CH 1020-DX04","code":"DX04","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Goddard Hall 109 Chem Lab"}]},
         {"id":"CH 1020-DX06","code":"DX06","type":"lab","status":"open","enrolled":23,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":600,"end":710,"location":"Goddard Hall 109 Chem Lab"}]},
         {"id":"CH 1020-DX07","code":"DX07","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Goddard Hall 109 Chem Lab"}]},
-        {"id":"CH 1020-DX08","code":"DX08","type":"lab","status":"open","enrolled":23,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Goddard Hall 109 Chem Lab"}]}
+        {"id":"CH 1020-DX08","code":"DX08","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":840,"end":950,"location":"Goddard Hall 109 Chem Lab"}]}
       ],
       "options": [
         ["CH 1020-DL01","CH 1020-DX04"],
@@ -1615,7 +1615,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course presents a thorough analysis of the most relevant metabolic processes in cells. The catabolism of sugars and lipids will be presented in the context of energy generation and storage. Nucleotide and amino acid metabolism will discussed as building blocks for large biomolecules. Throughout the course the links between metabolism, hereditary pathologies, as well as risk of metabolic imbalances such as diabetes and obesity will be presented.Recommended background: Familiarity with organic chemistry topics including functional groups, nucleophilic addition and substitution reactions, stereochemistry, and carbonyl chemistry. General knowledge of cellular architecture is also recommended. See CH 2310, CH 2320, CH 2330, and BB2550 or equivalent.Specific concepts that we will discuss are: Glucose and glycogen metabolism; Gluconeogenesis; Citric Acid Cycle; Lipid, amino acid and nucleotide metabolisms; Mammalian Fuel Metabolism: Integration and Regulation.",
       "sections": [
-        {"id":"CH 4140-D01","code":"D01","type":"lecture","status":"open","enrolled":35,"capacity":48,"waitlist":{"taken":0,"capacity":15},"instructors":["Carissa Olsen"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":720,"end":770,"location":"Unity Hall 405"}]}
+        {"id":"CH 4140-D01","code":"D01","type":"lecture","status":"open","enrolled":34,"capacity":48,"waitlist":{"taken":0,"capacity":15},"instructors":["Carissa Olsen"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":720,"end":770,"location":"Unity Hall 405"}]}
       ],
       "options": [
         ["CH 4140-D01"]
@@ -1829,7 +1829,7 @@
       "level": "Graduate",
       "description": "CHE 501: Professional Development for Chemical Engineering Doctoral Students (0 Credits) This course provides professional development for chemical engineering students in the Ph.D. program. Topics covered may include: developing professional identities and networks, exploring chemical engineering career paths, setting career goals, improving technical and non-technical communication skills, analyzing ethical challenges in chemical engineering, and supporting diversity, equity, inclusion, and wellness in professional environments. Must be taken for eight semesters during Ph.D. program.",
       "sections": [
-        {"id":"CHE 501-S01","code":"S01","type":"seminar","status":"open","enrolled":18,"capacity":64,"waitlist":{"taken":0,"capacity":5},"instructors":["N. Aaron Deskins"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Goddard Hall 227 Classroom"}]}
+        {"id":"CHE 501-S01","code":"S01","type":"seminar","status":"open","enrolled":19,"capacity":64,"waitlist":{"taken":0,"capacity":5},"instructors":["N. Aaron Deskins"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Goddard Hall 227 Classroom"}]}
       ],
       "options": [
         ["CHE 501-S01"]
@@ -1843,7 +1843,7 @@
       "level": "Graduate",
       "description": "CHE 502: Professional Development for Chemical Engineering Master’s Students (0 Credits) This course provides professional development for chemical engineering graduate students in the M.S. program. Topics covered may include: developing professional identities and networks, exploring chemical engineering career paths, setting career goals, improving technical and nontechnical communication skills, analyzing ethical challenges in chemical engineering, and supporting diversity, equity, inclusion, and wellness in professional environments. Must be taken for two semesters during M.S. program.",
       "sections": [
-        {"id":"CHE 502-S01","code":"S01","type":"seminar","status":"open","enrolled":18,"capacity":64,"waitlist":{"taken":0,"capacity":5},"instructors":["N. Aaron Deskins"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Goddard Hall 227 Classroom"}]}
+        {"id":"CHE 502-S01","code":"S01","type":"seminar","status":"open","enrolled":19,"capacity":64,"waitlist":{"taken":0,"capacity":5},"instructors":["N. Aaron Deskins"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Goddard Hall 227 Classroom"}]}
       ],
       "options": [
         ["CHE 502-S01"]
@@ -1857,7 +1857,7 @@
       "level": "Graduate",
       "description": "Presentations on scientific advances by recognized experts in various fields of chemical engineering and related disciplines. The course will be graded on a Pass/Fail basis.",
       "sections": [
-        {"id":"CHE 503-S01","code":"S01","type":"lecture","status":"open","enrolled":21,"capacity":64,"waitlist":{"taken":0,"capacity":10},"instructors":["Christina Bailey-Hytholt"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":720,"end":770,"location":"Goddard Hall 227 Classroom"}]}
+        {"id":"CHE 503-S01","code":"S01","type":"lecture","status":"open","enrolled":22,"capacity":64,"waitlist":{"taken":0,"capacity":10},"instructors":["Christina Bailey-Hytholt"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":720,"end":770,"location":"Goddard Hall 227 Classroom"}]}
       ],
       "options": [
         ["CHE 503-S01"]
@@ -1899,7 +1899,7 @@
       "level": "Graduate",
       "description": "Transport rates of mass, energy, and momentum are key to the design of many chemical technologies. This class adopts a unified approach to transport phenomena, providing the fundamental background required for analysis ofcomplex problems. Students will use mathematical techniques for analytic and approximate solutions such as: separation of variables, similarity solutions, perturbation theory, and Laplace and Fourier transform methods. Methods involvingnon-dimensionalization and scaling will be emphasized. Special problems to be covered may include the lubrication approximation, creeping flow, and potential and laminar boundary-layer flows, as well as heat and mass transport in multicomponent systems. Students are expected to have taken previous courses on transport processesand have mathematical background that includes solution of differential equations.",
       "sections": [
-        {"id":"CHE 571-S01","code":"S01","type":"lecture","status":"open","enrolled":23,"capacity":25,"waitlist":{"taken":0,"capacity":5},"instructors":["Walter Zurawsky"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Wed"],"start":1080,"end":1160,"location":"Atwater Kent 232"}]}
+        {"id":"CHE 571-S01","code":"S01","type":"lecture","status":"open","enrolled":22,"capacity":25,"waitlist":{"taken":0,"capacity":5},"instructors":["Walter Zurawsky"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Wed"],"start":1080,"end":1160,"location":"Atwater Kent 232"}]}
       ],
       "options": [
         ["CHE 571-S01"]
@@ -2018,11 +2018,11 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces students to an object-oriented model of programming.Building from the design methodology covered in CS 1101/CS 1102, thiscourse shows how programs can be decomposed into classes and objects. Byemphasizing design, this course shows how to implement small defect-freeprograms and evaluate design decisions to select an optimal design under specificassumptions. Topics include inheritance, exceptions, interface, design bycontract, basic design patterns, and reuse. Students will be expected to design,implement, and debug object-oriented programs composed of multiple classesand over a variety of data structures.Recommended background: CS 1101 or CS 1102.",
       "sections": [
-        {"id":"CS 2102-DL01","code":"DL01","type":"lecture","status":"open","enrolled":93,"capacity":108,"waitlist":{"taken":0,"capacity":20},"instructors":["Shubbhi Taneja"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Olin Hall 107"}]},
+        {"id":"CS 2102-DL01","code":"DL01","type":"lecture","status":"open","enrolled":94,"capacity":108,"waitlist":{"taken":0,"capacity":20},"instructors":["Shubbhi Taneja"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Olin Hall 107"}]},
         {"id":"CS 2102-DX01","code":"DX01","type":"lab","status":"closed","enrolled":27,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":780,"end":830,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2102-DX02","code":"DX02","type":"lab","status":"open","enrolled":26,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Salisbury Labs 123 Computer Lab"}]},
         {"id":"CS 2102-DX03","code":"DX03","type":"lab","status":"open","enrolled":26,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Salisbury Labs 123 Computer Lab"}]},
-        {"id":"CS 2102-DX04","code":"DX04","type":"lab","status":"open","enrolled":14,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":960,"end":1010,"location":"Salisbury Labs 123 Computer Lab"}]}
+        {"id":"CS 2102-DX04","code":"DX04","type":"lab","status":"open","enrolled":15,"capacity":27,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Wed"],"start":960,"end":1010,"location":"Salisbury Labs 123 Computer Lab"}]}
       ],
       "options": [
         ["CS 2102-DL01","CS 2102-DX01"],
@@ -2072,7 +2072,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course develops in the student an understanding of the nature and importance of problems concerning the efficiency and effectiveness of human interaction with computer-based systems. Topics include the design and evaluation of interactive computer systems, basic psychological considerations of interaction, interactive language design, interactive hardware design, and special input/output techniques. Students will be expected to complete several projects. A project might be a software evaluation, interface development, or an experiment. Recommended background: CS 2102, CS 2103, or CS 2119.",
       "sections": [
-        {"id":"CS 3041-D01","code":"D01","type":"lecture","status":"open","enrolled":45,"capacity":50,"waitlist":{"taken":0,"capacity":5},"instructors":["Jennifer Mortensen"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Innovation Studio 203 Active Learning Classroom South"}]}
+        {"id":"CS 3041-D01","code":"D01","type":"lecture","status":"open","enrolled":46,"capacity":50,"waitlist":{"taken":0,"capacity":5},"instructors":["Jennifer Mortensen"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Innovation Studio 203 Active Learning Classroom South"}]}
       ],
       "options": [
         ["CS 3041-D01"]
@@ -2130,9 +2130,9 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces the fundamental principles of software engineering. Modern software development techniques and life cycles are emphasized. Topics include requirements analysis and specification, analysis and design, architecture, implementation, testing and quality, configuration management, and project management.Students will be expected to complete a project that employs techniques from the topics studied.This course should be taken before any course requiring a large programming project.Undergraduate credit may not be earned both for this course and for CS 509. Recommended background: CS 2102, CS 2103, or CS 2119.",
       "sections": [
-        {"id":"CS 3733-DL01","code":"DL01","type":"lecture","status":"waitlist","enrolled":50,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["Wilson Wong"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Unity Hall 400"}]},
+        {"id":"CS 3733-DL01","code":"DL01","type":"lecture","status":"open","enrolled":49,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["Wilson Wong"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Unity Hall 400"}]},
         {"id":"CS 3733-DL02","code":"DL02","type":"lecture","status":"open","enrolled":31,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["Wilson Wong"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":900,"end":950,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]},
-        {"id":"CS 3733-DX01","code":"DX01","type":"lab","status":"open","enrolled":50,"capacity":75,"waitlist":{"taken":0,"capacity":0},"instructors":["Wilson Wong"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":770,"location":"Unity Hall 400"}]},
+        {"id":"CS 3733-DX01","code":"DX01","type":"lab","status":"open","enrolled":49,"capacity":75,"waitlist":{"taken":0,"capacity":0},"instructors":["Wilson Wong"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":770,"location":"Unity Hall 400"}]},
         {"id":"CS 3733-DX02","code":"DX02","type":"lab","status":"open","enrolled":31,"capacity":75,"waitlist":{"taken":0,"capacity":0},"instructors":["Wilson Wong"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":1010,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]}
       ],
       "options": [
@@ -2218,7 +2218,7 @@
       "level": "Undergraduate",
       "description": "Cat. II This course provides an introduction to Knowledge Discovery in Databases (KDD) and Data Mining. KDD deals with data integration techniques and with the discovery, interpretation and visualization of patterns in large collections of data. Topics covered in this course include data warehousing and mediation techniques; data mining methods such as rule-based learning, decision trees, association rules and sequence mining; and data visualization. The work discussed originates in the fields of artificial intelligence, machine learning, statistical data analysis, data visualization, databases, and information retrieval. Several scientific and industrial applications of KDD will be studied. Recommended background: MA 2611, CS 2223, and CS 3431, or CS 3733. This course will be offered in 2019-20, and in alternating years thereafter.",
       "sections": [
-        {"id":"CS 4445-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":50,"capacity":50,"waitlist":{"taken":0,"capacity":5},"instructors":["Xiangnan Kong"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Salisbury Labs 402"}]}
+        {"id":"CS 4445-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":50,"capacity":50,"waitlist":{"taken":2,"capacity":5},"instructors":["Xiangnan Kong"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":720,"end":830,"location":"Salisbury Labs 402"}]}
       ],
       "options": [
         ["CS 4445-D01"]
@@ -2288,7 +2288,7 @@
       "level": "Graduate",
       "description": "This is the study of mathematical foundations of computing. Topics include finite automataand regular languages, pushdown automata and context-free languages, Turing machines and decidability, and an introduction to computational complexity. (Prerequisites: Knowledge of discretemathematics and algorithms at the undergraduate level, and some facility with reading and writingmathematical proofs.)",
       "sections": [
-        {"id":"CS 503-S01","code":"S01","type":"lecture","status":"open","enrolled":33,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Hanmeng Zhan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Washburn 229"}]}
+        {"id":"CS 503-S01","code":"S01","type":"lecture","status":"open","enrolled":35,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Hanmeng Zhan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Washburn 229"}]}
       ],
       "options": [
         ["CS 503-S01"]
@@ -2302,7 +2302,7 @@
       "level": "Graduate",
       "description": "This course is an introduction to the design, analysis and proofs of correctness of algorithms. Examples are drawn from algorithms for many areas. Analysis techniques include asymptotic worst case and average case, as well as amortized analysis. Average case analysis includes the development of a probability model. Techniques for proving lower bounds on complexity are discussed, along with NP-completeness. Prerequisites: an undergraduate knowledge of discrete mathematics and data structures. Note: students with a strong background in design and analysis of computer systems, at the level equal to a BS in computer science, should not take CS 5084 and should consider taking CS 504 or CS 584.",
       "sections": [
-        {"id":"CS 5084-S01","code":"S01","type":"lecture","status":"open","enrolled":18,"capacity":30,"waitlist":{"taken":4,"capacity":20},"instructors":["Joseph Johnson"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"CS 5084-S01","code":"S01","type":"lecture","status":"open","enrolled":18,"capacity":30,"waitlist":{"taken":5,"capacity":20},"instructors":["Joseph Johnson"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["CS 5084-S01"]
@@ -2316,7 +2316,7 @@
       "level": "Graduate",
       "description": "This course introduces students to a methodology and specific design techniques for team-based development of a software system. Against the back-drop of the software engineering life-cycle, this course focuses on the object-oriented paradigm and its supporting processes and tools. Students will be exposed to industrial-accepted standards and tools, such as requirements elicitation, specification, modeling notations, design patterns, software architecture, integrated development environments and testing frameworks. Students will be expected to work together in teams in the complete specification, implementation and testing of a software application. Prerequisites: knowledge of a recursive high-level language and data structures. An undergraduate course in software engineering is desirable.",
       "sections": [
-        {"id":"CS 509-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":6,"capacity":20},"instructors":["Larz White"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"CS 509-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":7,"capacity":20},"instructors":["Larz White"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["CS 509-S01"]
@@ -2330,7 +2330,7 @@
       "level": "Graduate",
       "description": "A topic of current interest is covered in detail. Please consult the department for a current listing of selected topics in this area. (Prerequisites: vary with topic) See the SUPPLEMENT section of the on-line catalog at www.wpi.edu/+gradcat​ for descriptions of courses to be offered in this academic year.",
       "sections": [
-        {"id":"CS 525-S01","code":"S01","type":"lecture","title":"ST: Large Language Models for Education","status":"open","enrolled":12,"capacity":15,"waitlist":{"taken":0,"capacity":10},"instructors":["Neil Heffernan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":1080,"end":1160,"location":"Unity Hall"}]},
+        {"id":"CS 525-S01","code":"S01","type":"lecture","title":"ST: Large Language Models for Education","status":"open","enrolled":10,"capacity":15,"waitlist":{"taken":0,"capacity":10},"instructors":["Neil Heffernan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":1080,"end":1160,"location":"Unity Hall"}]},
         {"id":"CS 525-S02","code":"S02","type":"lecture","title":"ST: Quantum Computing","status":"open","enrolled":15,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Hanmeng Zhan","Tian Guo"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Fuller Labs 320"}]},
         {"id":"CS 525-S03","code":"S03","type":"lecture","title":"ST: LLMs for Human-Robot Interaction","status":"open","enrolled":0,"capacity":15,"waitlist":{"taken":0,"capacity":5},"instructors":["Fiona Yuan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Higgins Labs 154"}]}
       ],
@@ -2362,7 +2362,7 @@
       "level": "Graduate",
       "description": "This course gives a broad survey of artificial intelligence. The course will cover methods from search, probabilistic reasoning, and learning, among other topics. Selected topics involving the applications of these tools are investigated. Such topics might include natural language understanding, scene understanding, game playing, and planning. (Prerequisites: familiarity with data structures and a high-level programming language.)",
       "sections": [
-        {"id":"CS 534-S01","code":"S01","type":"lecture","status":"open","enrolled":10,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Dachun Sun"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1040,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]},
+        {"id":"CS 534-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Dachun Sun"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1040,"location":"Fuller Labs PHL Perreault Hall - Lower Section"}]},
         {"id":"CS 534-S03","code":"S03","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":4,"capacity":20},"instructors":["Chun-Kit Ngan"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
@@ -2526,7 +2526,7 @@
       "level": "Graduate",
       "description": "CS 554 / DS 554: Natural Language Processing (3 credits) Natural Language Processing (NLP) is an interdisciplinary field at the intersection of artificial intelligence, linguistics, and computer science, dedicated to enabling computers to understand, interpret, and generate human language. NLP underpins advancements in human-computer interaction, information retrieval, sentiment analysis, chatbots, and a multitude of other applications. The course may cover a wide range of topics, including language modeling, sequence-to-sequence architectures, sentiment analysis, machine translation, and advanced techniques for natural language understanding and generation, providing a comprehensive foundation for NLP expertise. Recommended Background: Programming skills at the level of CS 5007.",
       "sections": [
-        {"id":"CS 554-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Xiaozhong Liu"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Unity Hall 405"}]}
+        {"id":"CS 554-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Xiaozhong Liu"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Unity Hall 405"}]}
       ],
       "options": [
         ["CS 554-S01"]
@@ -2694,7 +2694,7 @@
       "level": "Graduate",
       "description": "Everyone is entitled to good design, without distinction of any kind. Race, color, sex, language, religion, political or other opinions, national or social origins, property, birth or other status should have effective visual communication. Social Impact Design Course is a place where student designers learn to create “good design” for the “good of others.” Community engagement through community-based design projects is just one aspect of the course. Students will learn additional practice skills in design thinking and cause branding. This course explores various community and professional practices when designing for social change. Through community-based projects with non-profit organizations, students explore the many roles creative professionals can play when executing socially-minded work. Students will be challenged to expand their comprehension of design problem solving for new audiences. Design teams will develop skills in design methodology for visual communication: identifying problems, design research, ideation, and implementation.",
       "sections": [
-        {"id":"DEV 502-S01","code":"S01","type":"lecture","status":"open","enrolled":3,"capacity":12,"waitlist":{"taken":0,"capacity":5},"instructors":["Patricia Agupusi"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":780,"end":920,"location":"Salisbury Labs 223A"}]}
+        {"id":"DEV 502-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":12,"waitlist":{"taken":0,"capacity":5},"instructors":["Patricia Agupusi"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":780,"end":920,"location":"Salisbury Labs 223A"}]}
       ],
       "options": [
         ["DEV 502-S01"]
@@ -2708,7 +2708,7 @@
       "level": "Graduate",
       "description": "This studio course is taken in E(1) term. Here students will begin to develop their own GQP or thesis projects. They will share their work with their peers in weekly feedback sessions. Faculty will act as mentors who push the students toward project and process clarity. For students traveling abroad the studio will provide an opportunity to raise and explore important cultural considerations.",
       "sections": [
-        {"id":"DEV 520-S01","code":"S01","type":"seminar","status":"open","enrolled":2,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Mali Ghajargar"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":600,"end":770,"location":"Salisbury Labs 223A"}]}
+        {"id":"DEV 520-S01","code":"S01","type":"seminar","status":"open","enrolled":3,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Mali Ghajargar"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":600,"end":770,"location":"Salisbury Labs 223A"}]}
       ],
       "options": [
         ["DEV 520-S01"]
@@ -2792,7 +2792,7 @@
       "level": "Graduate",
       "description": "Machine Learning for Engineering and Science Applications (Cat. I, 3 credits) This course surveys the application of data science (DS) and machine learning (ML) to problems arising in engineering and the sciences. While DS and ML have profoundly affected domains such as image understanding and natural language processing, ML has seen comparatively less impact in chemistry, physics, chemical engineering, electrical engineering, and many other important application domains. Topics covered will include predictive modeling, feature engineering, and model assessment, with a particular focus on the small-data limit. We will analyze and apply algorithms with wide applicability in engineering and sciences including classic techniques such as multiple linear regression and random forests, and state-of-the-art techniques such as deep neural networks. Recommended Background: The intention is for the class to be accessible to a wide audience in disciplines outside of Computer Science and Data Science, though some basic background topics such as statistics or linear algebra, and the ability to learn Python programming at a basic level would be helpful.",
       "sections": [
-        {"id":"DS 5006-S01","code":"S01","type":"lecture","status":"open","enrolled":9,"capacity":50,"waitlist":{"taken":0,"capacity":10},"instructors":["Randy Paffenroth"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":1080,"end":1160,"location":"Higgins Labs 218 Discovery Classroom"}]}
+        {"id":"DS 5006-S01","code":"S01","type":"lecture","status":"open","enrolled":10,"capacity":50,"waitlist":{"taken":0,"capacity":10},"instructors":["Randy Paffenroth"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":1080,"end":1160,"location":"Higgins Labs 218 Discovery Classroom"}]}
       ],
       "options": [
         ["DS 5006-S01"]
@@ -2820,7 +2820,7 @@
       "level": "Graduate",
       "description": "Statistical Methods for Machine Learning surveys the statistical methods most useful in machine learning applications. Topics covered include predictive modeling methods, including multiple linear regression, and time series, data dimension reduction, discrimination and classification methods, clustering methods, and committee methods. Students will implement these methods using statistical software. Prerequisites: DS 5002/MA 517, Statistics at the level of MA 2611 and MA 2612 and linear algebra at the level of MA 2071.",
       "sections": [
-        {"id":"DS 502-S02","code":"S02","type":"lecture","status":"open","enrolled":14,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
+        {"id":"DS 502-S02","code":"S02","type":"lecture","status":"open","enrolled":15,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
       ],
       "options": [
         ["DS 502-S02"]
@@ -2906,7 +2906,7 @@
       "level": "Graduate",
       "description": "CS 554 / DS 554: Natural Language Processing (3 credits) Natural Language Processing (NLP) is an interdisciplinary field at the intersection of artificial intelligence, linguistics, and computer science, dedicated to enabling computers to understand, interpret, and generate human language. NLP underpins advancements in human-computer interaction, information retrieval, sentiment analysis, chatbots, and a multitude of other applications. The course may cover a wide range of topics, including language modeling, sequence-to-sequence architectures, sentiment analysis, machine translation, and advanced techniques for natural language understanding and generation, providing a comprehensive foundation for NLP expertise. Recommended Background: Programming skills at the level of CS 5007.",
       "sections": [
-        {"id":"DS 554-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Xiaozhong Liu"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Unity Hall 405"}]}
+        {"id":"DS 554-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Xiaozhong Liu"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Unity Hall 405"}]}
       ],
       "options": [
         ["DS 554-S01"]
@@ -3055,7 +3055,7 @@
       "level": "Undergraduate",
       "description": "ECE 2311: Continuous-Time Signal and System Analysis This course provides an introduction to time and frequency domain analysis of continuous time signals and linear systems. Topics include signal characterization and operations; singularity functions; impulse response and convolution; Fourier series; the Fourier transform and its applications; frequency-domain characterization of linear, time-invariant systems such as filters; and the Laplace transform and its applications. Department Electrical and Computer Engineering Category Category I (offered at least 1x per Year) Units 1/3 Recommended Background ECE 2039 (preferred for ECE majors) or a prior course in computer programming such as CS 2301/3, CS 1004 or CS 1101/2; MA 2051; and ECE 2010.",
       "sections": [
-        {"id":"ECE 2311-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":80,"capacity":80,"waitlist":{"taken":3,"capacity":20},"instructors":["Ted Clancy"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":960,"end":1010,"location":"Atwater Kent 219"}]}
+        {"id":"ECE 2311-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":80,"capacity":80,"waitlist":{"taken":4,"capacity":20},"instructors":["Ted Clancy"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":960,"end":1010,"location":"Atwater Kent 219"}]}
       ],
       "options": [
         ["ECE 2311-D01"]
@@ -3071,8 +3071,8 @@
       "sections": [
         {"id":"ECE 2799-DD01","code":"DD01","type":"discussion","status":"open","enrolled":26,"capacity":28,"waitlist":{"taken":0,"capacity":0},"instructors":["Suat Ay","Galahad Wernsing"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":650,"location":"Atwater Kent 233"}]},
         {"id":"ECE 2799-DD02","code":"DD02","type":"discussion","status":"open","enrolled":26,"capacity":28,"waitlist":{"taken":0,"capacity":0},"instructors":["Suat Ay","Galahad Wernsing"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":650,"location":"Atwater Kent 219"}]},
-        {"id":"ECE 2799-DD03","code":"DD03","type":"discussion","status":"open","enrolled":17,"capacity":28,"waitlist":{"taken":0,"capacity":0},"instructors":["Suat Ay","Galahad Wernsing"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":650,"location":"Atwater Kent 232"}]},
-        {"id":"ECE 2799-DL01","code":"DL01","type":"lecture","status":"open","enrolled":69,"capacity":87,"waitlist":{"taken":0,"capacity":15},"instructors":["Suat Ay","Galahad Wernsing"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Atwater Kent 219"}]}
+        {"id":"ECE 2799-DD03","code":"DD03","type":"discussion","status":"open","enrolled":18,"capacity":28,"waitlist":{"taken":0,"capacity":0},"instructors":["Suat Ay","Galahad Wernsing"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":650,"location":"Atwater Kent 232"}]},
+        {"id":"ECE 2799-DL01","code":"DL01","type":"lecture","status":"open","enrolled":70,"capacity":87,"waitlist":{"taken":0,"capacity":15},"instructors":["Suat Ay","Galahad Wernsing"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Atwater Kent 219"}]}
       ],
       "options": [
         ["ECE 2799-DD01","ECE 2799-DL01"],
@@ -3088,7 +3088,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course provides an introduction to the analysis and design of continuoustime control systems. Topics covered in the course include: modeling in the frequency and time domain, characteristics of control systems time response, reduction of multiple subsystems, analysis of systems transient response, stability, steady-state errors, root locus techniques, design of PI, PD, and PID controllers via root locus, frequency response techniques, and design via frequency response. The course will not have a formal laboratory. It will include projects which will require the use of software such as MATLAB, Simulink, or LabVIEW for analysis and design of control systems. Recommended Background: Ordinary Differential Equations (MA 2051), Sensors, Circuits, and Systems (ECE 2019), and Continuous-time Signal and System Analysis (ECE 2311). Students may not receive credit for both ES 3011 and ECE 3012.",
       "sections": [
-        {"id":"ECE 3012-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":40,"capacity":40,"waitlist":{"taken":4,"capacity":15},"instructors":["Bo Tang"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu"],"start":900,"end":950,"location":"Washburn 229"}]}
+        {"id":"ECE 3012-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":40,"capacity":40,"waitlist":{"taken":5,"capacity":15},"instructors":["Bo Tang"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu"],"start":900,"end":950,"location":"Washburn 229"}]}
       ],
       "options": [
         ["ECE 3012-D01"]
@@ -3576,7 +3576,7 @@
       "level": "Graduate",
       "description": "EDU 530: Performance Assessments in STEM Education (3 credits) In this online synchronous course, students unpack the elements of high-quality performance assessments that allow learners to demonstrate the knowledge and skills they have gained through a variety of methods. Approaches to grading and feedback to learners through an asset-based framework will be discussed. Students will analyze different types of rubrics and develop a standard-aligned rubric for a STEM project of their choice. Recommended Background: This course is intended for practicing PK-12 educators. Students who are aspiring educators or with prior teaching experience should consult with the program director prior to registration. Students enrolled in the MS for Integrated STEM program should take EDU 500 before or concurrent to this course.",
       "sections": [
-        {"id":"EDU 530-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Mia Dubosarsky"],"delivery":"online-sync","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":1080,"end":1250,"location":"Online-synchronous"}]}
+        {"id":"EDU 530-S01","code":"S01","type":"lecture","status":"open","enrolled":5,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Mia Dubosarsky"],"delivery":"online-sync","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":1080,"end":1250,"location":"Online-synchronous"}]}
       ],
       "options": [
         ["EDU 530-S01"]
@@ -3632,7 +3632,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces the student to a variety of critical perspectives necessary to an understanding and appreciation of the major forms, or genres, of literary expression (e.g., novel, short story, poetry, drama, and essay). Writing and class discussion will be integral parts of this course.",
       "sections": [
-        {"id":"EN 1251-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":25,"capacity":25,"waitlist":{"taken":6,"capacity":10},"instructors":["Sasha Wiseman"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Salisbury Labs 407"}]}
+        {"id":"EN 1251-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":25,"capacity":25,"waitlist":{"taken":5,"capacity":10},"instructors":["Sasha Wiseman"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Salisbury Labs 407"}]}
       ],
       "options": [
         ["EN 1251-D01"]
@@ -3835,9 +3835,9 @@
       "description": "Cat. I Engineers should be able to formulate and solve problems that involve forces that act on bodies which are moving. This course deals with the kinematics and dynamics of particles and rigid bodies which move in a plane. Topics covered will include: kinematics of particles and rigid bodies, equations of motion, work-energy methods, and impulse and momentum. In this course a basic introduction to mechanical vibration is also discussed. Basic equations will be developed with respect to translating and rotating coordinate systems. Recommended background: Statics (ES 2501 or CE 2000).",
       "sections": [
         {"id":"ES 2503-DD01","code":"DD01","type":"discussion","status":"open","enrolled":83,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["Mustapha Fofana"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Washburn 229"}]},
-        {"id":"ES 2503-DD02","code":"DD02","type":"discussion","status":"open","enrolled":89,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["Alireza Nejad"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Higgins Labs 116"}]},
+        {"id":"ES 2503-DD02","code":"DD02","type":"discussion","status":"closed","enrolled":90,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["Alireza Nejad"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Higgins Labs 116"}]},
         {"id":"ES 2503-DL01","code":"DL01","type":"lecture","status":"open","enrolled":83,"capacity":90,"waitlist":{"taken":0,"capacity":20},"instructors":["Mustapha Fofana"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Higgins Labs 116"}]},
-        {"id":"ES 2503-DL02","code":"DL02","type":"lecture","status":"open","enrolled":89,"capacity":90,"waitlist":{"taken":0,"capacity":20},"instructors":["Alireza Nejad"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":900,"end":950,"location":"Higgins Labs 116"}]}
+        {"id":"ES 2503-DL02","code":"DL02","type":"lecture","status":"waitlist","enrolled":90,"capacity":90,"waitlist":{"taken":0,"capacity":20},"instructors":["Alireza Nejad"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":900,"end":950,"location":"Higgins Labs 116"}]}
       ],
       "options": [
         ["ES 2503-DD01","ES 2503-DL01"],
@@ -3852,7 +3852,7 @@
       "level": "Undergraduate",
       "description": "Cat. II Engineering decisions can affect the environment on local and global scales. This course will introduce students to concepts that will make them aware of the ramifications of their engineering decisions, and is intended for engineering students of all disciplines. Specific topics the course will cover include: environmental issues, waste minimization, energy conservation, water conservation and reuse, regulations (OSHA, TSCA, RCRA, etc.), lifecycle assessment, risk assessment, sustainability, design for the environment, and environmental impact statements. Energy and mass balances will be applied to activities that impact the environment. Instruction will be provided through lectures, practitioner seminars, and a term project. Intended audience: all engineering majors desiring a general knowledge of the environmental impacts of engineering decisions. Recommended background: elementary college chemistry; second year students. This course will be offered in 2020-21, and in alternating years thereafter.",
       "sections": [
-        {"id":"ES 2800-D01","code":"D01","type":"lecture","status":"open","enrolled":49,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["John Bergendahl"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Unity Hall 520"}]}
+        {"id":"ES 2800-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":50,"capacity":50,"waitlist":{"taken":0,"capacity":20},"instructors":["John Bergendahl"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Unity Hall 520"}]}
       ],
       "options": [
         ["ES 2800-D01"]
@@ -3880,8 +3880,8 @@
       "level": "Undergraduate",
       "description": "Cat. I This course introduces the student to the phenomena of diffusion and mass transfer. These occur in processes during which a change in chemical composition of one or more phases occurs. Diffusion and mass transfer can take place in living systems, in the environment, and in chemical processes. This course will show how to handle quantitative calculations involving diffusion and/or mass transfer, including design of process equipment. Topics may include: fundamentals of diffusional transport, diffusion in thin films; unsteady diffusion; diffusion in solids; convective mass transfer; dispersion; transport in membranes; diffusion with chemical reaction; simultaneous heat and mass transfer; selected mass transfer operations such as absorption, drying, humidification, extraction, crystallization, adsorption, etc. Recommended background: fundamentals of chemical thermodynamics, fluid flow and heat transfer; ordinary differential equations (MA 2051 or equivalent).",
       "sections": [
-        {"id":"ES 3002-DD01","code":"DD01","type":"discussion","status":"open","enrolled":32,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Nikolaos Kazantzis"],"delivery":"online-sync","meetings":[{"days":["Wed"],"start":540,"end":590,"location":"Online-synchronous"}]},
-        {"id":"ES 3002-DL01","code":"DL01","type":"lecture","status":"open","enrolled":32,"capacity":60,"waitlist":{"taken":0,"capacity":15},"instructors":["Nikolaos Kazantzis"],"delivery":"online-sync","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Online-synchronous"}]}
+        {"id":"ES 3002-DD01","code":"DD01","type":"discussion","status":"open","enrolled":33,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Nikolaos Kazantzis"],"delivery":"online-sync","meetings":[{"days":["Wed"],"start":540,"end":590,"location":"Online-synchronous"}]},
+        {"id":"ES 3002-DL01","code":"DL01","type":"lecture","status":"open","enrolled":33,"capacity":60,"waitlist":{"taken":0,"capacity":15},"instructors":["Nikolaos Kazantzis"],"delivery":"online-sync","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Online-synchronous"}]}
       ],
       "options": [
         ["ES 3002-DD01","ES 3002-DL01"]
@@ -3895,8 +3895,8 @@
       "level": "Undergraduate",
       "description": "Cat. I This course presents the fundamentals of heat transfer in the three modes of conduction, convection, and radiation. Topics include steady-state and transient heat conduction, forced external and internal convection, natural convection, heat exchanger analysis, radiation properties, and radiative exchange between surfaces. Recommended background: knowledge of thermodynamics, fluid mechanics, and ordinary differential equations (ES 3001, ES 3004, and MA 2051) or equivalents.",
       "sections": [
-        {"id":"ES 3003-DD01","code":"DD01","type":"discussion","status":"open","enrolled":74,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["Vahid Attari"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":530,"location":"Innovation Studio 203 Active Learning Classroom South / Innovation Studio 205 Active Learning Classroom North"}]},
-        {"id":"ES 3003-DL01","code":"DL01","type":"lecture","status":"open","enrolled":74,"capacity":90,"waitlist":{"taken":0,"capacity":20},"instructors":["Vahid Attari"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":480,"end":590,"location":"Innovation Studio 203 Active Learning Classroom South / Innovation Studio 205 Active Learning Classroom North"}]}
+        {"id":"ES 3003-DD01","code":"DD01","type":"discussion","status":"open","enrolled":75,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["Vahid Attari"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":530,"location":"Innovation Studio 203 Active Learning Classroom South / Innovation Studio 205 Active Learning Classroom North"}]},
+        {"id":"ES 3003-DL01","code":"DL01","type":"lecture","status":"open","enrolled":75,"capacity":90,"waitlist":{"taken":0,"capacity":20},"instructors":["Vahid Attari"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":480,"end":590,"location":"Innovation Studio 203 Active Learning Classroom South / Innovation Studio 205 Active Learning Classroom North"}]}
       ],
       "options": [
         ["ES 3003-DD01","ES 3003-DL01"]
@@ -3910,8 +3910,8 @@
       "level": "Undergraduate",
       "description": "Cat. I A study of the fundamental laws of statics, kinematics, and dynamics applied to fluid mechanics. The course will include fluid properties, conservation of mass, momentum, and energy as applied to real and ideal fluids. Laminar and turbulent flows, fluid resistance, and basic boundary layer theory will also be considered. Recommended background: basic physics, basic differential equations, and vectors.",
       "sections": [
-        {"id":"ES 3004-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":70,"capacity":70,"waitlist":{"taken":4,"capacity":20},"instructors":["Fiona Zoutendyk"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":840,"end":890,"location":"Higgins Labs 116"}]},
-        {"id":"ES 3004-D02","code":"D02","type":"lecture","status":"open","enrolled":37,"capacity":70,"waitlist":{"taken":0,"capacity":15},"instructors":["Alireza Nejad"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":720,"end":770,"location":"Fuller Labs PHU Perreault Hall - Upper Section"}]}
+        {"id":"ES 3004-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":70,"capacity":70,"waitlist":{"taken":3,"capacity":20},"instructors":["Fiona Zoutendyk"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":840,"end":890,"location":"Higgins Labs 116"}]},
+        {"id":"ES 3004-D02","code":"D02","type":"lecture","status":"open","enrolled":38,"capacity":70,"waitlist":{"taken":0,"capacity":15},"instructors":["Alireza Nejad"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":720,"end":770,"location":"Fuller Labs PHU Perreault Hall - Upper Section"}]}
       ],
       "options": [
         ["ES 3004-D01"],
@@ -3984,7 +3984,7 @@
       "level": "Undergraduate",
       "description": "The course will cover the theoretical and practical applications of investments. Within this context, students will review various approaches used in the valuation of stocks, bonds, and derivative securities. Students are expected to master both the theoretical constructs of investments and their application to current industry practice. Topics covered include portfolio and diversification theory, short-term investments, long-term investments, investment banking, security trading, international investing, mutual funds versus ETFs, basic derivatives such as stock options and futures contracts, and government and corporate bonds. By the end of the course, students will be proficient in recommending appropriate asset mixes to achieve clients’ investment goals and monitoring the performance of these assets relative to expectations, benchmarks, and overall market behavior. Recommended background: Knowledge of Finance fundamentals (equivalent to that in FIN 2070)",
       "sections": [
-        {"id":"FIN 331X-D01","code":"D01","type":"lecture","status":"open","enrolled":15,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Eugene Okyere-Yeboah"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Innovation Studio 105 Active Learning Classroom"}]}
+        {"id":"FIN 331X-D01","code":"D01","type":"lecture","status":"open","enrolled":14,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Eugene Okyere-Yeboah"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Innovation Studio 105 Active Learning Classroom"}]}
       ],
       "options": [
         ["FIN 331X-D01"]
@@ -4128,7 +4128,7 @@
       "level": "Graduate",
       "description": "This class is intended to provide an engineer with the basic understanding of various combustion phenomena. It will begin by covering fundamental governing equations for reacting flow, chemical kinetics, and mechanisms of hydrocarbon oxidation. The theory of deflagrations and detonations will be studied. The course will touch briefly on themes of combustion diagnostics, environmental issues, and power generation. Emphasis will also be given on the recent research interest on micro-scale combustion applications. The primary goal of the class is to provide students with tools and understanding to solve the basic problems in combustion and to enable them to read and understand the literature in this broad field of study.",
       "sections": [
-        {"id":"FP 580-S01","code":"S01","type":"lecture","title":"SP: Combustion","status":"open","enrolled":6,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Ali Rangwala"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
+        {"id":"FP 580-S01","code":"S01","type":"lecture","title":"SP: Combustion","status":"open","enrolled":7,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Ali Rangwala"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
         {"id":"FP 580-S02","code":"S02","type":"lecture","title":"SP: Combustion","status":"open","enrolled":5,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Ali Rangwala"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":840,"end":1010,"location":"Gateway Park 2 Room 1226"}]}
       ],
       "options": [
@@ -4534,7 +4534,7 @@
       "level": "Graduate",
       "description": "The purpose of this zero credit course is to familiarize pre-doctoral and postdoctoral trainees with basic ethical issues in research confronting scientists and engineers. The course includes five lectures and five student-led discussion sessions on topics such as experimental design best practices, research involving animal subjects, authorship, and research misconduct. Student learning will be assessed through in-class formative assessments as well as small group presentations during the discussion sessions. The course is recommended for all graduate students and postdocs who are engaged in research and will be offered in 2018 and each year thereafter.",
       "sections": [
-        {"id":"ID 500-S01","code":"S01","type":"lecture","status":"open","enrolled":8,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Rory Flinn"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":660,"end":710,"location":"Stratton Hall 301"}]}
+        {"id":"ID 500-S01","code":"S01","type":"lecture","status":"open","enrolled":9,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Rory Flinn"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":660,"end":710,"location":"Stratton Hall 301"}]}
       ],
       "options": [
         ["ID 500-S01"]
@@ -4707,7 +4707,7 @@
       "level": "Graduate",
       "description": "Tangible and embodied interaction sees humans at the center of the designed experience . A number of systems continue to emerge to immerse the body into a system, such as virtual reality, augmented reality, mixed reality, alternative controls in the forms of guitars or cockpits, sewing machines, mobile phones and technologies, and even more . Through a combination of traditional lecture, literature review, and hands-on work, students will learn to critically evaluate different alternatives, build prototype systems, and design comparative evaluations to test the effectiveness of various techniques . Students will be expected to implement several techniques as part of this course.",
       "sections": [
-        {"id":"IMGD 5100-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":24,"waitlist":{"taken":0,"capacity":5},"instructors":["Mali Ghajargar"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":840,"end":1010,"location":"Unity Hall 235 IMGD Lab"}]}
+        {"id":"IMGD 5100-S01","code":"S01","type":"lecture","status":"open","enrolled":13,"capacity":24,"waitlist":{"taken":0,"capacity":5},"instructors":["Mali Ghajargar"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":840,"end":1010,"location":"Unity Hall 235 IMGD Lab"}]}
       ],
       "options": [
         ["IMGD 5100-S01"]
@@ -4823,14 +4823,14 @@
       "level": "Undergraduate",
       "description": "Cat. I This course provides an introduction to series, parametric curves and vector algebra. Topics covered include: numerical methods, indeterminate forms, improper integrals, sequences, Taylor’s theorem with remainder, convergence of series and power series, polar coordinates, parametric curves and vector algebra. Recommended background: MA 1022. Although the course will make use of computers, no programming experience is assumed.",
       "sections": [
-        {"id":"MA 1023-DD01","code":"DD01","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":530,"location":"Stratton Hall 205"}]},
+        {"id":"MA 1023-DD01","code":"DD01","type":"discussion","status":"closed","enrolled":31,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":530,"location":"Stratton Hall 205"}]},
         {"id":"MA 1023-DD02","code":"DD02","type":"discussion","status":"closed","enrolled":31,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":540,"end":590,"location":"Stratton Hall 205"}]},
         {"id":"MA 1023-DD03","code":"DD03","type":"discussion","status":"closed","enrolled":32,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Stratton Hall 205"}]},
-        {"id":"MA 1023-DL01","code":"DL01","type":"lecture","status":"closed","enrolled":61,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Higgins Labs 218 Discovery Classroom"}]},
+        {"id":"MA 1023-DL01","code":"DL01","type":"lecture","status":"closed","enrolled":62,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Higgins Labs 218 Discovery Classroom"}]},
         {"id":"MA 1023-DL02","code":"DL02","type":"lecture","status":"closed","enrolled":32,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Marcel Blais"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":780,"end":830,"location":"Salisbury Labs 104"}]},
         {"id":"MA 1023-DX02","code":"DX02","type":"lab","status":"open","enrolled":34,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Thu"],"start":840,"end":890,"location":"Stratton Hall 116 Computer Lab"}]},
         {"id":"MA 1023-DX03","code":"DX03","type":"lab","status":"open","enrolled":27,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Thu"],"start":900,"end":950,"location":"Stratton Hall 116 Computer Lab"}]},
-        {"id":"MA 1023-DX04","code":"DX04","type":"lab","status":"closed","enrolled":32,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Thu"],"start":960,"end":1010,"location":"Stratton Hall 116 Computer Lab"}]}
+        {"id":"MA 1023-DX04","code":"DX04","type":"lab","status":"closed","enrolled":33,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Thu"],"start":960,"end":1010,"location":"Stratton Hall 116 Computer Lab"}]}
       ],
       "options": [
         ["MA 1023-DD01","MA 1023-DL01","MA 1023-DX02"],
@@ -5027,7 +5027,7 @@
       "sections": [
         {"id":"MA 2051-DD02","code":"DD02","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":600,"end":650,"location":"Stratton Hall 202"}]},
         {"id":"MA 2051-DD03","code":"DD03","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":660,"end":710,"location":"Stratton Hall 205"}]},
-        {"id":"MA 2051-DD05","code":"DD05","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"Stratton Hall 205"}]},
+        {"id":"MA 2051-DD05","code":"DD05","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"Stratton Hall 205"}]},
         {"id":"MA 2051-DD06","code":"DD06","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":600,"end":650,"location":"Fuller Labs 311"}]},
         {"id":"MA 2051-DD07","code":"DD07","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":900,"end":950,"location":"Stratton Hall 205"}]},
         {"id":"MA 2051-DD10","code":"DD10","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":720,"end":770,"location":"Stratton Hall 205"}]},
@@ -5035,7 +5035,7 @@
         {"id":"MA 2051-DD12","code":"DD12","type":"discussion","status":"closed","enrolled":35,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Sam Walcott"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":720,"end":770,"location":"Fuller Labs 311"}]},
         {"id":"MA 2051-DD13","code":"DD13","type":"discussion","status":"open","enrolled":25,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue"],"start":840,"end":890,"location":"Stratton Hall 313"}]},
         {"id":"MA 2051-DD14","code":"DD14","type":"discussion","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue"],"start":900,"end":950,"location":"Stratton Hall 313"}]},
-        {"id":"MA 2051-DL01","code":"DL01","type":"lecture","status":"open","enrolled":89,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Salisbury Labs 115 Kinnicutt Hall"}]},
+        {"id":"MA 2051-DL01","code":"DL01","type":"lecture","status":"open","enrolled":88,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Salisbury Labs 115 Kinnicutt Hall"}]},
         {"id":"MA 2051-DL02","code":"DL02","type":"lecture","status":"open","enrolled":89,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":840,"end":890,"location":"Atwater Kent 116 Newell Hall"}]},
         {"id":"MA 2051-DL03","code":"DL03","type":"lecture","status":"closed","enrolled":71,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Sam Walcott"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Atwater Kent 219"}]},
         {"id":"MA 2051-DL04","code":"DL04","type":"lecture","status":"open","enrolled":37,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":960,"end":1010,"location":"Kaven Hall 116"}]}
@@ -5371,7 +5371,7 @@
       "level": "Graduate",
       "description": "This course develops mathematical techniques used in the engineering disciplines. Preliminary concepts will be reviewed as necessary, including vector spaces, matrices and eigen values. The principal topics covered will include vector calculus, Fourier transforms, fast Fourier transforms and Laplace transformations. Applications of these techniques for the solution of boundary value and initial value problems will be given. The problems treated and solved in this course are typical of those seen in applications and include problems of heat conduction, mechanical vibrations and wave propagation. Prerequisite: A knowledge of ordinary differential equations, linear algebra and multivariable calculus is assumed.)",
       "sections": [
-        {"id":"MA 501-S01","code":"S01","type":"lecture","status":"open","enrolled":13,"capacity":30,"waitlist":{"taken":10,"capacity":20},"instructors":["Jeffrey Barden"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"MA 501-S01","code":"S01","type":"lecture","status":"open","enrolled":13,"capacity":30,"waitlist":{"taken":11,"capacity":20},"instructors":["Jeffrey Barden"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["MA 501-S01"]
@@ -5485,7 +5485,7 @@
       "level": "Graduate",
       "description": "Statistical Methods for Machine Learning surveys the statistical methods most useful in machine learning applications. Topics covered include predictive modeling methods, including multiple linear regression, and time series, data dimension reduction, discrimination and classification methods, clustering methods, and committee methods. Students will implement these methods using statistical software. Prerequisites: DS 5002/MA 517, Statistics at the level of MA 2611 and MA 2612 and linear algebra at the level of MA 2071.",
       "sections": [
-        {"id":"MA 543-S02","code":"S02","type":"lecture","status":"open","enrolled":14,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
+        {"id":"MA 543-S02","code":"S02","type":"lecture","status":"open","enrolled":15,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Fatemeh Emdad"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Thu"],"start":960,"end":1130,"location":"Unity Hall 400"}]}
       ],
       "options": [
         ["MA 543-S02"]
@@ -5578,8 +5578,8 @@
       "level": "Undergraduate",
       "description": "Cat. II In typical mathematics courses, students learn principles and techniques by solving many short and specially prepared problems. They rarely gain experience in formulating and solving mathematical equations that apply to real life engineering problems. This course will give students this type of applied mathematical experience. The course emphasizes the application of basic laws of nature as they apply to differential elements which lead to differential equations that need to be solved; all of these ideas are used in higher level engineering science courses such as fluid mechanics, heat transfer, elasticity, etc. Emphasis will be placed on understanding the physical concepts in a problem, selecting appropriate differential elements, developing differential equations, and finding ways to solve these equations. Limitations on the mathematical solutions due to assumptions made will be considered. Recommended background: Ordinary Differential Equations (MA 2051), statics (ES 2501), dynamics (ES 2503). This course will be offered in 2020-21, and in alternating years thereafter.",
       "sections": [
-        {"id":"ME 3501-DD01","code":"DD01","type":"discussion","status":"open","enrolled":24,"capacity":40,"waitlist":{"taken":0,"capacity":0},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Higgins Labs 154"}]},
-        {"id":"ME 3501-DL01","code":"DL01","type":"lecture","status":"open","enrolled":24,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Higgins Labs 154"}]}
+        {"id":"ME 3501-DD01","code":"DD01","type":"discussion","status":"open","enrolled":23,"capacity":40,"waitlist":{"taken":0,"capacity":0},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":950,"location":"Higgins Labs 154"}]},
+        {"id":"ME 3501-DL01","code":"DL01","type":"lecture","status":"open","enrolled":23,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Yuxiang (Shawn) Liu"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":840,"end":950,"location":"Higgins Labs 154"}]}
       ],
       "options": [
         ["ME 3501-DD01","ME 3501-DL01"]
@@ -5792,7 +5792,7 @@
       "level": "Graduate",
       "description": "ME 528/RBE 501 Robot Dynamics (3 Credits) Foundations and principles of robot dynamics. Topics include system modeling including dynamical modeling of serial arm robots using Newton and Lagrange’s techniques, dynamical modeling of mobile robots, introduction to dynamics-based robot control, as well as advanced techniques for serial arm forward kinematics, trajectory planning, singularity and manipulability, and vision-based control. In addition, dynamic simulation techniques will be covered to apply the concepts learned using realistic simulators. An end of term team project would allow students to apply mastery of the subject to real-world robotic platforms. Prerequisites: RBE 500 or equivalent",
       "sections": [
-        {"id":"ME 528-S02","code":"S02","type":"lecture","status":"open","enrolled":25,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Gregory Fischer"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":960,"end":1130,"location":"Fuller Labs 311"}]}
+        {"id":"ME 528-S02","code":"S02","type":"lecture","status":"open","enrolled":26,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Gregory Fischer"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":960,"end":1130,"location":"Fuller Labs 311"}]}
       ],
       "options": [
         ["ME 528-S02"]
@@ -6093,7 +6093,7 @@
       "level": "Graduate",
       "description": "This course provides students with the knowledge and skills to design, develop, and use business dashboards for monitoring organizational performance and making data-driven decisions. On the technical side, students will learn and apply business intelligence software to organize, represent, and analyze data about customers, products, sales, marketing, operations, and financials. They will learn to create strategic, operational, and analytical dashboards displaying key performance indicators (KPIs) for managerial decision-making. On the business side, students will learn the connections between business strategy and plans, the KPIs that measure performance compared to those plans, and how to use dashboards to manage organizational performance. Students will also learn the technical and managerial challenges of creating and deploying these business intelligence best practices so that organizations gain value from their data. The course includes business cases and hands-on analyses of business data. It is designed for any student interested in learning about data-driven business performance management, including students whose primary focus is Business Management, Data Science, IT, Marketing, or Operations.",
       "sections": [
-        {"id":"MIS 584-S02","code":"S02","type":"lecture","status":"open","enrolled":43,"capacity":50,"waitlist":{"taken":0,"capacity":15},"instructors":["Nima Kordzadeh"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"MIS 584-S02","code":"S02","type":"lecture","status":"open","enrolled":44,"capacity":50,"waitlist":{"taken":0,"capacity":15},"instructors":["Nima Kordzadeh"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["MIS 584-S02"]
@@ -6163,7 +6163,7 @@
       "level": "Graduate",
       "description": "The rapid evolution of technology has led to increasingly well-informed buyers who are connected, communicative, and more in control than ever. This course discusses digital technologies and their impact on the marketing mix, branding, communication strategies, and distribution channels. Emphasis is placed on contemporary topics that face today’s marketing managers – with a focus on how social media can be employed to build brands, conduct business, support causes, rally the masses, and create and maintain customer relationships. Students who have previously taken MKT 565 (Digital Marketing) or MKT 598 (Special Topics: Social Media Marketing) cannot earn credit for taking MKT 565 (Digital and Social Media Marketing).",
       "sections": [
-        {"id":"MKT 565-S01","code":"S01","type":"lecture","status":"open","enrolled":7,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Lisa Paglia"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Salisbury Labs 305"}]}
+        {"id":"MKT 565-S01","code":"S01","type":"lecture","status":"open","enrolled":8,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Lisa Paglia"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":1080,"end":1250,"location":"Salisbury Labs 305"}]}
       ],
       "options": [
         ["MKT 565-S01"]
@@ -6255,7 +6255,7 @@
       "level": "Graduate",
       "description": "This two-course sequence imparts computational skills, particularly those involving matrices, to deepen understanding of mathematical structure and methods of proof; it also includes discussion on a variety of applications of the material developed, including linear optimization. Topics in this sequence may include systems of linear equations, vector spaces, linear independence, bases, linear transformations, determinants, eigenvalues and eigenvectors, systems of linear inequalities, linear programming problems, basic solutions, duality and game theory. Applications may include economic models, computer graphics, least squares approximation, systems of differential equations, graphs and networks, and Markov processes.",
       "sections": [
-        {"id":"MME 527-S01","code":"S01","type":"lecture","status":"open","enrolled":3,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Arthur Heinricher"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"MME 527-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["Arthur Heinricher"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["MME 527-S01"]
@@ -6861,7 +6861,7 @@
       "level": "Graduate",
       "description": "This course focuses on the data-driven decision-making that matches supply to demand in an organization and its supply chain, emphasizing the strategic impact of operations on competitiveness and sustainability. Emergent technologies are explored as opportunities for innovation. Descriptive, predictive, and prescriptive analytical techniques are introduced to structure and evaluate key operational decisions. Skills required to model a system’s operations, to address uncertainty and mitigate risk, to effectively evaluate resource needs, to integrate components into a coordinated system, and to efficiently develop and manage capacity and inventory are honed during the course.",
       "sections": [
-        {"id":"OIE 501-S01","code":"S01","type":"lecture","status":"open","enrolled":17,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Sara Saberi"],"delivery":"hybrid","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":1080,"end":1250,"location":"Salisbury Labs 411"}]}
+        {"id":"OIE 501-S01","code":"S01","type":"lecture","status":"open","enrolled":18,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Sara Saberi"],"delivery":"hybrid","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue"],"start":1080,"end":1250,"location":"Salisbury Labs 411"}]}
       ],
       "options": [
         ["OIE 501-S01"]
@@ -6903,7 +6903,7 @@
       "level": "Graduate",
       "description": "The environmental implications and responsibilities of organizations begin at an organization’s boundaries with management of their operations, but also extend to incorporate interorganizational relationships and networks, the supply chain. We will investigate the practice and theory of sustainable supply chains and operations management in organizations throughout the world. This course is intended to provide students with understanding the intra- and interorganizational implications of environmental sustainability practices and policies. The role of organizational supply chain management functions, activities, tools and methods and their relationship to the natural environment will be introduced and discussed. The goals are for students to grasp the scope of general supply chain/operations management and environmental sustainability as they relate to the firm; to be able to relate to the manners in which management may respond and collaborate internally and with suppliers, customers, and various other stakeholders influencing and influenced by operational and supply chain activities from practical and theoretical case studies; able to evaluate various factors and understand tradeoffs in management decisions as they pertain to environmental supply chain management.",
       "sections": [
-        {"id":"OIE 549-S01","code":"S01","type":"lecture","title":"Sustainable Supply Chain and Operations Management","status":"open","enrolled":11,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Joseph Sarkis"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"OIE 549-S01","code":"S01","type":"lecture","title":"Sustainable Supply Chain and Operations Management","status":"open","enrolled":12,"capacity":60,"waitlist":{"taken":0,"capacity":10},"instructors":["Joseph Sarkis"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["OIE 549-S01"]
@@ -6948,9 +6948,9 @@
         {"id":"PH 1120-DD01","code":"DD01","type":"discussion","status":"closed","enrolled":34,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":900,"end":950,"location":"Olin Hall 126"}]},
         {"id":"PH 1120-DD03","code":"DD03","type":"discussion","status":"closed","enrolled":34,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":660,"end":710,"location":"Olin Hall 126"}]},
         {"id":"PH 1120-DD04","code":"DD04","type":"discussion","status":"closed","enrolled":34,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":720,"end":770,"location":"Olin Hall 126"}]},
-        {"id":"PH 1120-DD05","code":"DD05","type":"discussion","status":"open","enrolled":33,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":780,"end":830,"location":"Olin Hall 126"}]},
+        {"id":"PH 1120-DD05","code":"DD05","type":"discussion","status":"closed","enrolled":34,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":780,"end":830,"location":"Olin Hall 126"}]},
         {"id":"PH 1120-DD06","code":"DD06","type":"discussion","status":"closed","enrolled":34,"capacity":34,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":840,"end":890,"location":"Olin Hall 126"}]},
-        {"id":"PH 1120-DL01","code":"DL01","type":"lecture","status":"open","enrolled":169,"capacity":170,"waitlist":{"taken":0,"capacity":0},"instructors":["Snehalata Kadam"],"delivery":"in-person","meetings":[{"days":["Mon","Wed","Fri"],"start":900,"end":950,"location":"Olin Hall 107"}]},
+        {"id":"PH 1120-DL01","code":"DL01","type":"lecture","status":"closed","enrolled":170,"capacity":170,"waitlist":{"taken":0,"capacity":0},"instructors":["Snehalata Kadam"],"delivery":"in-person","meetings":[{"days":["Mon","Wed","Fri"],"start":900,"end":950,"location":"Olin Hall 107"}]},
         {"id":"PH 1120-DS01","code":"DS01","type":"lecture","status":"open","enrolled":108,"capacity":110,"waitlist":{"taken":0,"capacity":0},"instructors":["TJ Noviello"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":540,"end":650,"location":"Unity Hall 400"}]},
         {"id":"PH 1120-DS01-Multipurpose","code":"DS01-Multipurpose","type":"discussion","status":"open","enrolled":108,"capacity":110,"waitlist":{"taken":0,"capacity":0},"instructors":["TJ Noviello"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":540,"end":590,"location":"Fuller Labs PHU Perreault Hall - Upper Section"}]},
         {"id":"PH 1120-DS02","code":"DS02","type":"lecture","status":"open","enrolled":32,"capacity":110,"waitlist":{"taken":0,"capacity":0},"instructors":["Izabela Stroe"],"delivery":"in-person","meetings":[{"days":["Tue","Fri"],"start":540,"end":650,"location":"Unity Hall 400"}]},
@@ -6959,7 +6959,7 @@
         {"id":"PH 1120-DX02","code":"DX02","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":660,"end":770,"location":"Olin Hall 208 Physics Lab"}]},
         {"id":"PH 1120-DX03","code":"DX03","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":890,"location":"Olin Hall 208 Physics Lab"}]},
         {"id":"PH 1120-DX04","code":"DX04","type":"lab","status":"closed","enrolled":24,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":900,"end":1010,"location":"Olin Hall 208 Physics Lab"}]},
-        {"id":"PH 1120-DX05","code":"DX05","type":"lab","status":"open","enrolled":22,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":540,"end":650,"location":"Olin Hall 208 Physics Lab"}]},
+        {"id":"PH 1120-DX05","code":"DX05","type":"lab","status":"open","enrolled":23,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":540,"end":650,"location":"Olin Hall 208 Physics Lab"}]},
         {"id":"PH 1120-DX06","code":"DX06","type":"lab","status":"closed","enrolled":25,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":770,"location":"Olin Hall 208 Physics Lab"}]},
         {"id":"PH 1120-DX07","code":"DX07","type":"lab","status":"open","enrolled":18,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":900,"end":1010,"location":"Olin Hall 208 Physics Lab"}]},
         {"id":"PH 1120-DX08","code":"DX08","type":"lab","status":"open","enrolled":16,"capacity":24,"waitlist":{"taken":0,"capacity":0},"instructors":["Veneta Tountcheva"],"delivery":"in-person","meetings":[{"days":["Thu"],"start":540,"end":650,"location":"Olin Hall 208 Physics Lab"}]},
@@ -7081,7 +7081,7 @@
       "level": "Undergraduate",
       "description": "Cat I This course introduces the ambient atmospheric and space environments encountered by aerospace vehicles. Topics include: the sun and solar activity; the solar wind; planetary magnetospheres; planetary atmospheres; radiation environments; galactic cosmic rays; meteoroids; and space debris. Recommended background: mechanics (PH1110 / 1111 or equivalent), electromagnetism (PH 1120 / 1121 or equivalent), and ordinary differential equations (MA 2051 or equivalent).",
       "sections": [
-        {"id":"PH 2550-D01","code":"D01","type":"lecture","status":"open","enrolled":155,"capacity":180,"waitlist":{"taken":0,"capacity":30},"instructors":["Hektor Kashuri"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Olin Hall 107"}]}
+        {"id":"PH 2550-D01","code":"D01","type":"lecture","status":"open","enrolled":156,"capacity":180,"waitlist":{"taken":0,"capacity":30},"instructors":["Hektor Kashuri"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":600,"end":650,"location":"Olin Hall 107"}]}
       ],
       "options": [
         ["PH 2550-D01"]
@@ -7483,7 +7483,7 @@
       "level": "Graduate",
       "description": "ME 528/RBE 501 Robot Dynamics (3 Credits) Foundations and principles of robot dynamics. Topics include system modeling including dynamical modeling of serial arm robots using Newton and Lagrange’s techniques, dynamical modeling of mobile robots, introduction to dynamics-based robot control, as well as advanced techniques for serial arm forward kinematics, trajectory planning, singularity and manipulability, and vision-based control. In addition, dynamic simulation techniques will be covered to apply the concepts learned using realistic simulators. An end of term team project would allow students to apply mastery of the subject to real-world robotic platforms. Prerequisites: RBE 500 or equivalent",
       "sections": [
-        {"id":"RBE 501-S02","code":"S02","type":"lecture","status":"open","enrolled":25,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Gregory Fischer"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":960,"end":1130,"location":"Fuller Labs 311"}]}
+        {"id":"RBE 501-S02","code":"S02","type":"lecture","status":"open","enrolled":26,"capacity":40,"waitlist":{"taken":0,"capacity":10},"instructors":["Gregory Fischer"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":960,"end":1130,"location":"Fuller Labs 311"}]}
       ],
       "options": [
         ["RBE 501-S02"]
@@ -7497,7 +7497,7 @@
       "level": "Graduate",
       "description": "This course demonstrates the synergy between the control theory and robotics through applications and provides an in-depth coverage of control of manipulators and mobile robots. Topics include linearization, state space modeling and control of linear and nonlinear systems, feedback control, Lyapunov stability analysis of nonlinear control systems, set-point control, trajectory and motion control, compliance and force control, impedance control, adaptive robot control, robust control, and other advanced control topics. Course projects will emphasize simulation and practical implementation of control systems for robotic applications. (Prerequisites: RBE 500 or equivalent, Linear algebra; Differential equations; Linear systems and control theory as in ECE 504 or consent of the instructor)",
       "sections": [
-        {"id":"RBE 502-S01","code":"S01","type":"lecture","status":"open","enrolled":20,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Akin Tatoglu"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
+        {"id":"RBE 502-S01","code":"S01","type":"lecture","status":"open","enrolled":21,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Akin Tatoglu"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
         {"id":"RBE 502-S02","code":"S02","type":"lecture","status":"open","enrolled":25,"capacity":60,"waitlist":{"taken":0,"capacity":40},"instructors":["Giovanni Pittiglio"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Goddard Hall 227 Classroom"}]}
       ],
       "options": [
@@ -7657,7 +7657,7 @@
       "level": "Graduate",
       "description": "Arranged by individual faculty with special expertise, these courses survey fundamentals in areas that are not covered by the regular Robotics Engineering course offerings. Exact course descriptions are disseminated by the Robotics Engineering Program well in advance of the offering. (Prerequisite: Consent of instructor.)",
       "sections": [
-        {"id":"RBE 595-S01","code":"S01","type":"lecture","title":"ST: LLMs for Human-Robot Interaction","status":"open","enrolled":8,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Fiona Yuan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Higgins Labs 154"}]},
+        {"id":"RBE 595-S01","code":"S01","type":"lecture","title":"ST: LLMs for Human-Robot Interaction","status":"open","enrolled":7,"capacity":20,"waitlist":{"taken":0,"capacity":10},"instructors":["Fiona Yuan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Higgins Labs 154"}]},
         {"id":"RBE 595-S03","code":"S03","type":"lecture","title":"ST: Advanced Robot Navigation","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["James Brodovsky"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[],"description":"In recent years, robots have become part of our everyday lives. Leaving the research labs to be part of the common tools of a household, tools such as robotic vacuum cleaners (iRobot, Roomba, Kalorik). pool cleaners (Polaris, Maytronics), lawn mowers (Landroid, LawnBott), and more abound. For navigating safely, these robots need the ability to localize themselves autonomously using their onboard sensors. Potential applications of such systems include the automatic 3D reconstruction, 3D reconstruction of buildings, inspection and simple maintenance tasks, metric exploitation, surveillance of public places as well as in search and rescue systems. In this course, we will dive deep into teh curent techniques for 3D localization, mapping and navigation that are suitable for robtoic applications. Required prerequisites: RBE 501, RBE 502"}
       ],
       "options": [
@@ -7824,7 +7824,7 @@
       "description": "Systems Engineering is a multifaceted discipline, involving human, organizational, and various technical variables that work together to create complex systems. This course is an introduction and overview of the methods and disciplines that systems engineers use to define, develop, and deploy systems. It includes specific integrated examples, projects, and team building exercises to aid in understanding and appreciating fundamental principles. Topics covered include; Introduction to Systems Engineering; Requirements Development; Functional Analysis and Requirements Allocation; System Architecture and System Design; Integration, Verification and Validation; Trade Studies; Systems Analysis, Modeling and Simulation; Specialty Engineering; Risk Management; and Technical Planning and Management. (Prerequisite: an undergraduate degree in engineering or science, or permission of the instructor.)",
       "sections": [
         {"id":"SYS 501-LS01","code":"LS01","type":"lecture","status":"open","enrolled":2,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Beth Wilson"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]},
-        {"id":"SYS 501-S01","code":"S01","type":"lecture","status":"open","enrolled":27,"capacity":30,"waitlist":{"taken":11,"capacity":20},"instructors":["Christopher Piccirillo"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"SYS 501-S01","code":"S01","type":"lecture","status":"open","enrolled":27,"capacity":30,"waitlist":{"taken":10,"capacity":20},"instructors":["Christopher Piccirillo"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["SYS 501-LS01"],
@@ -7853,7 +7853,7 @@
       "level": "Graduate",
       "description": "Systems engineers interact with professionals from many different disciplines. This course supports the Systems Engineer with essential knowledge and skills related to the SEBoK (Systems Engineering Body of Knowledge) technical management functions. These include motivation, conflict, risk management, team dynamics, leadership, communication, and organizational culture to support the modern systems engineer. Understanding how to manage and lead more effectively in professional team environments requires essential skill sets and knowledge as well as proficiency with current AI tools. You will emerge with a much more enlightened understanding and practice of systems management and leadership. Credit cannot be given for both SYS 579S and SYS 503.",
       "sections": [
-        {"id":"SYS 503-LS01","code":"LS01","type":"lecture","status":"open","enrolled":9,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Larry Mallak"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]}
+        {"id":"SYS 503-LS01","code":"LS01","type":"lecture","status":"open","enrolled":10,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Larry Mallak"],"delivery":"online-async","dates":{"start":"2027-04-12","end":"2027-06-25"},"meetings":[]}
       ],
       "options": [
         ["SYS 503-LS01"]
@@ -7909,7 +7909,7 @@
       "level": "Graduate",
       "description": "Model-based systems engineering (MBSE) formalizes the practice of systems engineering through the use of models. This course is intended to answer the why, what and how of MBSE. The course provides background and motivation for transitioning to MBSE from a document centric approach to systems engineering. The course provides a foundation for MBSE by first introducing SysML as a descriptive language for modeling systems in terms of their requirements, structure, behavior, and parametric constraints. The course then introduces the Object-Oriented Systems Engineering Method (OOSEM) as a method for applying SysML to support the specification, architecture design, analysis, and verification of complex systems. A systems modeling tool is also introduced and used throughout the course. Applying MBSE on class projects help the student to grasp the fundamentals. This course is expected to provide the foundations of the systems modeling language, method, and tool to enable the student to get started with MBSE on real projects. (Prerequisite: SYS 501 Concepts of Systems Engineering)",
       "sections": [
-        {"id":"SYS 521-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":20,"waitlist":{"taken":0,"capacity":20},"instructors":["Daniel Durkin"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"SYS 521-S01","code":"S01","type":"lecture","status":"open","enrolled":3,"capacity":20,"waitlist":{"taken":0,"capacity":20},"instructors":["Daniel Durkin"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["SYS 521-S01"]
@@ -7923,7 +7923,7 @@
       "level": "Graduate",
       "description": "Systems Thinking provides an arsenal of tools that enable program managers and systems engineers to better identify, understand, and control systems, and to improve their performance. In this course, we will study system identification and delineation, causal loops and feedback, system leverage points, delays and oscillations, mental models and unintended consequences, emergent properties, patterns, events, and self- organization, and use these tools to improve the performance of engineering, biological, business, and complex social systems. We will explore great system failures, how they might have been avoided, and how we can learn from them in developing and participating in current systems. Finally, we will learn how systems thinking explains the conflicting behavior of individuals, departments, businesses, and countries.",
       "sections": [
-        {"id":"SYS 540-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":4,"capacity":20},"instructors":["Fred Robinson"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"SYS 540-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":3,"capacity":20},"instructors":["Fred Robinson"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["SYS 540-S01"]
@@ -7937,7 +7937,7 @@
       "level": "Graduate",
       "description": "This course focuses on structured decision analysis for system design and formal risk and opportunity analysis to manage uncertainty throughout the system lifecycle. Students will learn techniques to conduct a trade study and analysis of alternatives using multiple objectives from varied stakeholder perspectives followed by sensitivity analysis. Students will learn how to identify, analyze, characterize, treat, and monitor risks and opportunities including risk mitigation plans and opportunity capture plans. These concepts will be applied to real-world problems.",
       "sections": [
-        {"id":"SYS 544-S01","code":"S01","type":"lecture","status":"open","enrolled":4,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Beth Wilson"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
+        {"id":"SYS 544-S01","code":"S01","type":"lecture","status":"open","enrolled":5,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Beth Wilson"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-04-05"},"meetings":[]}
       ],
       "options": [
         ["SYS 544-S01"]
@@ -8084,7 +8084,7 @@
       "description": "Cat. I (1/12 unit) Introduction to basic rules and individual/team skill development with practical application through game competition.",
       "sections": [
         {"id":"WPE 1011-D01","code":"D01","type":"workshop","status":"open","enrolled":21,"capacity":30,"waitlist":{"taken":0,"capacity":15},"instructors":["Matthew Kelly"],"delivery":"in-person","meetings":[{"days":["Tue","Thu"],"start":840,"end":890,"location":"Athletic Field"}]},
-        {"id":"WPE 1011-D02","code":"D02","type":"workshop","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":15},"instructors":["Christopher Robertson"],"delivery":"in-person","meetings":[{"days":["Mon","Fri"],"start":660,"end":710,"location":"Athletic Field"}]}
+        {"id":"WPE 1011-D02","code":"D02","type":"workshop","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":15},"instructors":["Christopher Robertson"],"delivery":"in-person","meetings":[{"days":["Mon","Fri"],"start":660,"end":710,"location":"Athletic Field"}]}
       ],
       "options": [
         ["WPE 1011-D01"],
@@ -8347,7 +8347,7 @@
       "level": "Undergraduate",
       "description": "Club Sports are activities in various sports and wellness that are organized and recognized by SGA as Class II organizations and open to any undergraduate student. Students who are properly registered in advance for the club activity in their interest area (more information regarding Club Sports can be found at wpi.edu/+techsync) and meet the established criteria for participation by the club as well as by PERA department policy, may be eligible for WPE course credit. Practice and/or competition times vary but are generally in the evenings and weekends. Participating students may incur additional fees for equipment, travel, and/or uniforms",
       "sections": [
-        {"id":"WPE 1224-S01","code":"S01","type":"workshop","status":"open","enrolled":4,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"WPE 1224-S01","code":"S01","type":"workshop","status":"open","enrolled":3,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["WPE 1224-S01"]
@@ -8431,7 +8431,7 @@
       "level": "Undergraduate",
       "description": "For club sports, we have a general statement within the catalog with the listing of the corresponding activity courses: Club Sports are activities in various sports and wellness that are organized and recognized by SGA as Class II organizations and open to any undergraduate student. Students who are properly registered in advance for the club activity in their interest area (more information regarding Club Sports can be found at wpi.edu/+techsync) and meet the established criteria for participation by the club as well as by PERA department policy, may be eligible for WPE course credit. Practice and/or competition times vary but are generally in the evenings and weekends. Participating students may incur additional fees for equipment, travel, and/or uniforms.",
       "sections": [
-        {"id":"WPE 1235-S01","code":"S01","type":"workshop","status":"open","enrolled":2,"capacity":50,"waitlist":{"taken":0,"capacity":0},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"WPE 1235-S01","code":"S01","type":"workshop","status":"open","enrolled":3,"capacity":50,"waitlist":{"taken":0,"capacity":0},"instructors":["Ann McCarron"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["WPE 1235-S01"]
@@ -8473,7 +8473,7 @@
       "level": "Undergraduate",
       "description": "WPE 1601: Insight Program. Cat I (1/12 unit) The Insight Program provides students with skills, knowledge, and experiences that help them thrive in their transition to WPI. In collaboration with their Insight Team, students create a personalized first year experience that incorporates relationship building with their Insight Advisor as well as programmatic participation in five key areas: Academic Growth, Personal Development, Mental Health and Well Being, Diversity, Equity, and Belonging, and Social Engagement",
       "sections": [
-        {"id":"WPE 1601-S01","code":"S01","type":"workshop","status":"closed","enrolled":35,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Lindsey Briggs"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Unity Hall 405"}]},
+        {"id":"WPE 1601-S01","code":"S01","type":"workshop","status":"closed","enrolled":36,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Lindsey Briggs"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":840,"end":890,"location":"Unity Hall 405"}]},
         {"id":"WPE 1601-S02","code":"S02","type":"workshop","status":"open","enrolled":0,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Lindsey Briggs"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Wed"],"start":540,"end":590,"location":"Higgins Labs 114"}]}
       ],
       "options": [
