@@ -1,6 +1,6 @@
 {
   "term": {"id":"2027-D","name":"D Term","season":"Spring","year":2027,"start":"2027-03-15","end":"2027-05-05"},
-  "generatedAt": "2026-12-25T16:24:22Z",
+  "generatedAt": "2026-12-26T15:36:48Z",
   "courses": [
     {
       "code": "ACC 2060",
@@ -273,7 +273,7 @@
       "level": "Undergraduate",
       "description": "This course offers a detailed overview of the history of architecture between the consolidation of modern architecture in standard architectural practice and the present period of pluralism. Topics covered will include: modernism and its critique in the developing world; Louis I. Kahn’s and Robert Venturi’s critiques of modernist architecture culture; the High-Tech movement; utopian alternatives to the modernist city; the return of pre-modern urbanism; Critical Regionalism; the rise of Postmodernism 1970-80; the developer-led architectural boom of the 1980s; “Deconstructivism” and critical dissolution of rationalist form; the introduction of CAD in architectural design and its impact on the “blob architecture” of Frank Gehry and others; the development of global models of architectural practice; sustainable architecture and urbanism; global developments in other, related design fields and their consumer culture. Recommended background: AR 2114.",
       "sections": [
-        {"id":"AR 2115-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":25,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["David Samson"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":720,"end":830,"location":"Stratton Hall 202"}]}
+        {"id":"AR 2115-D01","code":"D01","type":"lecture","status":"open","enrolled":24,"capacity":25,"waitlist":{"taken":0,"capacity":10},"instructors":["David Samson"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":720,"end":830,"location":"Stratton Hall 202"}]}
       ],
       "options": [
         ["AR 2115-D01"]
@@ -638,7 +638,7 @@
       "level": "Undergraduate",
       "description": "Cat. II Computer simulations are becoming increasingly important in understanding and predicting the behavior of a wide variety of biological systems, ranging from metastasis of cancer cells, to spread of disease in an epidemic, to management of natural resources such as fisheries and forests. In this course, students will learn to use a technique classed 'agent-based modeling (ABM)' to simulate biological systems. Most of the classroom time will be spent working individually or in groups, first learning a language (either the block-based language Starlogo Nova, or the text-based language Netlogo), and then creating simulation projects. We will also discuss several papers on biological simulations from the primary scientific literature. In constructing and comparing their simulations, students will demonstrate for themselves how relatively simple behavioral rules followed by individual molecules, cells, or organisms can result in complex system behaviors. Recommended background: Students taking this course should have background in a biological area they would like to simulate, at about the depth provided by a BB 2000 or BB 3000 level class. No programming experience is assumed. This course will be offered in 2023-24, and in alternating years thereafter.",
       "sections": [
-        {"id":"BB 3010-D01","code":"D01","type":"lecture","status":"open","enrolled":19,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Salisbury Labs 123 Computer Lab"}]}
+        {"id":"BB 3010-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":20,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Salisbury Labs 123 Computer Lab"}]}
       ],
       "options": [
         ["BB 3010-D01"]
@@ -680,7 +680,7 @@
       "level": "Undergraduate",
       "description": "BB 3825 Plant Physiology Laboratory (Cat. I; 1/6 unit) Basic studies in the biochemical and physical systems plants use to sustain life; includes an introduction to plant cell culture techniques. Some sections of this course may be offered as Writing Intensive (WI). Recommended background: BB 1102, BB 2803, or equivalent. Concurrent or prior registration in BB 3120 is recommended. Students may not receive credit for this course and BB 3525.",
       "sections": [
-        {"id":"BB 3825-D01","code":"D01","type":"lab","status":"waitlist","enrolled":16,"capacity":16,"waitlist":{"taken":0,"capacity":5},"instructors":["Chris Collins"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":780,"end":950,"location":"Goddard Hall 205 BB Lab"}]}
+        {"id":"BB 3825-D01","code":"D01","type":"lab","status":"open","enrolled":15,"capacity":16,"waitlist":{"taken":0,"capacity":5},"instructors":["Chris Collins"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":780,"end":950,"location":"Goddard Hall 205 BB Lab"}]}
       ],
       "options": [
         ["BB 3825-D01"]
@@ -694,7 +694,7 @@
       "level": "Undergraduate",
       "description": "BB 3870 Cell Culture Models Laboratory (Cat. I: 1/3 unit) This course is an intensive hands-on laboratory that explores mammalian cells as building blocks of complex tissues in vitro. In addition to learning standard cell culture skills, students will have the opportunity to examine cell survival, proliferation, differentiation, and function under different culture conditions. The course culminates with design and development of a cell-based system for an application in regenerative medicine (e.g., wound healing and fibrosis). Students will synthesize and present their work in the form of a research manuscript. This course carries the writing-intensive designation. Recommended background: a working knowledge of the principles of cell biology (BB 2550 or equivalent) as well as a foundational lab experience such as that offered in BB 1801 and BB 3813. Students may not receive credit for this course and BB 3570.",
       "sections": [
-        {"id":"BB 3870-DX01","code":"DX01","type":"lab","status":"waitlist","enrolled":16,"capacity":16,"waitlist":{"taken":4,"capacity":5},"instructors":["Louis Roberts"],"delivery":"in-person","meetings":[{"days":["Mon","Wed","Fri"],"start":540,"end":710,"location":"Goddard Hall 205 BB Lab"}]}
+        {"id":"BB 3870-DX01","code":"DX01","type":"lab","status":"closed","enrolled":16,"capacity":16,"waitlist":{"taken":5,"capacity":5},"instructors":["Louis Roberts"],"delivery":"in-person","meetings":[{"days":["Mon","Wed","Fri"],"start":540,"end":710,"location":"Goddard Hall 205 BB Lab"}]}
       ],
       "options": [
         ["BB 3870-DX01"]
@@ -895,7 +895,7 @@
       "level": "Undergraduate",
       "description": "Cat. II Computer simulations are becoming increasingly important in understanding and predicting the behavior of a wide variety of biological systems, ranging from metastasis of cancer cells, to spread of disease in an epidemic, to management of natural resources such as fisheries and forests. In this course, students will learn to use a technique classed 'agent-based modeling (ABM)' to simulate biological systems. Most of the classroom time will be spent working individually or in groups, first learning a language (either the block-based language Starlogo Nova, or the text-based language Netlogo), and then creating simulation projects. We will also discuss several papers on biological simulations from the primary scientific literature. In constructing and comparing their simulations, students will demonstrate for themselves how relatively simple behavioral rules followed by individual molecules, cells, or organisms can result in complex system behaviors. Recommended background: Students taking this course should have background in a biological area they would like to simulate, at about the depth provided by a BB 2000 or BB 3000 level class. No programming experience is assumed. This course will be offered in 2023-24, and in alternating years thereafter.",
       "sections": [
-        {"id":"BCB 3010-D01","code":"D01","type":"lecture","status":"open","enrolled":19,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Salisbury Labs 123 Computer Lab"}]}
+        {"id":"BCB 3010-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":20,"capacity":20,"waitlist":{"taken":0,"capacity":5},"instructors":["Luis Vidali"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":480,"end":590,"location":"Salisbury Labs 123 Computer Lab"}]}
       ],
       "options": [
         ["BCB 3010-D01"]
@@ -1435,7 +1435,7 @@
       "level": "Graduate",
       "description": "Professional practices in engineering and architecture. Legal issues of business organizations, contracts and liability; business practice of staffing, fee structures, accounts receivable, negotiation and dispute resolution, and loss prevention; marketing and proposal development; project management involving organizing and staffing, budgeting, scheduling, performance and monitoring, and presentation of deliverables; professionalism, ethics and responsibilities.",
       "sections": [
-        {"id":"CE 501-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":1,"capacity":20},"instructors":["Jessica Rosewitz"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
+        {"id":"CE 501-S01","code":"S01","type":"lecture","status":"waitlist","enrolled":30,"capacity":30,"waitlist":{"taken":2,"capacity":20},"instructors":["Jessica Rosewitz"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]},
         {"id":"CE 501-S02","code":"S02","type":"lecture","status":"open","enrolled":9,"capacity":24,"waitlist":{"taken":0,"capacity":10},"instructors":["Jessica Rosewitz"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon"],"start":1020,"end":1190,"location":"Kaven Hall 116"}]}
       ],
       "options": [
@@ -1555,7 +1555,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course fully explores three most important analytical methods in organic chemistry: infrared spectroscopy, mass spectrometry, and nuclear magnetic resonance spectroscopy. It will continue the coverage of aromatic chemistry. New topics to be introduced include structures, properties, and reactivities of aldehydes and ketones, carboxylic acids and their derivatives, amines, and the interaction among polyfunctional compounds. It reinforces the retrosynthetic analysis and multistep synthesis of organic compounds and revisits reaction mechanisms and stereochemistry of all the new functional groups studied.Recommended background: CH2310 and CH2320. The course is intended for biochemists, chemists, chemical engineers and bioscience majors.",
       "sections": [
-        {"id":"CH 2330-D01","code":"D01","type":"lecture","status":"open","enrolled":64,"capacity":80,"waitlist":{"taken":0,"capacity":20},"instructors":["Uma Kumar"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":540,"end":590,"location":"Atwater Kent 116 Newell Hall"}]}
+        {"id":"CH 2330-D01","code":"D01","type":"lecture","status":"open","enrolled":63,"capacity":80,"waitlist":{"taken":0,"capacity":20},"instructors":["Uma Kumar"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Wed","Thu","Fri"],"start":540,"end":590,"location":"Atwater Kent 116 Newell Hall"}]}
       ],
       "options": [
         ["CH 2330-D01"]
@@ -2002,8 +2002,8 @@
       "description": "Cat. I This course serves as an introduction to some of the more important concepts, techniques, and structures of discrete mathematics providing a bridge between computer science and mathematics. Topics include sets, functions and relations, propositional and predicate calculus, mathematical induction, properties of integers, counting techniques, and graph theory. Students will be expected to develop simple proofs for problems drawn primarily from computer science and applied mathematics. Recommended background: None",
       "sections": [
         {"id":"CS 2022-DD01","code":"DD01","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Fuller Labs 311"}]},
-        {"id":"CS 2022-DD02","code":"DD02","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Fuller Labs 311"}]},
-        {"id":"CS 2022-DL01","code":"DL01","type":"lecture","status":"open","enrolled":59,"capacity":60,"waitlist":{"taken":0,"capacity":20},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Washburn 229"}]}
+        {"id":"CS 2022-DD02","code":"DD02","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Fuller Labs 311"}]},
+        {"id":"CS 2022-DL01","code":"DL01","type":"lecture","status":"open","enrolled":58,"capacity":60,"waitlist":{"taken":0,"capacity":20},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Washburn 229"}]}
       ],
       "options": [
         ["CS 2022-DD01","CS 2022-DL01"],
@@ -2116,7 +2116,7 @@
       "level": "Undergraduate",
       "description": "Cat. I This course provides a broad view of computer networks. The course exposes students to all seven layers of OSI Reference Model while providing an introduction into newer topics such as wireless networking and Internet traffic concerns. The objective is to focus on an understanding of fundamental concepts of modern computer network architecture from a design and performance perspective. Topics covered include physical layer considerations, network protocols, wide area networks, local area networks, wireless networks, switches and routing, congestion, Internet traffic, and network security. Students will be expected to do extensive systems/network programming and will be expected to make use of simulation and measurement tools to gain an appreciation of current network design and performance issues. This course is also highly recommended for RBE and IMGD majors. Recommended background: CS 2301 or CS 2303, or a significant knowledge of C/C++.",
       "sections": [
-        {"id":"CS 3516-D01","code":"D01","type":"lecture","status":"open","enrolled":43,"capacity":60,"waitlist":{"taken":0,"capacity":20},"instructors":["Yanhua Li"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Salisbury Labs 411"}]}
+        {"id":"CS 3516-D01","code":"D01","type":"lecture","status":"open","enrolled":42,"capacity":60,"waitlist":{"taken":0,"capacity":20},"instructors":["Yanhua Li"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Salisbury Labs 411"}]}
       ],
       "options": [
         ["CS 3516-D01"]
@@ -2274,7 +2274,7 @@
       "level": "Graduate",
       "description": "The design and theory of multi-programmed operating systems, concurrent processes, process communication, input/output supervisors, memory management, resource allocation and scheduling are studied. (Prerequisites: knowledge of computer organization and elementary data structures, and a strong programming background.)",
       "sections": [
-        {"id":"CS 502-S01","code":"S01","type":"lecture","status":"open","enrolled":18,"capacity":40,"waitlist":{"taken":0,"capacity":15},"instructors":["Tian Guo"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Fuller Labs 311"}]}
+        {"id":"CS 502-S01","code":"S01","type":"lecture","status":"open","enrolled":19,"capacity":40,"waitlist":{"taken":0,"capacity":15},"instructors":["Tian Guo"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Tue","Fri"],"start":960,"end":1040,"location":"Fuller Labs 311"}]}
       ],
       "options": [
         ["CS 502-S01"]
@@ -2332,7 +2332,7 @@
       "sections": [
         {"id":"CS 525-S01","code":"S01","type":"lecture","title":"ST: Large Language Models for Education","status":"open","enrolled":10,"capacity":15,"waitlist":{"taken":0,"capacity":10},"instructors":["Neil Heffernan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":1080,"end":1160,"location":"Unity Hall"}]},
         {"id":"CS 525-S02","code":"S02","type":"lecture","title":"ST: Quantum Computing","status":"open","enrolled":15,"capacity":30,"waitlist":{"taken":0,"capacity":10},"instructors":["Hanmeng Zhan","Tian Guo"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Fuller Labs 320"}]},
-        {"id":"CS 525-S03","code":"S03","type":"lecture","title":"ST: LLMs for Human-Robot Interaction","status":"open","enrolled":0,"capacity":15,"waitlist":{"taken":0,"capacity":5},"instructors":["Fiona Yuan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Higgins Labs 154"}]}
+        {"id":"CS 525-S03","code":"S03","type":"lecture","title":"ST: LLMs for Human-Robot Interaction","status":"open","enrolled":1,"capacity":15,"waitlist":{"taken":0,"capacity":5},"instructors":["Fiona Yuan"],"delivery":"in-person","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[{"days":["Mon","Thu"],"start":960,"end":1070,"location":"Higgins Labs 154"}]}
       ],
       "options": [
         ["CS 525-S01"],
@@ -4144,7 +4144,7 @@
       "level": "Graduate",
       "description": "FP 582: Quantitative Risk Analysis (3 credits) This course will cover fundamentals of facility siting studies (FSS), quantitative risk assessments (QRA) and mitigation techniques. The primary objectives are to provide a thorough foundation and knowledge of the inputs, methodologies and typical types of results for FSS and QRAs. It will also provide knowledge of how QRAs can be used to identify and prioritize risk mitigation strategies to make informed and effective risk mitigation decisions. This course is ideal for PSM managers, process safety engineers, facility siting coordinators / SMEs, and anyone involved in the facility siting decision making process.",
       "sections": [
-        {"id":"FP 582-S01","code":"S01","type":"lecture","status":"open","enrolled":11,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Stephen Kmiotek"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
+        {"id":"FP 582-S01","code":"S01","type":"lecture","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":0,"capacity":20},"instructors":["Stephen Kmiotek"],"delivery":"online-async","dates":{"start":"2027-01-13","end":"2027-05-05"},"meetings":[]}
       ],
       "options": [
         ["FP 582-S01"]
@@ -4244,7 +4244,7 @@
       "level": "Undergraduate",
       "description": "Cat I.This course surveys the major political, social, and economic changes of American history from 1920 to the present. Emphasis will be placed on the Great Depression, the New Deal, suburbanization, McCarthyism, the persistence of poverty,the domestic effects of the Vietnam war, and recent demographic trends.",
       "sections": [
-        {"id":"HI 2315-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":35,"capacity":35,"waitlist":{"taken":8,"capacity":10},"instructors":["Whitney McIntosh"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Higgins Labs 154"}]},
+        {"id":"HI 2315-D01","code":"D01","type":"lecture","status":"waitlist","enrolled":35,"capacity":35,"waitlist":{"taken":9,"capacity":10},"instructors":["Whitney McIntosh"],"delivery":"in-person","meetings":[{"days":["Mon","Thu"],"start":600,"end":710,"location":"Higgins Labs 154"}]},
         {"id":"HI 2315-D02","code":"D02","type":"lecture","status":"waitlist","enrolled":35,"capacity":35,"waitlist":{"taken":9,"capacity":10},"instructors":["Joseph Cullon"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Stratton Hall 207"}]}
       ],
       "options": [
@@ -5025,7 +5025,7 @@
       "level": "Undergraduate",
       "description": "Cat. I, This course develops techniques for solving ordinary differential equations. Topics covered include: introduction to modeling using first-order differential equations, solution methods for linear higher-order equations, qualitative behavior of nonlinear first-order equations, oscillatory phenomena including spring-mass system and RLC-circuits and Laplace transform. Additional topics may be chosen from power series method, methods for solving systems of equations and numerical methods for solving ordinary differential equations. Recommended background: MA 1024.",
       "sections": [
-        {"id":"MA 2051-DD02","code":"DD02","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":600,"end":650,"location":"Stratton Hall 202"}]},
+        {"id":"MA 2051-DD02","code":"DD02","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":600,"end":650,"location":"Stratton Hall 202"}]},
         {"id":"MA 2051-DD03","code":"DD03","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":660,"end":710,"location":"Stratton Hall 205"}]},
         {"id":"MA 2051-DD05","code":"DD05","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":780,"end":830,"location":"Stratton Hall 205"}]},
         {"id":"MA 2051-DD06","code":"DD06","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Tue"],"start":600,"end":650,"location":"Fuller Labs 311"}]},
@@ -5035,7 +5035,7 @@
         {"id":"MA 2051-DD12","code":"DD12","type":"discussion","status":"open","enrolled":34,"capacity":35,"waitlist":{"taken":0,"capacity":0},"instructors":["Sam Walcott"],"delivery":"in-person","meetings":[{"days":["Mon"],"start":720,"end":770,"location":"Fuller Labs 311"}]},
         {"id":"MA 2051-DD13","code":"DD13","type":"discussion","status":"open","enrolled":25,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue"],"start":840,"end":890,"location":"Stratton Hall 313"}]},
         {"id":"MA 2051-DD14","code":"DD14","type":"discussion","status":"open","enrolled":12,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Tue"],"start":900,"end":950,"location":"Stratton Hall 313"}]},
-        {"id":"MA 2051-DL01","code":"DL01","type":"lecture","status":"open","enrolled":89,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Salisbury Labs 115 Kinnicutt Hall"}]},
+        {"id":"MA 2051-DL01","code":"DL01","type":"lecture","status":"closed","enrolled":90,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":720,"end":770,"location":"Salisbury Labs 115 Kinnicutt Hall"}]},
         {"id":"MA 2051-DL02","code":"DL02","type":"lecture","status":"open","enrolled":89,"capacity":90,"waitlist":{"taken":0,"capacity":0},"instructors":["William Sanguinet"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":840,"end":890,"location":"Atwater Kent 116 Newell Hall"}]},
         {"id":"MA 2051-DL03","code":"DL03","type":"lecture","status":"closed","enrolled":70,"capacity":70,"waitlist":{"taken":0,"capacity":0},"instructors":["Sam Walcott"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Atwater Kent 219"}]},
         {"id":"MA 2051-DL04","code":"DL04","type":"lecture","status":"open","enrolled":37,"capacity":60,"waitlist":{"taken":0,"capacity":0},"instructors":[],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":960,"end":1010,"location":"Kaven Hall 116"}]}
@@ -5119,8 +5119,8 @@
       "description": "Cat. I This course serves as an introduction to some of the more important concepts, techniques, and structures of discrete mathematics providing a bridge between computer science and mathematics. Topics include sets, functions and relations, propositional and predicate calculus, mathematical induction, properties of integers, counting techniques, and graph theory. Students will be expected to develop simple proofs for problems drawn primarily from computer science and applied mathematics. Recommended background: None",
       "sections": [
         {"id":"MA 2201-DD01","code":"DD01","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":650,"location":"Fuller Labs 311"}]},
-        {"id":"MA 2201-DD02","code":"DD02","type":"discussion","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Fuller Labs 311"}]},
-        {"id":"MA 2201-DL01","code":"DL01","type":"lecture","status":"open","enrolled":59,"capacity":60,"waitlist":{"taken":0,"capacity":20},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Washburn 229"}]}
+        {"id":"MA 2201-DD02","code":"DD02","type":"discussion","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":660,"end":710,"location":"Fuller Labs 311"}]},
+        {"id":"MA 2201-DL01","code":"DL01","type":"lecture","status":"open","enrolled":58,"capacity":60,"waitlist":{"taken":0,"capacity":20},"instructors":["Herman Servatius"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":540,"end":590,"location":"Washburn 229"}]}
       ],
       "options": [
         ["MA 2201-DD01","MA 2201-DL01"],
@@ -7401,8 +7401,8 @@
       "level": "Undergraduate",
       "description": "Cat. I Multidisciplinary introduction to robotics, involving concepts from the fields of electrical engineering, mechanical engineering and computer science. Topics covered include sensor performance and integration, electric and pneumatic actuators, power transmission, materials and static force analysis, controls and programmable embedded computer systems, system integration and robotic applications. Laboratory sessions consist of hands-on exercises and team projects where students design and build mobile robots. Undergraduate credit may not be earned for both this course and for ES 2201. Recommended background: CS 1004 or significant experience with programming in python. PH 1120 or PH 1121.",
       "sections": [
-        {"id":"RBE 1001-DL01","code":"DL01","type":"lecture","status":"waitlist","enrolled":60,"capacity":60,"waitlist":{"taken":7,"capacity":15},"instructors":["Vincent Aloi"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Unity Hall 500"}]},
-        {"id":"RBE 1001-DX01","code":"DX01","type":"lab","status":"open","enrolled":28,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Vincent Aloi"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":590,"location":"Innovation Studio 103 Robotics Lab"}]},
+        {"id":"RBE 1001-DL01","code":"DL01","type":"lecture","status":"waitlist","enrolled":60,"capacity":60,"waitlist":{"taken":6,"capacity":15},"instructors":["Vincent Aloi"],"delivery":"in-person","meetings":[{"days":["Mon","Tue","Thu","Fri"],"start":660,"end":710,"location":"Unity Hall 500"}]},
+        {"id":"RBE 1001-DX01","code":"DX01","type":"lab","status":"open","enrolled":29,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Vincent Aloi"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":480,"end":590,"location":"Innovation Studio 103 Robotics Lab"}]},
         {"id":"RBE 1001-DX02","code":"DX02","type":"lab","status":"closed","enrolled":30,"capacity":30,"waitlist":{"taken":0,"capacity":0},"instructors":["Vincent Aloi"],"delivery":"in-person","meetings":[{"days":["Wed"],"start":600,"end":710,"location":"Innovation Studio 103 Robotics Lab"}]}
       ],
       "options": [
